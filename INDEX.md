@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-11-28T08:58:06+00:00。当前 Star：245。
+最后成功同步：2026-11-29T08:51:45+00:00。当前 Star：244。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -140,7 +140,6 @@
 | [sgossner/VCSL](https://github.com/sgossner/VCSL) | VCSL 是一个采用 CC0 许可的通用乐器采样库，提供 WAV 音频和 SFZ 版本，可用于制作轻量级虚拟乐器。<br>使用场景：当你需要为商业音乐软件制作内置音色，又不想从头录制乐器时，可以用这套采样作为素材。 | 乐器采样、虚拟乐器制作、SFZ、WAV、CC0 | 其他 |
 | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | MiroFish通过多智能体构建可交互的数字世界，模拟群体演化并生成未来预测报告。<br>使用场景：当你想根据舆情报告推演公众反应时，可用它模拟武汉大学舆情事件并生成预测。 | 舆情预测、多智能体模拟、GraphRAG、OASIS | 其他 |
 | [handsomestWei/patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill) | 用于挖掘专利点、编写交底书和申请文件，并支持专利解读、检索、地图分析与审查答复辅助。<br>使用场景：当你有设计文档或产品图，需要梳理可申请方案并形成可迭代的专利交底书时可以使用。 | 专利交底、专利检索、审查答复、Obsidian、claim chart | 其他 |
-| [vibe-motion/sound](https://github.com/vibe-motion/sound) | 用于视频音效选材的 Claude Code Skill，可搜索、筛选并下载适合画面的真实音效。<br>使用场景：需要为转场、按钮点击或碰撞等画面挑选音效时，可用它按评分、时长和许可证筛选下载。 | 视频音效选材、音效搜索、Claude Code Skill、Freesound | 其他 |
 | [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 收集并按类别整理5300多个OpenClaw社区技能，帮助发现和安装可扩展本地AI助手能力。<br>使用场景：需要让OpenClaw连接外部服务或自动化特定流程时，可按类别查找合适技能。 | 技能发现、工作流自动化、OpenClaw、ClawHub | 其他 |
 | [pbakaus/radiant](https://github.com/pbakaus/radiant) | 面向网页的生成式着色器与视觉特效集合，可直接嵌入 Canvas 动画，无需依赖或构建步骤。<br>使用场景：当你想为网页加入无需构建的 Canvas 生成式动画时，可使用其中的着色器效果。 | 网页动画、Canvas、shaders、视觉特效 | 其他 |
 | [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | 为 AI 编程代理提供图像、视频生成及完整视觉品牌系统的 Markdown 技能。<br>使用场景：当你使用 Claude Code、Cursor 或 Codex，需要生成视觉内容并评估视频传播性时可用。 | 图像生成、视频生成、视觉品牌系统、Marketing Studio、Virality Predictor | 其他 |

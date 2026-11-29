@@ -1,6 +1,6 @@
 # 待整理清单
 
-最后成功同步：2026-11-28T08:58:06+00:00。共 245 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-11-29T08:51:45+00:00。共 244 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
@@ -93,7 +93,6 @@
 | [handsomestWei/patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill) | 用于挖掘专利点、编写交底书和申请文件，并支持专利解读、检索、地图分析与审查答复辅助。<br>使用场景：当你有设计文档或产品图，需要梳理可申请方案并形成可迭代的专利交底书时可以使用。 | 专利交底、专利检索、审查答复、Obsidian、claim chart | 其他 |
 | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 为 Cursor、Claude Code、Kiro 和 Codex 提供 94 项 Blender 专项技能，通过 MCP 支持从场景粗模搭建到引擎导出的制作流程。<br>使用场景：当你想用 Cursor 协助在 Blender 中搭建场景粗模，并将制作完成的场景导出到引擎时，可以使用它。 | Blender、MCP、三维建模、场景粗模、引擎导出 | 游戏开发 / AI与智能体 |
 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | DeepTutor 是面向长期个性化学习的 AI 导师平台，结合多智能体、知识库检索与学习记录提供辅导。<br>使用场景：当你想基于文档或视频建立知识库并进行持续问答、阅读和练习时，可以使用 DeepTutor。 | 个性化学习、AI导师、multi-agent、RAG、深度研究 | AI与智能体 |
-| [vibe-motion/sound](https://github.com/vibe-motion/sound) | 用于视频音效选材的 Claude Code Skill，可搜索、筛选并下载适合画面的真实音效。<br>使用场景：需要为转场、按钮点击或碰撞等画面挑选音效时，可用它按评分、时长和许可证筛选下载。 | 视频音效选材、音效搜索、Claude Code Skill、Freesound | 其他 |
 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 提供244个以代码实现的像素风特效与动画，可用于浏览器游戏或导出Sprite Sheets供其他引擎导入。<br>使用场景：当你要为Canvas、Phaser或Godot游戏加入攻击、火焰、UI等特效，或批量导出精灵表时可用。 | 像素特效、游戏动画、Sprite Sheets、Canvas、Claude Code | 游戏开发 |
 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | MinerU 将 PDF、Office、图片等复杂文档解析为 Markdown、JSON 等结构化结果，支持 OCR、表格、公式、检索与引用定位。<br>使用场景：需要把扫描 PDF 或跨页表格转换为可供智能体读取、检索并稳定引用的内容时使用。 | 文档解析、OCR、PDF、layout analysis、Python SDK | 知识与效率 |
 | [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 收集并按类别整理5300多个OpenClaw社区技能，帮助发现和安装可扩展本地AI助手能力。<br>使用场景：需要让OpenClaw连接外部服务或自动化特定流程时，可按类别查找合适技能。 | 技能发现、工作流自动化、OpenClaw、ClawHub | 其他 |
