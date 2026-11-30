@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-11-29T08:51:45+00:00。当前 Star：244。
+最后成功同步：2026-11-30T09:57:22+00:00。当前 Star：246。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -8,6 +8,8 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | OpenGame 将本地编程代理接入游戏制作流程，支持创建和改编游戏、自动试玩验证、多平台发布及导出试玩广告。<br>使用场景：当你想保留现成竖屏小游戏的玩法、替换角色和美术，并将它发布到微信小游戏时，可以用它。 | AI游戏开发、游戏模板改编、试玩广告、Three.js、MCP | 游戏开发 / AI与智能体 |
+| [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | 为 AI 编程助手提供 GLSL 函数库、交互示例、打包器和检查器，用于编写、调试和优化 Shadertoy 与 WebGL2 的程序化着色器。<br>使用场景：当你想用 AI 编程助手制作带积雪、蜿蜒河流和大气透视的山谷场景，并将它打包成单个 Shadertoy 着色器文件时。 | 程序化着色器、着色器调试、GLSL、Shadertoy、WebGL2 | AI与智能体 |
 | [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | dsh-superagent 是面向单个 GitHub 仓库的主动编码代理，可接收请求、执行任务并反馈结果。<br>使用场景：当获授权者在 GitHub 提出开发任务并希望代理自动处理、提交 Pull Request 时可用。 | GitHub代码协作、编码代理、DeepSeek Harness、Feishu、Pull Request | AI与智能体 |
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | EGM 是用于软件规格设计与评审的 AI 助手插件，由 Elephant 管理项目上下文并起草规范，Goldfish 独立审查草案及源码资料。<br>使用场景：当需要为代码库起草软件规范并减少上下文偏见时，可用其让独立审查者发现未声明的假设与盲点。 | 软件规格设计、文档评审、AI agents、Claude Code、multi-agent | AI与智能体 / 开发工具 |
 | [f/prompts.chat](https://github.com/f/prompts.chat) | 提供适用于 ChatGPT、Claude、Gemini 等模型的提示词库，并支持自托管、机器人与团队管理。<br>使用场景：当你需要查找任务提示词或在私有环境部署库时可用，例如通过 MCP Server 接入 AI 工具。 | 提示词库、提示工程、ChatGPT、MCP Server、AI代理 | AI与智能体 |
@@ -246,6 +248,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | OpenGame 将本地编程代理接入游戏制作流程，支持创建和改编游戏、自动试玩验证、多平台发布及导出试玩广告。<br>使用场景：当你想保留现成竖屏小游戏的玩法、替换角色和美术，并将它发布到微信小游戏时，可以用它。 | AI游戏开发、游戏模板改编、试玩广告、Three.js、MCP | 游戏开发 / AI与智能体 |
 | [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) | 提供可用于 three.js、游戏和网页的 3,529 个免费低多边形 3D 模型及主题套件，支持 GLB 与 ES module。<br>使用场景：需要为 three.js、Unity、Godot 或 Blender 项目查找模型时可用，例如用 CLI 搜索并添加模型。 | 低多边形模型、3D资产、three.js、GLB、游戏场景 | 游戏开发 / 界面与网页 |
 | [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | 用一句话描述小游戏，即可生成可玩的 2D 或 3D 原型，在 DeepSeek Harness 侧栏预览，替换 AI 美术素材并导出为网页或微信小游戏。<br>使用场景：当你想做一款小狐狸收集灯笼、躲避怪物的游戏，并在发布前用自动试玩检查帧率和脚本错误时，可以用它。 | 小游戏生成、自动试玩、微信小游戏导出、DeepSeek Harness、three.js | 游戏开发 / AI与智能体 |
 | [GF007/game-rebuild-kit](https://github.com/GF007/game-rebuild-kit) | 用于借助 AI 分析游戏行为并重建其逻辑、动画、物理与渲染系统。<br>使用场景：当你要追踪角色资源到动画、次级运动和渲染的关系时，可参考其角色动画与渲染案例。 | 游戏分析、游戏重建、反向工程、agent-skills、computer-graphics | 游戏开发 |
