@@ -1,9 +1,10 @@
 # 待整理清单
 
-最后成功同步：2026-11-30T09:57:22+00:00。共 246 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-01T17:30:16+00:00。共 247 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [mrbumpy409/GeneralUser-GS](https://github.com/mrbumpy409/GeneralUser-GS) | A General MIDI SoundFont with a low memory footprint. |  | 其他 |
 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | OpenGame 将本地编程代理接入游戏制作流程，支持创建和改编游戏、自动试玩验证、多平台发布及导出试玩广告。<br>使用场景：当你想保留现成竖屏小游戏的玩法、替换角色和美术，并将它发布到微信小游戏时，可以用它。 | AI游戏开发、游戏模板改编、试玩广告、Three.js、MCP | 游戏开发 / AI与智能体 |
 | [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | 为 AI 编程助手提供 GLSL 函数库、交互示例、打包器和检查器，用于编写、调试和优化 Shadertoy 与 WebGL2 的程序化着色器。<br>使用场景：当你想用 AI 编程助手制作带积雪、蜿蜒河流和大气透视的山谷场景，并将它打包成单个 Shadertoy 着色器文件时。 | 程序化着色器、着色器调试、GLSL、Shadertoy、WebGL2 | AI与智能体 |
 | [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig) | UniRig是一个为多样3D模型自动预测骨骼层级与顶点蒙皮权重的统一绑定框架。<br>使用场景：当需要为角色、动物或物体网格生成可用于动画的骨骼与蒙皮权重时可使用。 | 3D模型绑定、自动骨骼生成、Skeleton Tree Tokenization、Bone-Point Cross Attention | 其他 |
