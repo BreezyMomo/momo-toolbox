@@ -1,10 +1,13 @@
 # 待整理清单
 
-最后成功同步：2026-12-01T17:30:16+00:00。共 247 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-02T22:49:56+00:00。共 250 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
-| [mrbumpy409/GeneralUser-GS](https://github.com/mrbumpy409/GeneralUser-GS) | A General MIDI SoundFont with a low memory footprint. |  | 其他 |
+| [VirtualHotBar/NetMount](https://github.com/VirtualHotBar/NetMount) | NetMount 是一个基于 Rclone 和 OpenList 统一管理和挂载云存储的应用。<br>使用场景：当你有多个云存储需要挂载，又不想分别管理时，可以用 NetMount 集中处理。 | 云存储挂载、多云存储管理、Rclone、OpenList、Tauri | 其他 |
+| [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | 收录可直接打开的 Claude Fable 5.2 游戏、3D 世界、网页作品及视频演示。<br>使用场景：当你想浏览或寻找由 Claude Fable 5.2 制作的可玩作品时，可查看其中的像素银河恶魔城和竞技场射击游戏。 | 浏览器游戏、3D 场景、Claude Fable 5.2、WebGL、创意编程 | 界面与网页 |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | T3 Code 将 Claude Code、Codex 等本机编码代理集中到同一界面，可在桌面、网页和手机上管理会话、切换模型和审查代码改动。<br>使用场景：当你在电脑上启动了编码代理任务，离开工位后需要用手机批准代理的下一步操作时，可以用它。 | 编码代理编排、手机远程审批、Git worktree、Claude Code、Codex | AI与智能体 |
+| [mrbumpy409/GeneralUser-GS](https://github.com/mrbumpy409/GeneralUser-GS) | GeneralUser GS 是兼容 Roland GS 与 General MIDI 的 SoundFont 音色库，用于作曲、播放 MIDI 文件和复古游戏。<br>使用场景：当需要低内存占用的 GM/GS 音色来播放 MIDI 文件或为复古游戏配乐时，可以使用它。 | MIDI播放、复古游戏音频、SoundFont、General MIDI、Roland GS | 其他 |
 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | OpenGame 将本地编程代理接入游戏制作流程，支持创建和改编游戏、自动试玩验证、多平台发布及导出试玩广告。<br>使用场景：当你想保留现成竖屏小游戏的玩法、替换角色和美术，并将它发布到微信小游戏时，可以用它。 | AI游戏开发、游戏模板改编、试玩广告、Three.js、MCP | 游戏开发 / AI与智能体 |
 | [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | 为 AI 编程助手提供 GLSL 函数库、交互示例、打包器和检查器，用于编写、调试和优化 Shadertoy 与 WebGL2 的程序化着色器。<br>使用场景：当你想用 AI 编程助手制作带积雪、蜿蜒河流和大气透视的山谷场景，并将它打包成单个 Shadertoy 着色器文件时。 | 程序化着色器、着色器调试、GLSL、Shadertoy、WebGL2 | AI与智能体 |
 | [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig) | UniRig是一个为多样3D模型自动预测骨骼层级与顶点蒙皮权重的统一绑定框架。<br>使用场景：当需要为角色、动物或物体网格生成可用于动画的骨骼与蒙皮权重时可使用。 | 3D模型绑定、自动骨骼生成、Skeleton Tree Tokenization、Bone-Point Cross Attention | 其他 |
