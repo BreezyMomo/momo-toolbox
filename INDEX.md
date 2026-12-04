@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-02T22:49:56+00:00。当前 Star：250。
+最后成功同步：2026-12-04T02:04:22+00:00。当前 Star：253。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -26,7 +26,7 @@
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 为 AI 代理提供基于 Shell 的浏览器自动化，通过 accessibility tree 读取页面并操作元素。<br>使用场景：需要让 AI 代理逐步打开网页、读取 snapshot 并按元素引用执行操作时可使用。 | 浏览器自动化、AI 代理、Shell、Rust CLI、accessibility tree | AI与智能体 / 开发工具 |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 让编码代理通过 MCP 或 CLI 控制并检查 Chrome，执行自动化、调试与性能分析。<br>使用场景：当你需要代理分析网络请求并定位 Chrome 控制台错误时，可以使用它。 | 浏览器自动化、Chrome DevTools、MCP、性能分析、网络调试 | AI与智能体 / 开发工具 |
 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | MiniMind 用原生 PyTorch 实现小型语言模型从零训练到部署的完整流程，涵盖预训练、监督微调和强化学习。<br>使用场景：如果你想用单张 RTX 3090 复现 MiniMind Zero 对话模型，可以用项目提供的精简数据集跑通预训练和监督微调。 | 大模型从零训练、单卡训练、PyTorch、LoRA、GRPO | AI与智能体 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 跨平台检索 Reddit、X、YouTube 等来源，按互动信号评分并由 AI 汇总近30天信息。<br>使用场景：准备销售会议或人物会面，需了解对象近期动态、讨论与公开视频内容时可用。 | 热点调研、Reddit、Polymarket、AI agent | AI与智能体 / 界面与网页 / 开发工具 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 跨平台检索 Reddit、X、YouTube 等来源，按互动信号评分并由 AI 汇总近30天信息。<br>使用场景：准备销售会议或人物会面，需了解对象近期动态、讨论与公开视频内容时可用。 | 热点调研、Reddit、Polymarket、AI agent | AI与智能体 / 开发工具 |
 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 基于大模型聚合多市场行情、新闻和基本面数据，生成股票决策报告并自动推送。<br>使用场景：需要在工作日定时分析自选股并将报告发送到企业微信、飞书或 Telegram 时使用。 | 股票分析、自动推送、Agent、FastAPI、AkShare | AI与智能体 |
 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 将 DeepSeek Harness 的本地 Web UI、Host 服务和插件系统集成为跨平台桌面应用。<br>使用场景：需要免装 Node.js 在 Windows、macOS 或 Linux 上运行 DSH 并管理插件时可用。 | 桌面客户端、跨平台安装、DeepSeek Harness、插件系统 | AI与智能体 |
 | [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | OpenPencil 是一款将自然语言生成、编辑并导出 UI 设计的 AI 原生矢量设计工具。<br>使用场景：需要从提示词快速生成页面并导出 React、Vue 或 Flutter 代码时可使用，例如制作产品落地页。 | AI界面设计、矢量设计、Design-as-Code、MCP Server、Agent Teams | AI与智能体 / 界面与网页 |
@@ -84,7 +84,7 @@
 | [HRuiCcc/RuiC-card-skill](https://github.com/HRuiCcc/RuiC-card-skill) | 将一句话或参考图自动生成带分层景深、视点流光的3D全息闪卡网页及可编辑Blender工程。<br>使用场景：当你想把角色或插画制成可拖拽旋转的网页闪卡，并保留分层素材与源工程时使用。 | 3D闪卡、全息材质、Blender、Three.js、多模态生成 | AI与智能体 |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 通过大语言模型辅助控制 Blender，进行 3D 建模、场景创建与场景操作。<br>使用场景：需要用 Claude 等大语言模型在 Blender 中按提示创建或修改 3D 场景时可使用。 | 3D建模、场景创建、Blender、LLM、MCP | AI与智能体 |
 | [qq362946/Fantasy](https://github.com/qq362946/Fantasy) | Fantasy 是面向大型多人在线游戏的零反射高性能 C# 游戏服务器框架。<br>使用场景：需要构建支持跨服通信、服务发现和多协议接入的 MMORPG 后端时可使用它。 | 游戏服务器、C#、Native AOT、ECS、服务发现 | 游戏开发 / AI与智能体 |
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 将技术书籍、文档文件夹或资料集合提炼为可供多种代理按需读取的结构化 Agent Skill。<br>使用场景：当你想让 Claude Code 按章节查询一本 PDF 或内部文档，而不必反复加载全文时使用。 | 技术书籍转技能、文档知识库、Agent Skills、MCP | AI与智能体 |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 将技术书籍、文档文件夹或资料集合提炼为可供多种代理按需读取的结构化 Agent Skill。<br>使用场景：当你想让 Claude Code 按章节查询一本 PDF 或内部文档，而不必反复加载全文时使用。 | 技术书籍转技能、文档知识库、Agent Skills、MCP | AI与智能体 / 知识与效率 |
 | [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) | 连接 AI 代理与 Unity Editor，用于读写场景、预制体、资源和 C# 代码，并运行测试与截图。<br>使用场景：当你想让 Claude Code 等 MCP 客户端自动修改 Unity 场景并执行 EditMode 或 PlayMode 测试时可以使用它。 | Unity、MCP、AI 游戏开发、场景编辑、C# 测试 | 游戏开发 / AI与智能体 / 开发工具 |
 | [dotnet/skills](https://github.com/dotnet/skills) | .NET 团队为 AI 编码代理提供可移植的 .NET/C# 技能、定制代理和 Agentic Workflows。<br>使用场景：当你需要排查 MSBuild 构建失败时，可使用其中的 dotnet-msbuild 技能。 | 构建诊断、.NET、C#、MSBuild、Agent Skills | AI与智能体 |
 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | RuView 利用 ESP32 采集 WiFi 信道状态信息，无需摄像头即可检测房间占用、人体活动和呼吸等体征信号。<br>使用场景：想在不装摄像头的情况下，让 Home Assistant 根据房间是否有人来控制照明时，可以用 RuView 提供占用状态。 | 房间占用检测、无接触呼吸监测、WiFi CSI、ESP32、Home Assistant | AI与智能体 / 界面与网页 |
@@ -109,6 +109,8 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [tailscale/tailcat](https://github.com/tailscale/tailcat) | like netcat, but over Tailscale&#x27;s data plane, without Tailscale&#x27;s control plane |  | 其他 |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 基于 WireGuard 构建跨平台私有网络，提供 tailscaled 守护进程与 tailscale 命令行客户端。<br>使用场景：需要在 Linux、Windows 或 macOS 设备间建立私有 VPN 网络时可用，例如通过命令行管理节点。 | 组建私有网络、VPN、WireGuard、tailscaled、2FA | 其他 |
 | [VirtualHotBar/NetMount](https://github.com/VirtualHotBar/NetMount) | NetMount 是一个基于 Rclone 和 OpenList 统一管理和挂载云存储的应用。<br>使用场景：当你有多个云存储需要挂载，又不想分别管理时，可以用 NetMount 集中处理。 | 云存储挂载、多云存储管理、Rclone、OpenList、Tauri | 其他 |
 | [mrbumpy409/GeneralUser-GS](https://github.com/mrbumpy409/GeneralUser-GS) | GeneralUser GS 是兼容 Roland GS 与 General MIDI 的 SoundFont 音色库，用于作曲、播放 MIDI 文件和复古游戏。<br>使用场景：当需要低内存占用的 GM/GS 音色来播放 MIDI 文件或为复古游戏配乐时，可以使用它。 | MIDI播放、复古游戏音频、SoundFont、General MIDI、Roland GS | 其他 |
 | [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig) | UniRig是一个为多样3D模型自动预测骨骼层级与顶点蒙皮权重的统一绑定框架。<br>使用场景：当需要为角色、动物或物体网格生成可用于动画的骨骼与蒙皮权重时可使用。 | 3D模型绑定、自动骨骼生成、Skeleton Tree Tokenization、Bone-Point Cross Attention | 其他 |
@@ -128,6 +130,7 @@
 | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | Kazumi 是一款基于自定义规则采集番剧并跨平台在线观看的 Flutter 应用，支持弹幕与实时超分辨率。<br>使用场景：需要用自定义 Xpath 规则检索并播放不同视频源的番剧时，可以使用 Kazumi。 | 番剧在线观看、自定义规则、Xpath、Flutter、弹幕 | 其他 |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | CLI-Anything 为现有软件构建命令行接口，并通过 CLI-Hub 提供发现、安装和管理功能，让 AI 智能体能够操作这些软件。<br>使用场景：需要让智能体批量将文档转换为 PDF 时，可以安装 LibreOffice CLI，让智能体调用其无界面转换功能。 | 智能体软件自动化、命令行接口生成、CLI-Anything、CLI-Hub、Claude Code | 其他 |
 | [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | 这是一个通过 DeepSeek API 在浏览器中直接运行的静态聊天演示，无需后端或构建即可本地使用。<br>使用场景：需要快速验证 DeepSeek API 聊天效果，或下载后双击 index.html 在本地试用时可以使用。 | 聊天对话、静态网页、DeepSeek API、浏览器直连 | 其他 |
+| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices. |  | 其他 |
 | [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 用于在自有光猫上提取当前有效凭据、识别固件并提供分家族排障建议，主支持 UNG220Z。<br>使用场景：当你维护自有的 UNG220Z 光猫、需要找回管理密码或迁移宽带配置时可使用。 | 找回管理密码、宽带配置迁移、UNG220Z、ontkit、Telnet | 其他 |
 | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | billion-context 在智能体与模型 API 之间增量压缩对话历史，并支持按需恢复原文，让长会话在有限的上下文窗口内持续运行。<br>使用场景：用 Codex 连续多天修改同一代码库，既不想因历史过长而重开会话，又需要随时找回早期的修改细节时，可以使用它。 | 上下文压缩、长会话、前缀缓存、acp-kernel、Codex | 其他 |
 | [geeklee/srt-whiteboard-animation](https://github.com/geeklee/srt-whiteboard-animation) | 将 SRT 字幕转成暖米黄纸底的白板手绘 MP4，按字幕叙事顺序分区绘制，先描线再上色。<br>使用场景：当你想把课程讲解字幕做成分幕动画，并在渲染前预览和调整各元素的出场时机时，可以用它。 | SRT、白板手绘动画、字幕转视频、分区遮罩、流式笔迹 | 其他 |
@@ -215,7 +218,7 @@
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 为 Google Stitch MCP server 提供遵循 Agent Skills 标准的代理技能与插件集合。<br>使用场景：当你使用 Claude Code 等编码代理并需接入 Stitch MCP server 时可用。 | Google Stitch、MCP server、Agent Skills、编码代理 | AI与智能体 / 开发工具 |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 为 AI 代理提供基于 Shell 的浏览器自动化，通过 accessibility tree 读取页面并操作元素。<br>使用场景：需要让 AI 代理逐步打开网页、读取 snapshot 并按元素引用执行操作时可使用。 | 浏览器自动化、AI 代理、Shell、Rust CLI、accessibility tree | AI与智能体 / 开发工具 |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 让编码代理通过 MCP 或 CLI 控制并检查 Chrome，执行自动化、调试与性能分析。<br>使用场景：当你需要代理分析网络请求并定位 Chrome 控制台错误时，可以使用它。 | 浏览器自动化、Chrome DevTools、MCP、性能分析、网络调试 | AI与智能体 / 开发工具 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 跨平台检索 Reddit、X、YouTube 等来源，按互动信号评分并由 AI 汇总近30天信息。<br>使用场景：准备销售会议或人物会面，需了解对象近期动态、讨论与公开视频内容时可用。 | 热点调研、Reddit、Polymarket、AI agent | AI与智能体 / 界面与网页 / 开发工具 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 跨平台检索 Reddit、X、YouTube 等来源，按互动信号评分并由 AI 汇总近30天信息。<br>使用场景：准备销售会议或人物会面，需了解对象近期动态、讨论与公开视频内容时可用。 | 热点调研、Reddit、Polymarket、AI agent | AI与智能体 / 开发工具 |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 将 Node.js、Python、C、Go、Ruby、Java 或 Kotlin 应用逐步重写为 Rust，并用录制行为验证兼容性。<br>使用场景：当你想把现有 Node.js 服务或性能瓶颈迁移到 Rust，并确保输出与原程序一致时可用。 | 代码迁移、Rust、行为等价验证、napi-rs、PyO3 | AI与智能体 / 开发工具 |
 | [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 为 DSH 提供可由第三方插件扩展的右侧栏和底部工作台，集成文件编辑与预览、Git、终端、子代理任务和侧边对话。<br>使用场景：当你想在 DSH 会话中查看某个分支的提交历史和差异，又不想切换当前分支时，可以使用它。 | DSH、侧边栏扩展、文件编辑、Git Graph、子代理任务 | AI与智能体 / 开发工具 |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 通过用户名在 400 多个社交网络中搜寻对应的社交媒体账号。<br>使用场景：当你需要进行用户名 OSINT 信息收集，核验某个昵称是否出现在多个社交平台时可使用它。 | 用户名搜索、社交媒体账号、OSINT、reconnaissance、CLI | 开发工具 |
@@ -306,7 +309,6 @@
 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | AG-UI 通过双向事件流规范 AI agent 与前端应用的交互，支持流式输出、工具调用和共享状态更新。<br>使用场景：当你要让同一个 AI agent 接入 Web、移动端、终端或 Slack 并统一渲染交互时，可使用它。 | AI Agent 前端接入、双向事件流、AG-UI、JSON Schema、agent-frontend | 界面与网页 |
 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | openGym 是可自托管的健身训练平台，用于制定计划、记录训练、追踪进步并同步移动设备数据。<br>使用场景：当你想从 Strong、Hevy 或 FitNotes 导入历史训练并在自有服务器继续记录时可用它。 | 健身训练记录、训练计划、自托管、Apple Watch、passkeys | AI与智能体 / 界面与网页 |
 | [meta/astryx](https://github.com/meta/astryx) | Astryx 是一套基于 React 19+ 和 StyleX 的设计系统，提供 150 多个无障碍组件、可定制主题、深色模式和页面模板。<br>使用场景：当你想让现有 React 应用的组件匹配品牌风格，又不想修改组件源码时，可以用它通过 CSS 自定义属性覆盖默认主题。 | React、StyleX、无障碍组件、品牌主题定制、深色模式 | AI与智能体 / 界面与网页 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 跨平台检索 Reddit、X、YouTube 等来源，按互动信号评分并由 AI 汇总近30天信息。<br>使用场景：准备销售会议或人物会面，需了解对象近期动态、讨论与公开视频内容时可用。 | 热点调研、Reddit、Polymarket、AI agent | AI与智能体 / 界面与网页 / 开发工具 |
 | [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | OpenPencil 是一款将自然语言生成、编辑并导出 UI 设计的 AI 原生矢量设计工具。<br>使用场景：需要从提示词快速生成页面并导出 React、Vue 或 Flutter 代码时可使用，例如制作产品落地页。 | AI界面设计、矢量设计、Design-as-Code、MCP Server、Agent Teams | AI与智能体 / 界面与网页 |
 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 这是 Modern Web Guidance 的源仓库，用于编写、校准和评估向编码代理提供 Web 最佳实践与浏览器兼容性数据的技能。<br>使用场景：当你想新增一条现代 Web 开发建议，并评估它能否引导编码代理避免过时写法时，可以使用这个仓库。 | Modern Web Guidance、编码代理、浏览器兼容性、Web 最佳实践、技能评估 | AI与智能体 / 界面与网页 |
 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 这是一个面向 Claude Code 和 Codex 的视频制作技能，用 Remotion 将真实产品页面截图和文案制成带节拍同步与音效的可编辑宣传片。<br>使用场景：当你要把现有产品页面做成宣传片，并希望在 JianYing 中继续调整镜头、字幕和音轨时，可以用它。 | 产品宣传片、节拍同步、Remotion、Codex、JianYing | AI与智能体 / 界面与网页 |
@@ -344,3 +346,4 @@
 | [Ileriayo/markdown-badges](https://github.com/Ileriayo/markdown-badges) | 整理按类别归档的 Markdown 徽章，用于装饰开发者主页、个人资料和项目页面。<br>使用场景：当你为 GitHub Profile README 或项目 README 添加 CI、语言等状态徽章时可以使用。 | Markdown 徽章、GitHub Profile README、developer branding、CI、DevOps | 知识与效率 |
 | [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 用 Rust 将 Word、PowerPoint、Excel、PDF 等文档转换为整洁的 GitHub-Flavored Markdown。<br>使用场景：当你要在 Node.js、Python 或浏览器中把办公文档统一转换为适合大语言模型处理的 Markdown 时可用。 | 文档转Markdown、PDF解析、Rust、WebAssembly | 知识与效率 |
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Graphify 用 tree-sitter 在本地解析代码，并将代码、文档和媒体构建成可查询的知识图谱，用于追踪依赖和理解组件关系。<br>使用场景：当你准备修改一个共享组件时，可以先查清哪些模块调用它，评估改动可能影响的范围。 | 代码依赖分析、跨文件调用追踪、代码知识图谱、tree-sitter、Leiden | AI与智能体 / 开发工具 / 知识与效率 |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 将技术书籍、文档文件夹或资料集合提炼为可供多种代理按需读取的结构化 Agent Skill。<br>使用场景：当你想让 Claude Code 按章节查询一本 PDF 或内部文档，而不必反复加载全文时使用。 | 技术书籍转技能、文档知识库、Agent Skills、MCP | AI与智能体 / 知识与效率 |

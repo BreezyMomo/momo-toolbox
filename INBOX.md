@@ -1,9 +1,11 @@
 # 待整理清单
 
-最后成功同步：2026-12-02T22:49:56+00:00。共 250 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-04T02:04:22+00:00。共 253 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [tailscale/tailcat](https://github.com/tailscale/tailcat) | like netcat, but over Tailscale&#x27;s data plane, without Tailscale&#x27;s control plane |  | 其他 |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 基于 WireGuard 构建跨平台私有网络，提供 tailscaled 守护进程与 tailscale 命令行客户端。<br>使用场景：需要在 Linux、Windows 或 macOS 设备间建立私有 VPN 网络时可用，例如通过命令行管理节点。 | 组建私有网络、VPN、WireGuard、tailscaled、2FA | 其他 |
 | [VirtualHotBar/NetMount](https://github.com/VirtualHotBar/NetMount) | NetMount 是一个基于 Rclone 和 OpenList 统一管理和挂载云存储的应用。<br>使用场景：当你有多个云存储需要挂载，又不想分别管理时，可以用 NetMount 集中处理。 | 云存储挂载、多云存储管理、Rclone、OpenList、Tauri | 其他 |
 | [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | 收录可直接打开的 Claude Fable 5.2 游戏、3D 世界、网页作品及视频演示。<br>使用场景：当你想浏览或寻找由 Claude Fable 5.2 制作的可玩作品时，可查看其中的像素银河恶魔城和竞技场射击游戏。 | 浏览器游戏、3D 场景、Claude Fable 5.2、WebGL、创意编程 | 界面与网页 |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | T3 Code 将 Claude Code、Codex 等本机编码代理集中到同一界面，可在桌面、网页和手机上管理会话、切换模型和审查代码改动。<br>使用场景：当你在电脑上启动了编码代理任务，离开工位后需要用手机批准代理的下一步操作时，可以用它。 | 编码代理编排、手机远程审批、Git worktree、Claude Code、Codex | AI与智能体 |
@@ -51,7 +53,7 @@
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 让编码代理通过 MCP 或 CLI 控制并检查 Chrome，执行自动化、调试与性能分析。<br>使用场景：当你需要代理分析网络请求并定位 Chrome 控制台错误时，可以使用它。 | 浏览器自动化、Chrome DevTools、MCP、性能分析、网络调试 | AI与智能体 / 开发工具 |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | CLI-Anything 为现有软件构建命令行接口，并通过 CLI-Hub 提供发现、安装和管理功能，让 AI 智能体能够操作这些软件。<br>使用场景：需要让智能体批量将文档转换为 PDF 时，可以安装 LibreOffice CLI，让智能体调用其无界面转换功能。 | 智能体软件自动化、命令行接口生成、CLI-Anything、CLI-Hub、Claude Code | 其他 |
 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | MiniMind 用原生 PyTorch 实现小型语言模型从零训练到部署的完整流程，涵盖预训练、监督微调和强化学习。<br>使用场景：如果你想用单张 RTX 3090 复现 MiniMind Zero 对话模型，可以用项目提供的精简数据集跑通预训练和监督微调。 | 大模型从零训练、单卡训练、PyTorch、LoRA、GRPO | AI与智能体 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 跨平台检索 Reddit、X、YouTube 等来源，按互动信号评分并由 AI 汇总近30天信息。<br>使用场景：准备销售会议或人物会面，需了解对象近期动态、讨论与公开视频内容时可用。 | 热点调研、Reddit、Polymarket、AI agent | AI与智能体 / 界面与网页 / 开发工具 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 跨平台检索 Reddit、X、YouTube 等来源，按互动信号评分并由 AI 汇总近30天信息。<br>使用场景：准备销售会议或人物会面，需了解对象近期动态、讨论与公开视频内容时可用。 | 热点调研、Reddit、Polymarket、AI agent | AI与智能体 / 开发工具 |
 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 基于大模型聚合多市场行情、新闻和基本面数据，生成股票决策报告并自动推送。<br>使用场景：需要在工作日定时分析自选股并将报告发送到企业微信、飞书或 Telegram 时使用。 | 股票分析、自动推送、Agent、FastAPI、AkShare | AI与智能体 |
 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 将 DeepSeek Harness 的本地 Web UI、Host 服务和插件系统集成为跨平台桌面应用。<br>使用场景：需要免装 Node.js 在 Windows、macOS 或 Linux 上运行 DSH 并管理插件时可用。 | 桌面客户端、跨平台安装、DeepSeek Harness、插件系统 | AI与智能体 |
 | [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | OpenPencil 是一款将自然语言生成、编辑并导出 UI 设计的 AI 原生矢量设计工具。<br>使用场景：需要从提示词快速生成页面并导出 React、Vue 或 Flutter 代码时可使用，例如制作产品落地页。 | AI界面设计、矢量设计、Design-as-Code、MCP Server、Agent Teams | AI与智能体 / 界面与网页 |
@@ -59,6 +61,7 @@
 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | DeepInfer 是面向 DeepSeek-V4.1-Flash 的高性能离线推理框架，提供并行、调度与结构化输出等能力。<br>使用场景：当你要在 NVIDIA SM100 或 Huawei Ascend 950 上进行离线推理，并需要确定性采样或 JSON Schema 输出时，可使用它。 | 离线推理、并行推理、结构化输出、Deterministic sampling、DeepSeek-V4.1-Flash | 本地大模型 / AI与智能体 |
 | [GF007/game-rebuild-kit](https://github.com/GF007/game-rebuild-kit) | 用于借助 AI 分析游戏行为并重建其逻辑、动画、物理与渲染系统。<br>使用场景：当你要追踪角色资源到动画、次级运动和渲染的关系时，可参考其角色动画与渲染案例。 | 游戏分析、游戏重建、反向工程、agent-skills、computer-graphics | 游戏开发 |
 | [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | 这是一个通过 DeepSeek API 在浏览器中直接运行的静态聊天演示，无需后端或构建即可本地使用。<br>使用场景：需要快速验证 DeepSeek API 聊天效果，或下载后双击 index.html 在本地试用时可以使用。 | 聊天对话、静态网页、DeepSeek API、浏览器直连 | 其他 |
+| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices. |  | 其他 |
 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger 是运行在个人电脑上的本地个人智能代理，可调用本地大模型、记忆资料并主动处理任务。<br>使用场景：当你想在 Mac 或 PC 上运行本地模型、检索个人资料并跟进邮件或日历事项时可用。 | 本地大模型、个人代理、PolyStrata、proactive-agent | 本地大模型 / AI与智能体 |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 将 Node.js、Python、C、Go、Ruby、Java 或 Kotlin 应用逐步重写为 Rust，并用录制行为验证兼容性。<br>使用场景：当你想把现有 Node.js 服务或性能瓶颈迁移到 Rust，并确保输出与原程序一致时可用。 | 代码迁移、Rust、行为等价验证、napi-rs、PyO3 | AI与智能体 / 开发工具 |
 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 这是 Modern Web Guidance 的源仓库，用于编写、校准和评估向编码代理提供 Web 最佳实践与浏览器兼容性数据的技能。<br>使用场景：当你想新增一条现代 Web 开发建议，并评估它能否引导编码代理避免过时写法时，可以使用这个仓库。 | Modern Web Guidance、编码代理、浏览器兼容性、Web 最佳实践、技能评估 | AI与智能体 / 界面与网页 |
@@ -194,7 +197,7 @@
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 通过大语言模型辅助控制 Blender，进行 3D 建模、场景创建与场景操作。<br>使用场景：需要用 Claude 等大语言模型在 Blender 中按提示创建或修改 3D 场景时可使用。 | 3D建模、场景创建、Blender、LLM、MCP | AI与智能体 |
 | [LIEGGEGG/little-experiments](https://github.com/LIEGGEGG/little-experiments) | 这是一个收录小型创意实验的项目合集，包含互动海报、趣味小程序和创意演示。<br>使用场景：想给海报加入互动元素但还没有具体构思时，可以浏览这里的实验找灵感。 | 创意编程、互动海报、交互设计、趣味演示 | 其他 |
 | [qq362946/Fantasy](https://github.com/qq362946/Fantasy) | Fantasy 是面向大型多人在线游戏的零反射高性能 C# 游戏服务器框架。<br>使用场景：需要构建支持跨服通信、服务发现和多协议接入的 MMORPG 后端时可使用它。 | 游戏服务器、C#、Native AOT、ECS、服务发现 | 游戏开发 / AI与智能体 |
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 将技术书籍、文档文件夹或资料集合提炼为可供多种代理按需读取的结构化 Agent Skill。<br>使用场景：当你想让 Claude Code 按章节查询一本 PDF 或内部文档，而不必反复加载全文时使用。 | 技术书籍转技能、文档知识库、Agent Skills、MCP | AI与智能体 |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 将技术书籍、文档文件夹或资料集合提炼为可供多种代理按需读取的结构化 Agent Skill。<br>使用场景：当你想让 Claude Code 按章节查询一本 PDF 或内部文档，而不必反复加载全文时使用。 | 技术书籍转技能、文档知识库、Agent Skills、MCP | AI与智能体 / 知识与效率 |
 | [pablogila/TileMapDual](https://github.com/pablogila/TileMapDual) | TileMapDual 为 Godot 提供支持方形、等距和六边形网格的实时双网格自动地形系统。<br>使用场景：在 Godot 中制作方形、等距或六边形地图并希望用 15 张瓦片实现自动铺砖时可使用。 | Godot、TileMapLayer、双网格地形、自动铺砖、六边形网格 | 游戏开发 |
 | [mob-sakai/ParticleEffectForUGUI](https://github.com/mob-sakai/ParticleEffectForUGUI) | 在 Unity 的 uGUI 中通过 CanvasRenderer 渲染 ParticleSystem，使粒子特效可与其他 UI 元素一起排序和遮罩，无需额外的摄像机、渲染纹理或画布。<br>使用场景：当你想把现有粒子预制体放进滚动列表，并用 RectMask2D 裁掉超出可视区域的粒子时，可以使用它。 | UI 粒子特效、粒子遮罩、uGUI、ParticleSystem、CanvasRenderer | 游戏开发 / 界面与网页 |
 | [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) | 连接 AI 代理与 Unity Editor，用于读写场景、预制体、资源和 C# 代码，并运行测试与截图。<br>使用场景：当你想让 Claude Code 等 MCP 客户端自动修改 Unity 场景并执行 EditMode 或 PlayMode 测试时可以使用它。 | Unity、MCP、AI 游戏开发、场景编辑、C# 测试 | 游戏开发 / AI与智能体 / 开发工具 |
