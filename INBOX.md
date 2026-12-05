@@ -1,10 +1,11 @@
 # 待整理清单
 
-最后成功同步：2026-12-04T02:04:22+00:00。共 253 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-05T09:12:59+00:00。共 254 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
-| [tailscale/tailcat](https://github.com/tailscale/tailcat) | like netcat, but over Tailscale&#x27;s data plane, without Tailscale&#x27;s control plane |  | 其他 |
+| [Eddycrack864/UVR5-UI](https://github.com/Eddycrack864/UVR5-UI) | 基于 Gradio 的 UVR5 界面，可用多种模型将音频或视频分离为人声、伴奏等音轨。<br>使用场景：需要批量处理歌曲并提取人声或伴奏，或从 yt_dlp 支持的网站分离音频时可用。 | 人声分离、伴奏提取、Demucs v4、MDX-NET、yt_dlp | 界面与网页 |
+| [tailscale/tailcat](https://github.com/tailscale/tailcat) | Tailcat 是基于 Tailscale 数据平面的 netcat 式 CLI 和 Go 库，通过 WireGuard 加密连接两台机器。<br>使用场景：需要在无 Tailscale 账号和管理员权限时传输文件或文本，可让一端监听并分享地址供另一端连接。 | 点对点传输、WireGuard、DERP、NAT 穿透、Go | 其他 |
 | [tailscale/tailscale](https://github.com/tailscale/tailscale) | 基于 WireGuard 构建跨平台私有网络，提供 tailscaled 守护进程与 tailscale 命令行客户端。<br>使用场景：需要在 Linux、Windows 或 macOS 设备间建立私有 VPN 网络时可用，例如通过命令行管理节点。 | 组建私有网络、VPN、WireGuard、tailscaled、2FA | 其他 |
 | [VirtualHotBar/NetMount](https://github.com/VirtualHotBar/NetMount) | NetMount 是一个基于 Rclone 和 OpenList 统一管理和挂载云存储的应用。<br>使用场景：当你有多个云存储需要挂载，又不想分别管理时，可以用 NetMount 集中处理。 | 云存储挂载、多云存储管理、Rclone、OpenList、Tauri | 其他 |
 | [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | 收录可直接打开的 Claude Fable 5.2 游戏、3D 世界、网页作品及视频演示。<br>使用场景：当你想浏览或寻找由 Claude Fable 5.2 制作的可玩作品时，可查看其中的像素银河恶魔城和竞技场射击游戏。 | 浏览器游戏、3D 场景、Claude Fable 5.2、WebGL、创意编程 | 界面与网页 |
@@ -61,7 +62,7 @@
 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | DeepInfer 是面向 DeepSeek-V4.1-Flash 的高性能离线推理框架，提供并行、调度与结构化输出等能力。<br>使用场景：当你要在 NVIDIA SM100 或 Huawei Ascend 950 上进行离线推理，并需要确定性采样或 JSON Schema 输出时，可使用它。 | 离线推理、并行推理、结构化输出、Deterministic sampling、DeepSeek-V4.1-Flash | 本地大模型 / AI与智能体 |
 | [GF007/game-rebuild-kit](https://github.com/GF007/game-rebuild-kit) | 用于借助 AI 分析游戏行为并重建其逻辑、动画、物理与渲染系统。<br>使用场景：当你要追踪角色资源到动画、次级运动和渲染的关系时，可参考其角色动画与渲染案例。 | 游戏分析、游戏重建、反向工程、agent-skills、computer-graphics | 游戏开发 |
 | [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | 这是一个通过 DeepSeek API 在浏览器中直接运行的静态聊天演示，无需后端或构建即可本地使用。<br>使用场景：需要快速验证 DeepSeek API 聊天效果，或下载后双击 index.html 在本地试用时可以使用。 | 聊天对话、静态网页、DeepSeek API、浏览器直连 | 其他 |
-| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices. |  | 其他 |
+| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 在 Windows 10/11 任务栏显示无线鼠标、耳机、键盘和手柄的电量，并支持多品牌与蓝牙设备。<br>使用场景：当你想免装厂商软件监控 Logitech 鼠标或 Xbox 手柄电量时，可用它在任务栏查看并接收低电量提醒。 | 无线设备电量、Windows任务栏、Bluetooth、HeadsetControl | 其他 |
 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger 是运行在个人电脑上的本地个人智能代理，可调用本地大模型、记忆资料并主动处理任务。<br>使用场景：当你想在 Mac 或 PC 上运行本地模型、检索个人资料并跟进邮件或日历事项时可用。 | 本地大模型、个人代理、PolyStrata、proactive-agent | 本地大模型 / AI与智能体 |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 将 Node.js、Python、C、Go、Ruby、Java 或 Kotlin 应用逐步重写为 Rust，并用录制行为验证兼容性。<br>使用场景：当你想把现有 Node.js 服务或性能瓶颈迁移到 Rust，并确保输出与原程序一致时可用。 | 代码迁移、Rust、行为等价验证、napi-rs、PyO3 | AI与智能体 / 开发工具 |
 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 这是 Modern Web Guidance 的源仓库，用于编写、校准和评估向编码代理提供 Web 最佳实践与浏览器兼容性数据的技能。<br>使用场景：当你想新增一条现代 Web 开发建议，并评估它能否引导编码代理避免过时写法时，可以使用这个仓库。 | Modern Web Guidance、编码代理、浏览器兼容性、Web 最佳实践、技能评估 | AI与智能体 / 界面与网页 |
@@ -184,7 +185,7 @@
 | [dabeng/OrgChart](https://github.com/dabeng/OrgChart) | OrgChart 是一个原生 JavaScript 组件，可将本地或远程 JSON 数据渲染为可展开、折叠和编辑的树状组织架构图。<br>使用场景：当你需要通过拖拽调整部门节点的上下级关系，并将修改后的层级保存为 JSON 时，可以使用它。 | 组织架构图、树状图、拖拽编辑、JavaScript、JSON | 其他 |
 | [alchaincyf/alchaincyf](https://github.com/alchaincyf/alchaincyf) | 汇集鸟类贴纸数据、Agent Skill、浏览器与Mac原生应用操作等项目及教程。<br>使用场景：当你要查鸟类分布，或让Agent操作Chrome、Mac应用时，可以从这里选择相关项目。 | 鸟类数据、Agent Skill、Chrome自动化、Mac原生应用、观鸟点 | 其他 |
 | [niqibiao/unity-csharpconsole](https://github.com/niqibiao/unity-csharpconsole) | 在 Unity 编辑器和运行时提供基于 Roslyn 的交互式 C# REPL，可即时执行代码并访问项目状态。<br>使用场景：需要在 Play Mode 暂停时检查瞬时状态，或将代码远程执行到连接的 Player 时使用。 | Unity调试、C# REPL、Roslyn、运行时执行、HybridCLR | 游戏开发 |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 在本地电脑运行 AI，支持聊天、编程、图像输入及本机 OpenAI/Anthropic API。<br>使用场景：当你想无账号在 Windows 或 Linux 上运行模型并接入编码工具时可用，例如调用本机 OpenAI API。 | 本地AI、AI编程、图像输入、OpenAI API、Strata | 本地大模型 |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 在本地电脑运行 AI，支持聊天、编程、图像输入及本机 OpenAI/Anthropic API。<br>使用场景：当你想无账号在 Windows 或 Linux 上运行模型并接入编码工具时可用，例如调用本机 OpenAI API。 | 本地AI、AI编程、图像输入、OpenAI API、Strata | 本地大模型 / AI与智能体 |
 | [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) | TRELLIS 用文本或图像提示生成高质量三维资产，并可输出 Radiance Fields、3D Gaussians 和 mesh 等格式。<br>使用场景：当你要把图像或文字提示转成可导出的 GLB 网格或 3D Gaussian 资产时可以使用它。 | 图生3D、文生3D、3D Gaussians、Radiance Fields、GLB网格 | 其他 |
 | [Friedrich-M/UniMate](https://github.com/Friedrich-M/UniMate) | UniMate 是一个根据文本生成动作、统一驱动多种骨骼拓扑角色的动画模型与训练推理代码。<br>使用场景：当你要让四足、鸟类或昆虫等不同骨骼角色按文字描述生成动作时可以使用它。 | 骨骼动画、文本生成动作、多骨骼拓扑、UniML3D、GLB | 其他 |
 | [morluto/rea](https://github.com/morluto/rea) | REA 通过 MCP 连接多种分析工具，逆向检查二进制、应用与运行时行为并呈现证据。<br>使用场景：当你想在没有源代码时查明应用功能实现，可用它分析原生程序、Electron 应用或网站。 | 逆向分析、二进制分析、MCP、Electron、Ghidra | AI与智能体 / 界面与网页 / 开发工具 |

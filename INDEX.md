@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-04T02:04:22+00:00。当前 Star：253。
+最后成功同步：2026-12-05T09:12:59+00:00。当前 Star：254。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -80,6 +80,7 @@
 | [steipete/summarize](https://github.com/steipete/summarize) | 从网页、文件、YouTube、播客及其他音视频中提取正文并生成摘要，支持 Node.js CLI 和浏览器侧栏。<br>使用场景：当你想快速了解一篇网页或一段 YouTube 内容而不必完整阅读或观看时可以使用它。 | 内容摘要、网页提取、YouTube、Node.js CLI | AI与智能体 / 开发工具 |
 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | Hypit 让 AI 代理用 SVML 编写和渲染视频工作流，可从现有视频、模板或文字描述起步，并按词对齐字幕、补充镜头和特效。<br>使用场景：当你想沿用参考视频的剪辑结构，替换台词和补充镜头并批量导出多个版本时，可以使用 Hypit。 | 视频复刻、批量生成视频、字幕对齐、SVML、Claude Code | AI与智能体 |
 | [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Pixelle-Video根据主题或固定文案，自动生成配图、语音、背景音乐并合成短视频。<br>使用场景：当你想把“为什么我们还没有找到外星文明”等主题快速制作成解说视频时可以使用。 | 短视频生成、AI文案、ComfyUI、TTS、视频合成 | AI与智能体 |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 在本地电脑运行 AI，支持聊天、编程、图像输入及本机 OpenAI/Anthropic API。<br>使用场景：当你想无账号在 Windows 或 Linux 上运行模型并接入编码工具时可用，例如调用本机 OpenAI API。 | 本地AI、AI编程、图像输入、OpenAI API、Strata | 本地大模型 / AI与智能体 |
 | [morluto/rea](https://github.com/morluto/rea) | REA 通过 MCP 连接多种分析工具，逆向检查二进制、应用与运行时行为并呈现证据。<br>使用场景：当你想在没有源代码时查明应用功能实现，可用它分析原生程序、Electron 应用或网站。 | 逆向分析、二进制分析、MCP、Electron、Ghidra | AI与智能体 / 界面与网页 / 开发工具 |
 | [HRuiCcc/RuiC-card-skill](https://github.com/HRuiCcc/RuiC-card-skill) | 将一句话或参考图自动生成带分层景深、视点流光的3D全息闪卡网页及可编辑Blender工程。<br>使用场景：当你想把角色或插画制成可拖拽旋转的网页闪卡，并保留分层素材与源工程时使用。 | 3D闪卡、全息材质、Blender、Three.js、多模态生成 | AI与智能体 |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 通过大语言模型辅助控制 Blender，进行 3D 建模、场景创建与场景操作。<br>使用场景：需要用 Claude 等大语言模型在 Blender 中按提示创建或修改 3D 场景时可使用。 | 3D建模、场景创建、Blender、LLM、MCP | AI与智能体 |
@@ -109,7 +110,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
-| [tailscale/tailcat](https://github.com/tailscale/tailcat) | like netcat, but over Tailscale&#x27;s data plane, without Tailscale&#x27;s control plane |  | 其他 |
+| [tailscale/tailcat](https://github.com/tailscale/tailcat) | Tailcat 是基于 Tailscale 数据平面的 netcat 式 CLI 和 Go 库，通过 WireGuard 加密连接两台机器。<br>使用场景：需要在无 Tailscale 账号和管理员权限时传输文件或文本，可让一端监听并分享地址供另一端连接。 | 点对点传输、WireGuard、DERP、NAT 穿透、Go | 其他 |
 | [tailscale/tailscale](https://github.com/tailscale/tailscale) | 基于 WireGuard 构建跨平台私有网络，提供 tailscaled 守护进程与 tailscale 命令行客户端。<br>使用场景：需要在 Linux、Windows 或 macOS 设备间建立私有 VPN 网络时可用，例如通过命令行管理节点。 | 组建私有网络、VPN、WireGuard、tailscaled、2FA | 其他 |
 | [VirtualHotBar/NetMount](https://github.com/VirtualHotBar/NetMount) | NetMount 是一个基于 Rclone 和 OpenList 统一管理和挂载云存储的应用。<br>使用场景：当你有多个云存储需要挂载，又不想分别管理时，可以用 NetMount 集中处理。 | 云存储挂载、多云存储管理、Rclone、OpenList、Tauri | 其他 |
 | [mrbumpy409/GeneralUser-GS](https://github.com/mrbumpy409/GeneralUser-GS) | GeneralUser GS 是兼容 Roland GS 与 General MIDI 的 SoundFont 音色库，用于作曲、播放 MIDI 文件和复古游戏。<br>使用场景：当需要低内存占用的 GM/GS 音色来播放 MIDI 文件或为复古游戏配乐时，可以使用它。 | MIDI播放、复古游戏音频、SoundFont、General MIDI、Roland GS | 其他 |
@@ -130,7 +131,7 @@
 | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | Kazumi 是一款基于自定义规则采集番剧并跨平台在线观看的 Flutter 应用，支持弹幕与实时超分辨率。<br>使用场景：需要用自定义 Xpath 规则检索并播放不同视频源的番剧时，可以使用 Kazumi。 | 番剧在线观看、自定义规则、Xpath、Flutter、弹幕 | 其他 |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | CLI-Anything 为现有软件构建命令行接口，并通过 CLI-Hub 提供发现、安装和管理功能，让 AI 智能体能够操作这些软件。<br>使用场景：需要让智能体批量将文档转换为 PDF 时，可以安装 LibreOffice CLI，让智能体调用其无界面转换功能。 | 智能体软件自动化、命令行接口生成、CLI-Anything、CLI-Hub、Claude Code | 其他 |
 | [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | 这是一个通过 DeepSeek API 在浏览器中直接运行的静态聊天演示，无需后端或构建即可本地使用。<br>使用场景：需要快速验证 DeepSeek API 聊天效果，或下载后双击 index.html 在本地试用时可以使用。 | 聊天对话、静态网页、DeepSeek API、浏览器直连 | 其他 |
-| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices. |  | 其他 |
+| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 在 Windows 10/11 任务栏显示无线鼠标、耳机、键盘和手柄的电量，并支持多品牌与蓝牙设备。<br>使用场景：当你想免装厂商软件监控 Logitech 鼠标或 Xbox 手柄电量时，可用它在任务栏查看并接收低电量提醒。 | 无线设备电量、Windows任务栏、Bluetooth、HeadsetControl | 其他 |
 | [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 用于在自有光猫上提取当前有效凭据、识别固件并提供分家族排障建议，主支持 UNG220Z。<br>使用场景：当你维护自有的 UNG220Z 光猫、需要找回管理密码或迁移宽带配置时可使用。 | 找回管理密码、宽带配置迁移、UNG220Z、ontkit、Telnet | 其他 |
 | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | billion-context 在智能体与模型 API 之间增量压缩对话历史，并支持按需恢复原文，让长会话在有限的上下文窗口内持续运行。<br>使用场景：用 Codex 连续多天修改同一代码库，既不想因历史过长而重开会话，又需要随时找回早期的修改细节时，可以使用它。 | 上下文压缩、长会话、前缀缓存、acp-kernel、Codex | 其他 |
 | [geeklee/srt-whiteboard-animation](https://github.com/geeklee/srt-whiteboard-animation) | 将 SRT 字幕转成暖米黄纸底的白板手绘 MP4，按字幕叙事顺序分区绘制，先描线再上色。<br>使用场景：当你想把课程讲解字幕做成分幕动画，并在渲染前预览和调整各元素的出场时机时，可以用它。 | SRT、白板手绘动画、字幕转视频、分区遮罩、流式笔迹 | 其他 |
@@ -248,7 +249,7 @@
 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 本地运行的 AI 语音工作室，可克隆声音、生成语音并向任意应用听写。<br>使用场景：当你想用克隆声音生成多语言音频，或用全局快捷键向任意文本框听写时可用。 | 语音克隆、语音生成、听写、Qwen3-TTS、Whisper | 本地大模型 / AI与智能体 |
 | [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | Fish Speech 是一个用于将文本转换为语音的 TTS 项目，涉及 VITS、VALLE 等语音合成技术。<br>使用场景：当你需要把文字内容合成为语音时，例如使用 TTS 流程生成语音，可以使用它。 | 文本转语音、语音合成、TTS、VITS、VALLE | 本地大模型 |
 | [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | FreeToken 是面向消费级硬件的边缘原生 MoE 推理引擎，可本地运行超大规模开放权重模型。<br>使用场景：当你想在游戏电脑上运行 290B 级 MoE 模型并接入 Codex 等工具调用代理时可使用它。 | 本地大模型推理、MoE、KV cache、专家缓存、OpenAI API | 本地大模型 |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 在本地电脑运行 AI，支持聊天、编程、图像输入及本机 OpenAI/Anthropic API。<br>使用场景：当你想无账号在 Windows 或 Linux 上运行模型并接入编码工具时可用，例如调用本机 OpenAI API。 | 本地AI、AI编程、图像输入、OpenAI API、Strata | 本地大模型 |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 在本地电脑运行 AI，支持聊天、编程、图像输入及本机 OpenAI/Anthropic API。<br>使用场景：当你想无账号在 Windows 或 Linux 上运行模型并接入编码工具时可用，例如调用本机 OpenAI API。 | 本地AI、AI编程、图像输入、OpenAI API、Strata | 本地大模型 / AI与智能体 |
 
 ## 游戏开发
 
@@ -296,6 +297,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [Eddycrack864/UVR5-UI](https://github.com/Eddycrack864/UVR5-UI) | 基于 Gradio 的 UVR5 界面，可用多种模型将音频或视频分离为人声、伴奏等音轨。<br>使用场景：需要批量处理歌曲并提取人声或伴奏，或从 yt_dlp 支持的网站分离音频时可用。 | 人声分离、伴奏提取、Demucs v4、MDX-NET、yt_dlp | 界面与网页 |
 | [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | 收录可直接打开的 Claude Fable 5.2 游戏、3D 世界、网页作品及视频演示。<br>使用场景：当你想浏览或寻找由 Claude Fable 5.2 制作的可玩作品时，可查看其中的像素银河恶魔城和竞技场射击游戏。 | 浏览器游戏、3D 场景、Claude Fable 5.2、WebGL、创意编程 | 界面与网页 |
 | [heydamir/unslop](https://github.com/heydamir/unslop) | unslop 是面向 Claude Code、Codex 和 Google Antigravity 的技能，用于识别 AI 生成界面的常见设计问题，并按产品定位分轮改进。<br>使用场景：当上线的落地页有突兀的发光效果和不一致的间距，而你手头只有网址时，可以用它审查页面并找出改进点。 | AI 界面改版、UI 设计审查、Claude Code、Codex、Google Antigravity | 界面与网页 |
 | [pmndrs/drei](https://github.com/pmndrs/drei) | 为 @react-three/fiber 提供相机、控制器、几何体、材质等可直接使用的组件与抽象。<br>使用场景：当你要在 React Three Fiber 场景中加入相机控制或反射材质时，可使用 CameraControls 与 MeshReflectorMaterial。 | react-three-fiber、3D场景、相机控制、CameraControls、MeshReflectorMaterial | 界面与网页 |
