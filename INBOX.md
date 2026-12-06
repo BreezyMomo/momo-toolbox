@@ -1,6 +1,6 @@
 # 待整理清单
 
-最后成功同步：2026-12-05T09:12:59+00:00。共 254 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-06T08:57:50+00:00。共 254 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
@@ -178,7 +178,7 @@
 | [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Pixelle-Video根据主题或固定文案，自动生成配图、语音、背景音乐并合成短视频。<br>使用场景：当你想把“为什么我们还没有找到外星文明”等主题快速制作成解说视频时可以使用。 | 短视频生成、AI文案、ComfyUI、TTS、视频合成 | AI与智能体 |
 | [shuimo-design/color](https://github.com/shuimo-design/color) | 水墨风中国传统色颜色库，提供中国传统色彩的配色参考。<br>使用场景：需要查找或参考中国传统色时，可以用它辅助选择水墨风配色。 | 中国传统色、配色参考、chinese-traditional、color | 其他 |
 | [zerosoul/chinese-colors](https://github.com/zerosoul/chinese-colors) | Chinese Color 提供中国传统颜色的在线查询、分类、HEX复制、收藏及配色卡片功能。<br>使用场景：需要为网页设计查找中国传统色并复制其HEX值时，可用它浏览并收藏颜色。 | 中国传统色、配色查询、HEX、React、PWA | 界面与网页 |
-| [nevertoday/zhongguo-traditional-colors](https://github.com/nevertoday/zhongguo-traditional-colors) | 提供742种中华传统色的检索、配色、场景测试及主题导出工作空间。<br>使用场景：当你要把一个传统色用于网页界面时，可用 Theme Forge 生成明暗 shadcn 主题与 globals.css。 | 中华传统色、配色生成、场景测试、Theme Forge、shadcn | 其他 |
+| [nevertoday/world-traditional-colors](https://github.com/nevertoday/world-traditional-colors) | 提供742种中华传统色的检索、配色、场景测试及主题导出工作空间。<br>使用场景：当你要把一个传统色用于网页界面时，可用 Theme Forge 生成明暗 shadcn 主题与 globals.css。 | 中华传统色、配色生成、场景测试、Theme Forge、shadcn | 其他 |
 | [chroma-cathay/chinese-color-atlas](https://github.com/chroma-cathay/chinese-color-atlas) | 提供中国传统色参考样本，并导出 CSS、Tailwind、Figma 和 Procreate 资源。<br>使用场景：需要为中文审美项目测试色彩令牌时，可用其 CSS 或 Figma 样本验证配色。 | 中国传统色、配色设计、CSS variables、Tailwind、Figma | 界面与网页 |
 | [RapidAI/RapidOCR](https://github.com/RapidAI/RapidOCR) | RapidOCR 将 PaddleOCR 模型转换为 ONNX，提供多语言、多平台的快速离线文字识别。<br>使用场景：需要在 Python、C++、Java 或 C# 应用中离线识别中英文文本时，可以使用它。 | 文字识别、离线OCR、ONNX Runtime、PaddleOCR | 其他 |
 | [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | FreeToken 是面向消费级硬件的边缘原生 MoE 推理引擎，可本地运行超大规模开放权重模型。<br>使用场景：当你想在游戏电脑上运行 290B 级 MoE 模型并接入 Codex 等工具调用代理时可使用它。 | 本地大模型推理、MoE、KV cache、专家缓存、OpenAI API | 本地大模型 |

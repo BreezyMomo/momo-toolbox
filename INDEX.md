@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-05T09:12:59+00:00。当前 Star：254。
+最后成功同步：2026-12-06T08:57:50+00:00。当前 Star：254。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -180,7 +180,7 @@
 | [XXLDinosaur/SurfaceStudio](https://github.com/XXLDinosaur/SurfaceStudio) | Surface Studio 是 Windows 本地材质与 HDR 环境管理器，可管理 PBR、贴图和 HDR，并连接 Blender 与 SketchUp。<br>使用场景：当你要从本地图库整理材质或 HDR，并拖入 Blender 场景作为材质或渲染环境时可使用。 | 材质管理、HDR环境、PBR、Blender、SketchUp | 其他 |
 | [rough-stuff/rough](https://github.com/rough-stuff/rough) | 用于创建具有手绘、草图风格外观的 Canvas 和 SVG 图形。<br>使用场景：当你需要在 HTML5 Canvas 或 SVG 中绘制带草图效果的图形时可以使用它。 | 手绘图形、Canvas、SVG、svg-path | 其他 |
 | [shuimo-design/color](https://github.com/shuimo-design/color) | 水墨风中国传统色颜色库，提供中国传统色彩的配色参考。<br>使用场景：需要查找或参考中国传统色时，可以用它辅助选择水墨风配色。 | 中国传统色、配色参考、chinese-traditional、color | 其他 |
-| [nevertoday/zhongguo-traditional-colors](https://github.com/nevertoday/zhongguo-traditional-colors) | 提供742种中华传统色的检索、配色、场景测试及主题导出工作空间。<br>使用场景：当你要把一个传统色用于网页界面时，可用 Theme Forge 生成明暗 shadcn 主题与 globals.css。 | 中华传统色、配色生成、场景测试、Theme Forge、shadcn | 其他 |
+| [nevertoday/world-traditional-colors](https://github.com/nevertoday/world-traditional-colors) | 提供742种中华传统色的检索、配色、场景测试及主题导出工作空间。<br>使用场景：当你要把一个传统色用于网页界面时，可用 Theme Forge 生成明暗 shadcn 主题与 globals.css。 | 中华传统色、配色生成、场景测试、Theme Forge、shadcn | 其他 |
 | [RapidAI/RapidOCR](https://github.com/RapidAI/RapidOCR) | RapidOCR 将 PaddleOCR 模型转换为 ONNX，提供多语言、多平台的快速离线文字识别。<br>使用场景：需要在 Python、C++、Java 或 C# 应用中离线识别中英文文本时，可以使用它。 | 文字识别、离线OCR、ONNX Runtime、PaddleOCR | 其他 |
 | [dabeng/OrgChart](https://github.com/dabeng/OrgChart) | OrgChart 是一个原生 JavaScript 组件，可将本地或远程 JSON 数据渲染为可展开、折叠和编辑的树状组织架构图。<br>使用场景：当你需要通过拖拽调整部门节点的上下级关系，并将修改后的层级保存为 JSON 时，可以使用它。 | 组织架构图、树状图、拖拽编辑、JavaScript、JSON | 其他 |
 | [alchaincyf/alchaincyf](https://github.com/alchaincyf/alchaincyf) | 汇集鸟类贴纸数据、Agent Skill、浏览器与Mac原生应用操作等项目及教程。<br>使用场景：当你要查鸟类分布，或让Agent操作Chrome、Mac应用时，可以从这里选择相关项目。 | 鸟类数据、Agent Skill、Chrome自动化、Mac原生应用、观鸟点 | 其他 |
