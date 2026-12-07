@@ -1,6 +1,6 @@
 # 待整理清单
 
-最后成功同步：2026-12-06T08:57:50+00:00。共 254 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-07T09:56:12+00:00。共 253 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
@@ -153,7 +153,6 @@
 | [hooosberg/DockTouchBar](https://github.com/hooosberg/DockTouchBar) | DockTouchBar 将 macOS Dock 放到 Touch Bar，支持切换、最小化、退出应用并显示 AI agent 状态。<br>使用场景：需要在 Touch Bar 上管理应用或观察 Claude Code、Codex 等 agent 工作状态时可用。 | Touch Bar、应用切换、窗口最小化、Swift、AppKit | 其他 |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 为 AI Agent 提供跨平台互联网搜索、网页阅读及视频字幕转写能力。<br>使用场景：当 Agent 需要读取小红书、X、GitHub 或 YouTube 内容时可使用。 | AI联网、网页搜索、YouTube字幕、bili-cli、Jina Reader | AI与智能体 / 开发工具 |
 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | TradingAgents 是一个金融交易研究框架，借助多个 LLM 智能体协同分析基本面、市场情绪、新闻和技术指标，形成经风险评估的交易决策。<br>使用场景：当你想用各分析日期当时已公开的数据，对一组股票在多个历史日期的交易决策进行回测时，可以使用它。 | 交易回测、多智能体、基本面分析、LLM、SEC EDGAR | AI与智能体 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 本地运行的 AI 语音工作台，支持语音克隆、语音设计、视频配音、听写转写和有声内容批处理。<br>使用场景：需要无账号依托本地模型完成视频翻译配音或批量制作有声书时可用它。 | 视频配音、语音克隆、语音转写、OmniVoice、MCP | 本地大模型 / AI与智能体 / 界面与网页 |
 | [facebookresearch/flow_matching](https://github.com/facebookresearch/flow_matching) | 用于在 PyTorch 中实现连续与离散 Flow Matching，并提供文本和图像示例。<br>使用场景：当你需要参考文本或图像模态的连续、离散 Flow Matching 实现时，可以使用它。 | 流匹配、PyTorch、Flow Matching、离散流匹配 | 其他 |
 | [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | 基于倪海厦《天纪》体系的紫微斗数排盘引擎，提供排盘算法、四化系统、格局知识库和古籍数据。<br>使用场景：需要按出生日期生成命盘并研究四化或格局时，可用其算法和知识库进行分析。 | 紫微斗数排盘、四化系统、zi-wei-dou-shu、格局知识库、TypeScript | 其他 |
 | [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) | 将 Scenario 的图像、视频、3D、PBR 材质、音频和 360 环境生成功能集成到 Blender 中，并支持场景构图与本地 MCP 服务。<br>使用场景：需要在 Blender 中依据场景截图、选定网格或文字描述生成素材并搭建灰盒布局时使用。 | Blender扩展、生成3D资产、PBR材质、MCP server、Scenario | AI与智能体 |

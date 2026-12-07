@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-06T08:57:50+00:00。当前 Star：254。
+最后成功同步：2026-12-07T09:56:12+00:00。当前 Star：253。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -71,7 +71,6 @@
 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scrapling 是一个 Python 网页采集框架，支持抓取静态和 JavaScript 渲染的页面、提取数据、并发爬取和导出结果。<br>使用场景：当你需要按站点地图批量采集网页、用 XPath 提取指定字段并导出为 CSV 时，可以使用它。 | 网页采集、并发爬取、Python、XPath、MCP | AI与智能体 / 界面与网页 / 开发工具 |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 为 AI Agent 提供跨平台互联网搜索、网页阅读及视频字幕转写能力。<br>使用场景：当 Agent 需要读取小红书、X、GitHub 或 YouTube 内容时可使用。 | AI联网、网页搜索、YouTube字幕、bili-cli、Jina Reader | AI与智能体 / 开发工具 |
 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | TradingAgents 是一个金融交易研究框架，借助多个 LLM 智能体协同分析基本面、市场情绪、新闻和技术指标，形成经风险评估的交易决策。<br>使用场景：当你想用各分析日期当时已公开的数据，对一组股票在多个历史日期的交易决策进行回测时，可以使用它。 | 交易回测、多智能体、基本面分析、LLM、SEC EDGAR | AI与智能体 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 本地运行的 AI 语音工作台，支持语音克隆、语音设计、视频配音、听写转写和有声内容批处理。<br>使用场景：需要无账号依托本地模型完成视频翻译配音或批量制作有声书时可用它。 | 视频配音、语音克隆、语音转写、OmniVoice、MCP | 本地大模型 / AI与智能体 / 界面与网页 |
 | [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) | 将 Scenario 的图像、视频、3D、PBR 材质、音频和 360 环境生成功能集成到 Blender 中，并支持场景构图与本地 MCP 服务。<br>使用场景：需要在 Blender 中依据场景截图、选定网格或文字描述生成素材并搭建灰盒布局时使用。 | Blender扩展、生成3D资产、PBR材质、MCP server、Scenario | AI与智能体 |
 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 本地运行的 AI 语音工作室，可克隆声音、生成语音并向任意应用听写。<br>使用场景：当你想用克隆声音生成多语言音频，或用全局快捷键向任意文本框听写时可用。 | 语音克隆、语音生成、听写、Qwen3-TTS、Whisper | 本地大模型 / AI与智能体 |
 | [t8y2/dbx](https://github.com/t8y2/dbx) | DBX 是一个约 25 MB 的跨平台数据库与消息中间件管理客户端，支持 100+ 数据源、SQL 编辑、AI 助手和 MCP。<br>使用场景：当你需要在同一界面连接 MySQL、Redis 或 Kafka 并借助 AI 编写 SQL 时，可用 DBX。 | 数据库管理、SQL 查询、MySQL、Kafka、MCP | AI与智能体 / 界面与网页 / 开发工具 |
@@ -245,7 +244,6 @@
 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger 是运行在个人电脑上的本地个人智能代理，可调用本地大模型、记忆资料并主动处理任务。<br>使用场景：当你想在 Mac 或 PC 上运行本地模型、检索个人资料并跟进邮件或日历事项时可用。 | 本地大模型、个人代理、PolyStrata、proactive-agent | 本地大模型 / AI与智能体 |
 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Basalt 是面向 NVIDIA Blackwell GPU 的本地大语言模型推理引擎，支持 OpenAI 与 Anthropic API。<br>使用场景：需要在 Linux 或 Windows x64 上用 Blackwell GPU 部署 Qwen3.8 等模型时可使用。 | 本地推理、大语言模型、NVIDIA Blackwell、OpenAI API、Anthropic API | 本地大模型 |
 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ComfyUI 是一个以可视化节点图搭建工作流的 AI 内容生成与编辑引擎，支持在本地运行图像、视频、音频和三维模型。<br>使用场景：想复现一张由 ComfyUI 生成的图片时，可以把图片拖入画布，恢复原始工作流和随机种子。 | AI 图像生成、节点工作流、本地推理、Stable Diffusion、Flux.1 | 本地大模型 / AI与智能体 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 本地运行的 AI 语音工作台，支持语音克隆、语音设计、视频配音、听写转写和有声内容批处理。<br>使用场景：需要无账号依托本地模型完成视频翻译配音或批量制作有声书时可用它。 | 视频配音、语音克隆、语音转写、OmniVoice、MCP | 本地大模型 / AI与智能体 / 界面与网页 |
 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 本地运行的 AI 语音工作室，可克隆声音、生成语音并向任意应用听写。<br>使用场景：当你想用克隆声音生成多语言音频，或用全局快捷键向任意文本框听写时可用。 | 语音克隆、语音生成、听写、Qwen3-TTS、Whisper | 本地大模型 / AI与智能体 |
 | [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | Fish Speech 是一个用于将文本转换为语音的 TTS 项目，涉及 VITS、VALLE 等语音合成技术。<br>使用场景：当你需要把文字内容合成为语音时，例如使用 TTS 流程生成语音，可以使用它。 | 文本转语音、语音合成、TTS、VITS、VALLE | 本地大模型 |
 | [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | FreeToken 是面向消费级硬件的边缘原生 MoE 推理引擎，可本地运行超大规模开放权重模型。<br>使用场景：当你想在游戏电脑上运行 290B 级 MoE 模型并接入 Codex 等工具调用代理时可使用它。 | 本地大模型推理、MoE、KV cache、专家缓存、OpenAI API | 本地大模型 |
@@ -322,7 +320,6 @@
 | [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | 为 Codex 和 Claude Code 提供构建可游玩的 Three.js 浏览器游戏的多专业代理技能包。<br>使用场景：当你想让代理从玩法、画面到测试完整制作浏览器游戏，并自动协调各项技能时可用。 | Three.js游戏开发、Codex、Claude Code、Playwright | AI与智能体 / 界面与网页 |
 | [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons) | 提供超过3400个热门品牌的SVG图标，适合制作品牌标识相关的设计素材。<br>使用场景：制作网站或设计稿需要统一使用各品牌Logo的SVG素材时可以使用。 | 品牌图标、SVG、Logo、品牌素材 | 界面与网页 |
 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scrapling 是一个 Python 网页采集框架，支持抓取静态和 JavaScript 渲染的页面、提取数据、并发爬取和导出结果。<br>使用场景：当你需要按站点地图批量采集网页、用 XPath 提取指定字段并导出为 CSV 时，可以使用它。 | 网页采集、并发爬取、Python、XPath、MCP | AI与智能体 / 界面与网页 / 开发工具 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 本地运行的 AI 语音工作台，支持语音克隆、语音设计、视频配音、听写转写和有声内容批处理。<br>使用场景：需要无账号依托本地模型完成视频翻译配音或批量制作有声书时可用它。 | 视频配音、语音克隆、语音转写、OmniVoice、MCP | 本地大模型 / AI与智能体 / 界面与网页 |
 | [moeru-ai/airi](https://github.com/moeru-ai/airi) | AIRI 是可自托管的 AI 虚拟角色项目，支持实时语音聊天、游戏互动及多平台运行。<br>使用场景：当你想自托管能聊天并参与 Minecraft 或 Factorio 的虚拟角色时可用。 | AI虚拟陪伴、实时语音聊天、Minecraft、Factorio、Live2D | 界面与网页 |
 | [MengTo/threeui](https://github.com/MengTo/threeui) | ThreeUI Community 是一个提供 React 交互式 UI 组件、变体、控制项及源码的 Three.js 组件库。<br>使用场景：当你要在 React 页面加入可调参数的交互式 3D 界面并查看组件源码时可以使用它。 | React组件、UI组件、Three.js、WebGL、shaders | 界面与网页 |
 | [t8y2/dbx](https://github.com/t8y2/dbx) | DBX 是一个约 25 MB 的跨平台数据库与消息中间件管理客户端，支持 100+ 数据源、SQL 编辑、AI 助手和 MCP。<br>使用场景：当你需要在同一界面连接 MySQL、Redis 或 Kafka 并借助 AI 编写 SQL 时，可用 DBX。 | 数据库管理、SQL 查询、MySQL、Kafka、MCP | AI与智能体 / 界面与网页 / 开发工具 |
