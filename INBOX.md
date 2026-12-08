@@ -1,9 +1,10 @@
 # 待整理清单
 
-最后成功同步：2026-12-07T09:56:12+00:00。共 253 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-08T11:55:13+00:00。共 254 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
 | [Eddycrack864/UVR5-UI](https://github.com/Eddycrack864/UVR5-UI) | 基于 Gradio 的 UVR5 界面，可用多种模型将音频或视频分离为人声、伴奏等音轨。<br>使用场景：需要批量处理歌曲并提取人声或伴奏，或从 yt_dlp 支持的网站分离音频时可用。 | 人声分离、伴奏提取、Demucs v4、MDX-NET、yt_dlp | 界面与网页 |
 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | Tailcat 是基于 Tailscale 数据平面的 netcat 式 CLI 和 Go 库，通过 WireGuard 加密连接两台机器。<br>使用场景：需要在无 Tailscale 账号和管理员权限时传输文件或文本，可让一端监听并分享地址供另一端连接。 | 点对点传输、WireGuard、DERP、NAT 穿透、Go | 其他 |
 | [tailscale/tailscale](https://github.com/tailscale/tailscale) | 基于 WireGuard 构建跨平台私有网络，提供 tailscaled 守护进程与 tailscale 命令行客户端。<br>使用场景：需要在 Linux、Windows 或 macOS 设备间建立私有 VPN 网络时可用，例如通过命令行管理节点。 | 组建私有网络、VPN、WireGuard、tailscaled、2FA | 其他 |

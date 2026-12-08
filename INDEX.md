@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-07T09:56:12+00:00。当前 Star：253。
+最后成功同步：2026-12-08T11:55:13+00:00。当前 Star：254。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -8,6 +8,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | T3 Code 将 Claude Code、Codex 等本机编码代理集中到同一界面，可在桌面、网页和手机上管理会话、切换模型和审查代码改动。<br>使用场景：当你在电脑上启动了编码代理任务，离开工位后需要用手机批准代理的下一步操作时，可以用它。 | 编码代理编排、手机远程审批、Git worktree、Claude Code、Codex | AI与智能体 |
 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | OpenGame 将本地编程代理接入游戏制作流程，支持创建和改编游戏、自动试玩验证、多平台发布及导出试玩广告。<br>使用场景：当你想保留现成竖屏小游戏的玩法、替换角色和美术，并将它发布到微信小游戏时，可以用它。 | AI游戏开发、游戏模板改编、试玩广告、Three.js、MCP | 游戏开发 / AI与智能体 |
 | [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | 为 AI 编程助手提供 GLSL 函数库、交互示例、打包器和检查器，用于编写、调试和优化 Shadertoy 与 WebGL2 的程序化着色器。<br>使用场景：当你想用 AI 编程助手制作带积雪、蜿蜒河流和大气透视的山谷场景，并将它打包成单个 Shadertoy 着色器文件时。 | 程序化着色器、着色器调试、GLSL、Shadertoy、WebGL2 | AI与智能体 |
@@ -212,6 +213,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | EGM 是用于软件规格设计与评审的 AI 助手插件，由 Elephant 管理项目上下文并起草规范，Goldfish 独立审查草案及源码资料。<br>使用场景：当需要为代码库起草软件规范并减少上下文偏见时，可用其让独立审查者发现未声明的假设与盲点。 | 软件规格设计、文档评审、AI agents、Claude Code、multi-agent | AI与智能体 / 开发工具 |
 | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | FFmpeg 提供音视频、字幕和元数据的处理、转换、流式传输及分析库与命令行工具。<br>使用场景：当你需要用命令行转换视频格式、处理音频或检查媒体信息时，可以使用它。 | 音视频处理、格式转换、FFmpeg、ffprobe、libavfilter | 开发工具 |
 | [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | LoopForge 是自托管的软件交付工作区，可编排编码代理、角色、Docker 沙箱、SOP 和人工审批来产出代码或 PR。<br>使用场景：当团队要把修复、测试、评审和人工批准固化为可暂停、可重试的重复流程时可用。 | 代码代理编排、SOP、Docker sandbox、Human-gate、PR交付 | AI与智能体 / 开发工具 |
