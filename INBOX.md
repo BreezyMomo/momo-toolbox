@@ -1,9 +1,10 @@
 # 待整理清单
 
-最后成功同步：2026-12-10T15:27:38+00:00。共 255 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-11T16:32:46+00:00。共 256 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [chroma-core/chroma](https://github.com/chroma-core/chroma) | Chroma 是面向 AI 应用的搜索数据基础设施，其托管服务支持无服务器向量检索、混合检索和全文搜索。<br>使用场景：当你为 AI 应用添加文档搜索，希望同时按语义相似度和关键词查找内容时，可以用它。 | 向量检索、混合检索、全文搜索、Chroma Cloud、AI | AI与智能体 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
 | [Eddycrack864/UVR5-UI](https://github.com/Eddycrack864/UVR5-UI) | 基于 Gradio 的 UVR5 界面，可用多种模型将音频或视频分离为人声、伴奏等音轨。<br>使用场景：需要批量处理歌曲并提取人声或伴奏，或从 yt_dlp 支持的网站分离音频时可用。 | 人声分离、伴奏提取、Demucs v4、MDX-NET、yt_dlp | 界面与网页 |
 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | Tailcat 是基于 Tailscale 数据平面的 netcat 式 CLI 和 Go 库，通过 WireGuard 加密连接两台机器。<br>使用场景：需要在无 Tailscale 账号和管理员权限时传输文件或文本，可让一端监听并分享地址供另一端连接。 | 点对点传输、WireGuard、DERP、NAT 穿透、Go | 其他 |
