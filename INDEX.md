@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-12T15:41:06+00:00。当前 Star：256。
+最后成功同步：2026-12-13T14:32:14+00:00。当前 Star：256。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -39,7 +39,7 @@
 | [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | OpenMotion 用 AI 代理将参考视频重制为融入自有品牌素材和文案的可编辑动效，支持调整时序并导出 MP4。<br>使用场景：已有一段产品发布视频作为参考，想沿用它的镜头节奏和转场来制作自己的产品演示时，可以用它。 | 视频复刻、品牌动效、HTML 动画、Motion.md、MCP | AI与智能体 |
 | [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | 为 Claude Code、Codex 等 AI 编程代理提供跨平台持久化语义记忆、检索与技能沉淀。<br>使用场景：当你需要让不同代理共享历史对话、恢复中断工作或检索旧调试决策时，可用其 Markdown 记忆与 Milvus 索引。 | AI编程代理、持久化记忆、语义检索、Milvus、Claude Code | AI与智能体 / 知识与效率 |
 | [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) | 用于在 DeepSeek Harness 中洞察和管理 Agent 上下文生命周期及多 Agent 协作。<br>使用场景：当你需要查看近 7 天 Token、成本、会话组成和 Agent 网络时可使用。 | 上下文管理、上下文洞察、DeepSeek Harness、Multi-Agent、/context | AI与智能体 |
-| [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 为 DSH 提供可由第三方插件扩展的右侧栏和底部工作台，集成文件编辑与预览、Git、终端、子代理任务和侧边对话。<br>使用场景：当你想在 DSH 会话中查看某个分支的提交历史和差异，又不想切换当前分支时，可以使用它。 | DSH、侧边栏扩展、文件编辑、Git Graph、子代理任务 | AI与智能体 / 开发工具 |
+| [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 为 DSH 提供可由第三方插件扩展的右侧栏和底部工作台，集成文件编辑与预览、Git、终端、子代理任务和侧边对话。<br>使用场景：当你想在 DSH 会话中查看某个分支的提交历史和差异，又不想切换当前分支时，可以使用它。 | DSH、侧边栏扩展、文件编辑、Git Graph、子代理任务 | AI与智能体 |
 | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | 为 DeepSeek Harness 提供可浏览、搜索和一键安装更新社区插件及主题的可视化市场。<br>使用场景：当你需要在 DeepSeek Harness 中查找社区插件或安装可即时切换的主题时，可以使用它。 | DeepSeek Harness、插件市场、插件安装、主题切换 | AI与智能体 |
 | [larashero3-dotcom/lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts) | 面向兼容 SKILL.md 的 AI agent，将数据生成可交互 HTML 图表、PPT 演示和整页报告。<br>使用场景：当你在 Claude Code 或 Codex 中需把数据做成周报、PPT 或年报时可使用，例如生成 16:9 HTML 演示。 | 数据可视化、PPT生成、报告生成、Claude Code、ECharts | AI与智能体 |
 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 这是一个面向 Claude Code 和 Codex 的视频制作技能，用 Remotion 将真实产品页面截图和文案制成带节拍同步与音效的可编辑宣传片。<br>使用场景：当你要把现有产品页面做成宣传片，并希望在 JianYing 中继续调整镜头、字幕和音轨时，可以用它。 | 产品宣传片、节拍同步、Remotion、Codex、JianYing | AI与智能体 / 界面与网页 |
@@ -224,7 +224,6 @@
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 让编码代理通过 MCP 或 CLI 控制并检查 Chrome，执行自动化、调试与性能分析。<br>使用场景：当你需要代理分析网络请求并定位 Chrome 控制台错误时，可以使用它。 | 浏览器自动化、Chrome DevTools、MCP、性能分析、网络调试 | AI与智能体 / 开发工具 |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 跨平台检索 Reddit、X、YouTube 等来源，按互动信号评分并由 AI 汇总近30天信息。<br>使用场景：准备销售会议或人物会面，需了解对象近期动态、讨论与公开视频内容时可用。 | 热点调研、Reddit、Polymarket、AI agent | AI与智能体 / 开发工具 |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 将 Node.js、Python、C、Go、Ruby、Java 或 Kotlin 应用逐步重写为 Rust，并用录制行为验证兼容性。<br>使用场景：当你想把现有 Node.js 服务或性能瓶颈迁移到 Rust，并确保输出与原程序一致时可用。 | 代码迁移、Rust、行为等价验证、napi-rs、PyO3 | AI与智能体 / 开发工具 |
-| [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 为 DSH 提供可由第三方插件扩展的右侧栏和底部工作台，集成文件编辑与预览、Git、终端、子代理任务和侧边对话。<br>使用场景：当你想在 DSH 会话中查看某个分支的提交历史和差异，又不想切换当前分支时，可以使用它。 | DSH、侧边栏扩展、文件编辑、Git Graph、子代理任务 | AI与智能体 / 开发工具 |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 通过用户名在 400 多个社交网络中搜寻对应的社交媒体账号。<br>使用场景：当你需要进行用户名 OSINT 信息收集，核验某个昵称是否出现在多个社交平台时可使用它。 | 用户名搜索、社交媒体账号、OSINT、reconnaissance、CLI | 开发工具 |
 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | yt-dlp 是支持数千网站的命令行音视频下载器，可选择格式、字幕并进行后处理。<br>使用场景：当你需要从支持的网站下载指定视频格式并保存字幕时，可以使用 yt-dlp。 | 音视频下载、命令行、格式选择、字幕下载、yt-dlp | 开发工具 |
 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | Lightpanda 是用 Zig 从零构建的轻量无头浏览器，面向 AI 代理和自动化任务。<br>使用场景：需要批量请求真实网页并降低 Chromium 内存与执行开销时，可用它运行自动化脚本。 | 无头浏览器、浏览器自动化、CDP、Playwright、Zig | AI与智能体 / 开发工具 |

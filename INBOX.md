@@ -1,6 +1,6 @@
 # 待整理清单
 
-最后成功同步：2026-12-12T15:41:06+00:00。共 256 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-13T14:32:14+00:00。共 256 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
@@ -73,7 +73,7 @@
 | [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | 为 Claude Code、Codex 等 AI 编程代理提供跨平台持久化语义记忆、检索与技能沉淀。<br>使用场景：当你需要让不同代理共享历史对话、恢复中断工作或检索旧调试决策时，可用其 Markdown 记忆与 Milvus 索引。 | AI编程代理、持久化记忆、语义检索、Milvus、Claude Code | AI与智能体 / 知识与效率 |
 | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | billion-context 在智能体与模型 API 之间增量压缩对话历史，并支持按需恢复原文，让长会话在有限的上下文窗口内持续运行。<br>使用场景：用 Codex 连续多天修改同一代码库，既不想因历史过长而重开会话，又需要随时找回早期的修改细节时，可以使用它。 | 上下文压缩、长会话、前缀缓存、acp-kernel、Codex | 其他 |
 | [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) | 用于在 DeepSeek Harness 中洞察和管理 Agent 上下文生命周期及多 Agent 协作。<br>使用场景：当你需要查看近 7 天 Token、成本、会话组成和 Agent 网络时可使用。 | 上下文管理、上下文洞察、DeepSeek Harness、Multi-Agent、/context | AI与智能体 |
-| [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 为 DSH 提供可由第三方插件扩展的右侧栏和底部工作台，集成文件编辑与预览、Git、终端、子代理任务和侧边对话。<br>使用场景：当你想在 DSH 会话中查看某个分支的提交历史和差异，又不想切换当前分支时，可以使用它。 | DSH、侧边栏扩展、文件编辑、Git Graph、子代理任务 | AI与智能体 / 开发工具 |
+| [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 为 DSH 提供可由第三方插件扩展的右侧栏和底部工作台，集成文件编辑与预览、Git、终端、子代理任务和侧边对话。<br>使用场景：当你想在 DSH 会话中查看某个分支的提交历史和差异，又不想切换当前分支时，可以使用它。 | DSH、侧边栏扩展、文件编辑、Git Graph、子代理任务 | AI与智能体 |
 | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | 为 DeepSeek Harness 提供可浏览、搜索和一键安装更新社区插件及主题的可视化市场。<br>使用场景：当你需要在 DeepSeek Harness 中查找社区插件或安装可即时切换的主题时，可以使用它。 | DeepSeek Harness、插件市场、插件安装、主题切换 | AI与智能体 |
 | [geeklee/srt-whiteboard-animation](https://github.com/geeklee/srt-whiteboard-animation) | 将 SRT 字幕转成暖米黄纸底的白板手绘 MP4，按字幕叙事顺序分区绘制，先描线再上色。<br>使用场景：当你想把课程讲解字幕做成分幕动画，并在渲染前预览和调整各元素的出场时机时，可以用它。 | SRT、白板手绘动画、字幕转视频、分区遮罩、流式笔迹 | 其他 |
 | [larashero3-dotcom/lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts) | 面向兼容 SKILL.md 的 AI agent，将数据生成可交互 HTML 图表、PPT 演示和整页报告。<br>使用场景：当你在 Claude Code 或 Codex 中需把数据做成周报、PPT 或年报时可使用，例如生成 16:9 HTML 演示。 | 数据可视化、PPT生成、报告生成、Claude Code、ECharts | AI与智能体 |
