@@ -1,9 +1,11 @@
 # 待整理清单
 
-最后成功同步：2026-12-13T14:32:14+00:00。共 256 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-14T15:49:03+00:00。共 258 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | Open an app. You&#x27;re in iOS. |  | 其他 |
 | [chroma-core/chroma](https://github.com/chroma-core/chroma) | Chroma 是面向 AI 应用的搜索数据基础设施，其托管服务支持无服务器向量检索、混合检索和全文搜索。<br>使用场景：当你为 AI 应用添加文档搜索，希望同时按语义相似度和关键词查找内容时，可以用它。 | 向量检索、混合检索、全文搜索、Chroma Cloud、AI | AI与智能体 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
 | [Eddycrack864/UVR5-UI](https://github.com/Eddycrack864/UVR5-UI) | 基于 Gradio 的 UVR5 界面，可用多种模型将音频或视频分离为人声、伴奏等音轨。<br>使用场景：需要批量处理歌曲并提取人声或伴奏，或从 yt_dlp 支持的网站分离音频时可用。 | 人声分离、伴奏提取、Demucs v4、MDX-NET、yt_dlp | 界面与网页 |
@@ -169,7 +171,7 @@
 | [JasonXuDeveloper/EasyEcs](https://github.com/JasonXuDeveloper/EasyEcs) | 面向C#和.NET 10的高性能Archetype ECS，用于零分配地更新大量实体。<br>使用场景：需要构建每帧或每tick处理大量实体的游戏服务器、Godot 4游戏或仿真时可用。 | 实体组件系统、Archetype ECS、C#、SIMD、Source Generator | 游戏开发 |
 | [nano-muse/nanoMuse](https://github.com/nano-muse/nanoMuse) | nanoMuse 是可部署在手机、桌面和浏览器上的跨设备个人代理，能执行操作、持续工作、记忆用户并在不可撤销操作前确认。<br>使用场景：当你想让同一个代理跨 Android、iPhone、电脑和浏览器执行任务，并通过自托管 relay 保留数据时可用。 | 跨设备个人助理、GUI agent、computer-use、OpenMinis、自托管 relay | AI与智能体 |
 | [op7418/guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) | 面向 Claude Code、Codex 等 Agent，将文章、截图或视频生成小红书图文、Live Photo 和公众号封面对。<br>使用场景：需要把长文章、产品测评或用户视频整理成可渲染发布的社交卡片时可用。 | 小红书图文、公众号封面、Live Photo、Playwright、Swiss Design | 其他 |
-| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 提供姿势、服装、人像中文参考图库，支持角色合成工作台和 ComfyUI 自定义节点。<br>使用场景：需要组合人像、服装与姿势参考图，并在 ComfyUI 中生成角色图时可用。 | 姿势参考图、角色合成、ComfyUI、ControlNet Depth、中文图库 | AI与智能体 |
+| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 提供姿势、服装、人像中文参考图库，支持角色合成工作台和 ComfyUI 自定义节点。<br>使用场景：需要组合人像、服装与姿势参考图，并在 ComfyUI 中生成角色图时可用。 | 姿势参考图、角色合成、ComfyUI、ControlNet Depth、中文图库 | AI与智能体 / 界面与网页 |
 | [steipete/summarize](https://github.com/steipete/summarize) | 从网页、文件、YouTube、播客及其他音视频中提取正文并生成摘要，支持 Node.js CLI 和浏览器侧栏。<br>使用场景：当你想快速了解一篇网页或一段 YouTube 内容而不必完整阅读或观看时可以使用它。 | 内容摘要、网页提取、YouTube、Node.js CLI | AI与智能体 / 开发工具 |
 | [BreezyMomo/MomoTextureForge](https://github.com/BreezyMomo/MomoTextureForge) | Momo Texture Forge 是一款在浏览器中通过节点、公式和生成器制作纹理、图形及动态特效并导出的编辑器。<br>使用场景：当需要制作火焰、烟雾或闪电等动态特效纹理，并导出 GIF、序列帧或法线贴图时可使用。 | 贴图制作、动态特效、GLSL、WebGL2 | 其他 |
 | [XXLDinosaur/SurfaceStudio](https://github.com/XXLDinosaur/SurfaceStudio) | Surface Studio 是 Windows 本地材质与 HDR 环境管理器，可管理 PBR、贴图和 HDR，并连接 Blender 与 SketchUp。<br>使用场景：当你要从本地图库整理材质或 HDR，并拖入 Blender 场景作为材质或渲染环境时可使用。 | 材质管理、HDR环境、PBR、Blender、SketchUp | 其他 |

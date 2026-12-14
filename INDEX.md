@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-13T14:32:14+00:00。当前 Star：256。
+最后成功同步：2026-12-14T15:49:03+00:00。当前 Star：258。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -8,6 +8,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
 | [chroma-core/chroma](https://github.com/chroma-core/chroma) | Chroma 是面向 AI 应用的搜索数据基础设施，其托管服务支持无服务器向量检索、混合检索和全文搜索。<br>使用场景：当你为 AI 应用添加文档搜索，希望同时按语义相似度和关键词查找内容时，可以用它。 | 向量检索、混合检索、全文搜索、Chroma Cloud、AI | AI与智能体 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | T3 Code 将 Claude Code、Codex 等本机编码代理集中到同一界面，可在桌面、网页和手机上管理会话、切换模型和审查代码改动。<br>使用场景：当你在电脑上启动了编码代理任务，离开工位后需要用手机批准代理的下一步操作时，可以用它。 | 编码代理编排、手机远程审批、Git worktree、Claude Code、Codex | AI与智能体 |
@@ -78,7 +79,7 @@
 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 本地运行的 AI 语音工作室，可克隆声音、生成语音并向任意应用听写。<br>使用场景：当你想用克隆声音生成多语言音频，或用全局快捷键向任意文本框听写时可用。 | 语音克隆、语音生成、听写、Qwen3-TTS、Whisper | 本地大模型 / AI与智能体 |
 | [t8y2/dbx](https://github.com/t8y2/dbx) | DBX 是一个约 25 MB 的跨平台数据库与消息中间件管理客户端，支持 100+ 数据源、SQL 编辑、AI 助手和 MCP。<br>使用场景：当你需要在同一界面连接 MySQL、Redis 或 Kafka 并借助 AI 编写 SQL 时，可用 DBX。 | 数据库管理、SQL 查询、MySQL、Kafka、MCP | AI与智能体 / 界面与网页 / 开发工具 |
 | [nano-muse/nanoMuse](https://github.com/nano-muse/nanoMuse) | nanoMuse 是可部署在手机、桌面和浏览器上的跨设备个人代理，能执行操作、持续工作、记忆用户并在不可撤销操作前确认。<br>使用场景：当你想让同一个代理跨 Android、iPhone、电脑和浏览器执行任务，并通过自托管 relay 保留数据时可用。 | 跨设备个人助理、GUI agent、computer-use、OpenMinis、自托管 relay | AI与智能体 |
-| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 提供姿势、服装、人像中文参考图库，支持角色合成工作台和 ComfyUI 自定义节点。<br>使用场景：需要组合人像、服装与姿势参考图，并在 ComfyUI 中生成角色图时可用。 | 姿势参考图、角色合成、ComfyUI、ControlNet Depth、中文图库 | AI与智能体 |
+| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 提供姿势、服装、人像中文参考图库，支持角色合成工作台和 ComfyUI 自定义节点。<br>使用场景：需要组合人像、服装与姿势参考图，并在 ComfyUI 中生成角色图时可用。 | 姿势参考图、角色合成、ComfyUI、ControlNet Depth、中文图库 | AI与智能体 / 界面与网页 |
 | [steipete/summarize](https://github.com/steipete/summarize) | 从网页、文件、YouTube、播客及其他音视频中提取正文并生成摘要，支持 Node.js CLI 和浏览器侧栏。<br>使用场景：当你想快速了解一篇网页或一段 YouTube 内容而不必完整阅读或观看时可以使用它。 | 内容摘要、网页提取、YouTube、Node.js CLI | AI与智能体 / 开发工具 |
 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | Hypit 让 AI 代理用 SVML 编写和渲染视频工作流，可从现有视频、模板或文字描述起步，并按词对齐字幕、补充镜头和特效。<br>使用场景：当你想沿用参考视频的剪辑结构，替换台词和补充镜头并批量导出多个版本时，可以使用 Hypit。 | 视频复刻、批量生成视频、字幕对齐、SVML、Claude Code | AI与智能体 |
 | [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Pixelle-Video根据主题或固定文案，自动生成配图、语音、背景音乐并合成短视频。<br>使用场景：当你想把“为什么我们还没有找到外星文明”等主题快速制作成解说视频时可以使用。 | 短视频生成、AI文案、ComfyUI、TTS、视频合成 | AI与智能体 |
@@ -112,6 +113,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [tiann/iDroid](https://github.com/tiann/iDroid) | Open an app. You&#x27;re in iOS. |  | 其他 |
 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | Tailcat 是基于 Tailscale 数据平面的 netcat 式 CLI 和 Go 库，通过 WireGuard 加密连接两台机器。<br>使用场景：需要在无 Tailscale 账号和管理员权限时传输文件或文本，可让一端监听并分享地址供另一端连接。 | 点对点传输、WireGuard、DERP、NAT 穿透、Go | 其他 |
 | [tailscale/tailscale](https://github.com/tailscale/tailscale) | 基于 WireGuard 构建跨平台私有网络，提供 tailscaled 守护进程与 tailscale 命令行客户端。<br>使用场景：需要在 Linux、Windows 或 macOS 设备间建立私有 VPN 网络时可用，例如通过命令行管理节点。 | 组建私有网络、VPN、WireGuard、tailscaled、2FA | 其他 |
 | [VirtualHotBar/NetMount](https://github.com/VirtualHotBar/NetMount) | NetMount 是一个基于 Rclone 和 OpenList 统一管理和挂载云存储的应用。<br>使用场景：当你有多个云存储需要挂载，又不想分别管理时，可以用 NetMount 集中处理。 | 云存储挂载、多云存储管理、Rclone、OpenList、Tauri | 其他 |
@@ -215,6 +217,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | EGM 是用于软件规格设计与评审的 AI 助手插件，由 Elephant 管理项目上下文并起草规范，Goldfish 独立审查草案及源码资料。<br>使用场景：当需要为代码库起草软件规范并减少上下文偏见时，可用其让独立审查者发现未声明的假设与盲点。 | 软件规格设计、文档评审、AI agents、Claude Code、multi-agent | AI与智能体 / 开发工具 |
 | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | FFmpeg 提供音视频、字幕和元数据的处理、转换、流式传输及分析库与命令行工具。<br>使用场景：当你需要用命令行转换视频格式、处理音频或检查媒体信息时，可以使用它。 | 音视频处理、格式转换、FFmpeg、ffprobe、libavfilter | 开发工具 |
@@ -243,6 +246,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | DeepInfer 是面向 DeepSeek-V4.1-Flash 的高性能离线推理框架，提供并行、调度与结构化输出等能力。<br>使用场景：当你要在 NVIDIA SM100 或 Huawei Ascend 950 上进行离线推理，并需要确定性采样或 JSON Schema 输出时，可使用它。 | 离线推理、并行推理、结构化输出、Deterministic sampling、DeepSeek-V4.1-Flash | 本地大模型 / AI与智能体 |
 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger 是运行在个人电脑上的本地个人智能代理，可调用本地大模型、记忆资料并主动处理任务。<br>使用场景：当你想在 Mac 或 PC 上运行本地模型、检索个人资料并跟进邮件或日历事项时可用。 | 本地大模型、个人代理、PolyStrata、proactive-agent | 本地大模型 / AI与智能体 |
 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Basalt 是面向 NVIDIA Blackwell GPU 的本地大语言模型推理引擎，支持 OpenAI 与 Anthropic API。<br>使用场景：需要在 Linux 或 Windows x64 上用 Blackwell GPU 部署 Qwen3.8 等模型时可使用。 | 本地推理、大语言模型、NVIDIA Blackwell、OpenAI API、Anthropic API | 本地大模型 |
@@ -328,6 +332,7 @@
 | [moeru-ai/airi](https://github.com/moeru-ai/airi) | AIRI 是可自托管的 AI 虚拟角色项目，支持实时语音聊天、游戏互动及多平台运行。<br>使用场景：当你想自托管能聊天并参与 Minecraft 或 Factorio 的虚拟角色时可用。 | AI虚拟陪伴、实时语音聊天、Minecraft、Factorio、Live2D | 界面与网页 |
 | [MengTo/threeui](https://github.com/MengTo/threeui) | ThreeUI Community 是一个提供 React 交互式 UI 组件、变体、控制项及源码的 Three.js 组件库。<br>使用场景：当你要在 React 页面加入可调参数的交互式 3D 界面并查看组件源码时可以使用它。 | React组件、UI组件、Three.js、WebGL、shaders | 界面与网页 |
 | [t8y2/dbx](https://github.com/t8y2/dbx) | DBX 是一个约 25 MB 的跨平台数据库与消息中间件管理客户端，支持 100+ 数据源、SQL 编辑、AI 助手和 MCP。<br>使用场景：当你需要在同一界面连接 MySQL、Redis 或 Kafka 并借助 AI 编写 SQL 时，可用 DBX。 | 数据库管理、SQL 查询、MySQL、Kafka、MCP | AI与智能体 / 界面与网页 / 开发工具 |
+| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 提供姿势、服装、人像中文参考图库，支持角色合成工作台和 ComfyUI 自定义节点。<br>使用场景：需要组合人像、服装与姿势参考图，并在 ComfyUI 中生成角色图时可用。 | 姿势参考图、角色合成、ComfyUI、ControlNet Depth、中文图库 | AI与智能体 / 界面与网页 |
 | [zerosoul/chinese-colors](https://github.com/zerosoul/chinese-colors) | Chinese Color 提供中国传统颜色的在线查询、分类、HEX复制、收藏及配色卡片功能。<br>使用场景：需要为网页设计查找中国传统色并复制其HEX值时，可用它浏览并收藏颜色。 | 中国传统色、配色查询、HEX、React、PWA | 界面与网页 |
 | [chroma-cathay/chinese-color-atlas](https://github.com/chroma-cathay/chinese-color-atlas) | 提供中国传统色参考样本，并导出 CSS、Tailwind、Figma 和 Procreate 资源。<br>使用场景：需要为中文审美项目测试色彩令牌时，可用其 CSS 或 Figma 样本验证配色。 | 中国传统色、配色设计、CSS variables、Tailwind、Figma | 界面与网页 |
 | [morluto/rea](https://github.com/morluto/rea) | REA 通过 MCP 连接多种分析工具，逆向检查二进制、应用与运行时行为并呈现证据。<br>使用场景：当你想在没有源代码时查明应用功能实现，可用它分析原生程序、Electron 应用或网站。 | 逆向分析、二进制分析、MCP、Electron、Ghidra | AI与智能体 / 界面与网页 / 开发工具 |
