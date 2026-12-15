@@ -1,11 +1,14 @@
 # 待整理清单
 
-最后成功同步：2026-12-14T15:49:03+00:00。共 258 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-15T20:25:41+00:00。共 261 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [SamG-Coder/ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) | TreeGen Studio在浏览器本地生成树木网格、LOD、材质与风数据，并导出到多种引擎。<br>使用场景：需要把可编辑树木资产导入Unity并配置LOD Group与Wind Zone时可使用它。 | 树木建模、LOD、风效、Shader graph、Unity | 其他 |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Context Mode 是面向 11 种编码代理的本地插件，将工具输出放入沙箱和 SQLite 索引，减少上下文占用。<br>使用场景：当 Claude Code 读取大文件或运行高输出命令时，可用它索引结果并仅检索所需片段。 | 上下文压缩、代码执行沙箱、SQLite FTS5、MCP、Claude Code | AI与智能体 / 开发工具 |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测 CPU、内存、GPU 与显存，评估量化大模型的适配性并推荐能在本机运行的模型。<br>使用场景：当你准备在多 GPU 或 Kubernetes 集群部署模型时，可用集群模式规划副本、显存占用和并发会话。 | 本地大模型选型、硬件适配评估、集群部署、GGUF、vLLM | 本地大模型 / AI与智能体 |
 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | Open an app. You&#x27;re in iOS. |  | 其他 |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | iDroid在普通安卓应用内用ikernel替代XNU内核，原生运行未修改的iOS及未加密IPA应用，无需刷机或Root。<br>使用场景：当你想在不刷机、不Root的安卓手机上启动iOS并安装未加密IPA时可用。 | 安卓运行iOS、安装IPA、arm64、ikernel、Vulkan | 其他 |
 | [chroma-core/chroma](https://github.com/chroma-core/chroma) | Chroma 是面向 AI 应用的搜索数据基础设施，其托管服务支持无服务器向量检索、混合检索和全文搜索。<br>使用场景：当你为 AI 应用添加文档搜索，希望同时按语义相似度和关键词查找内容时，可以用它。 | 向量检索、混合检索、全文搜索、Chroma Cloud、AI | AI与智能体 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
 | [Eddycrack864/UVR5-UI](https://github.com/Eddycrack864/UVR5-UI) | 基于 Gradio 的 UVR5 界面，可用多种模型将音频或视频分离为人声、伴奏等音轨。<br>使用场景：需要批量处理歌曲并提取人声或伴奏，或从 yt_dlp 支持的网站分离音频时可用。 | 人声分离、伴奏提取、Demucs v4、MDX-NET、yt_dlp | 界面与网页 |

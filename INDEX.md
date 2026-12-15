@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-14T15:49:03+00:00。当前 Star：258。
+最后成功同步：2026-12-15T20:25:41+00:00。当前 Star：261。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -8,6 +8,8 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Context Mode 是面向 11 种编码代理的本地插件，将工具输出放入沙箱和 SQLite 索引，减少上下文占用。<br>使用场景：当 Claude Code 读取大文件或运行高输出命令时，可用它索引结果并仅检索所需片段。 | 上下文压缩、代码执行沙箱、SQLite FTS5、MCP、Claude Code | AI与智能体 / 开发工具 |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测 CPU、内存、GPU 与显存，评估量化大模型的适配性并推荐能在本机运行的模型。<br>使用场景：当你准备在多 GPU 或 Kubernetes 集群部署模型时，可用集群模式规划副本、显存占用和并发会话。 | 本地大模型选型、硬件适配评估、集群部署、GGUF、vLLM | 本地大模型 / AI与智能体 |
 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
 | [chroma-core/chroma](https://github.com/chroma-core/chroma) | Chroma 是面向 AI 应用的搜索数据基础设施，其托管服务支持无服务器向量检索、混合检索和全文搜索。<br>使用场景：当你为 AI 应用添加文档搜索，希望同时按语义相似度和关键词查找内容时，可以用它。 | 向量检索、混合检索、全文搜索、Chroma Cloud、AI | AI与智能体 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
@@ -113,7 +115,8 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
-| [tiann/iDroid](https://github.com/tiann/iDroid) | Open an app. You&#x27;re in iOS. |  | 其他 |
+| [SamG-Coder/ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) | TreeGen Studio在浏览器本地生成树木网格、LOD、材质与风数据，并导出到多种引擎。<br>使用场景：需要把可编辑树木资产导入Unity并配置LOD Group与Wind Zone时可使用它。 | 树木建模、LOD、风效、Shader graph、Unity | 其他 |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | iDroid在普通安卓应用内用ikernel替代XNU内核，原生运行未修改的iOS及未加密IPA应用，无需刷机或Root。<br>使用场景：当你想在不刷机、不Root的安卓手机上启动iOS并安装未加密IPA时可用。 | 安卓运行iOS、安装IPA、arm64、ikernel、Vulkan | 其他 |
 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | Tailcat 是基于 Tailscale 数据平面的 netcat 式 CLI 和 Go 库，通过 WireGuard 加密连接两台机器。<br>使用场景：需要在无 Tailscale 账号和管理员权限时传输文件或文本，可让一端监听并分享地址供另一端连接。 | 点对点传输、WireGuard、DERP、NAT 穿透、Go | 其他 |
 | [tailscale/tailscale](https://github.com/tailscale/tailscale) | 基于 WireGuard 构建跨平台私有网络，提供 tailscaled 守护进程与 tailscale 命令行客户端。<br>使用场景：需要在 Linux、Windows 或 macOS 设备间建立私有 VPN 网络时可用，例如通过命令行管理节点。 | 组建私有网络、VPN、WireGuard、tailscaled、2FA | 其他 |
 | [VirtualHotBar/NetMount](https://github.com/VirtualHotBar/NetMount) | NetMount 是一个基于 Rclone 和 OpenList 统一管理和挂载云存储的应用。<br>使用场景：当你有多个云存储需要挂载，又不想分别管理时，可以用 NetMount 集中处理。 | 云存储挂载、多云存储管理、Rclone、OpenList、Tauri | 其他 |
@@ -217,6 +220,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Context Mode 是面向 11 种编码代理的本地插件，将工具输出放入沙箱和 SQLite 索引，减少上下文占用。<br>使用场景：当 Claude Code 读取大文件或运行高输出命令时，可用它索引结果并仅检索所需片段。 | 上下文压缩、代码执行沙箱、SQLite FTS5、MCP、Claude Code | AI与智能体 / 开发工具 |
 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | EGM 是用于软件规格设计与评审的 AI 助手插件，由 Elephant 管理项目上下文并起草规范，Goldfish 独立审查草案及源码资料。<br>使用场景：当需要为代码库起草软件规范并减少上下文偏见时，可用其让独立审查者发现未声明的假设与盲点。 | 软件规格设计、文档评审、AI agents、Claude Code、multi-agent | AI与智能体 / 开发工具 |
@@ -246,6 +250,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测 CPU、内存、GPU 与显存，评估量化大模型的适配性并推荐能在本机运行的模型。<br>使用场景：当你准备在多 GPU 或 Kubernetes 集群部署模型时，可用集群模式规划副本、显存占用和并发会话。 | 本地大模型选型、硬件适配评估、集群部署、GGUF、vLLM | 本地大模型 / AI与智能体 |
 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | DeepInfer 是面向 DeepSeek-V4.1-Flash 的高性能离线推理框架，提供并行、调度与结构化输出等能力。<br>使用场景：当你要在 NVIDIA SM100 或 Huawei Ascend 950 上进行离线推理，并需要确定性采样或 JSON Schema 输出时，可使用它。 | 离线推理、并行推理、结构化输出、Deterministic sampling、DeepSeek-V4.1-Flash | 本地大模型 / AI与智能体 |
 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger 是运行在个人电脑上的本地个人智能代理，可调用本地大模型、记忆资料并主动处理任务。<br>使用场景：当你想在 Mac 或 PC 上运行本地模型、检索个人资料并跟进邮件或日历事项时可用。 | 本地大模型、个人代理、PolyStrata、proactive-agent | 本地大模型 / AI与智能体 |
