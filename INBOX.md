@@ -1,13 +1,15 @@
 # 待整理清单
 
-最后成功同步：2026-12-15T20:25:41+00:00。共 261 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-16T12:32:39+00:00。共 263 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ShareX 是面向 Windows 的截图、录屏、图像标注、文件上传与自动化工作流应用。<br>使用场景：需要截取 bug 区域并打码标注后上传、复制分享链接时可以使用它。 | 截图标注、录屏、文件上传、OCR、hotkeys | 知识与效率 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. |  | AI与智能体 |
 | [SamG-Coder/ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) | TreeGen Studio在浏览器本地生成树木网格、LOD、材质与风数据，并导出到多种引擎。<br>使用场景：需要把可编辑树木资产导入Unity并配置LOD Group与Wind Zone时可使用它。 | 树木建模、LOD、风效、Shader graph、Unity | 其他 |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Context Mode 是面向 11 种编码代理的本地插件，将工具输出放入沙箱和 SQLite 索引，减少上下文占用。<br>使用场景：当 Claude Code 读取大文件或运行高输出命令时，可用它索引结果并仅检索所需片段。 | 上下文压缩、代码执行沙箱、SQLite FTS5、MCP、Claude Code | AI与智能体 / 开发工具 |
 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测 CPU、内存、GPU 与显存，评估量化大模型的适配性并推荐能在本机运行的模型。<br>使用场景：当你准备在多 GPU 或 Kubernetes 集群部署模型时，可用集群模式规划副本、显存占用和并发会话。 | 本地大模型选型、硬件适配评估、集群部署、GGUF、vLLM | 本地大模型 / AI与智能体 |
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 用于检测设备硬件、选择适配的本地模型，并通过 Ollama 安装和调优离线 AI。<br>使用场景：当你想在本机运行长上下文模型时，可用它按可用内存配置 8K 至 64K 上下文。 | 本地AI、离线运行、Ollama、CLI、模型适配 | 本地大模型 / AI与智能体 / 开发工具 |
 | [tiann/iDroid](https://github.com/tiann/iDroid) | iDroid在普通安卓应用内用ikernel替代XNU内核，原生运行未修改的iOS及未加密IPA应用，无需刷机或Root。<br>使用场景：当你想在不刷机、不Root的安卓手机上启动iOS并安装未加密IPA时可用。 | 安卓运行iOS、安装IPA、arm64、ikernel、Vulkan | 其他 |
 | [chroma-core/chroma](https://github.com/chroma-core/chroma) | Chroma 是面向 AI 应用的搜索数据基础设施，其托管服务支持无服务器向量检索、混合检索和全文搜索。<br>使用场景：当你为 AI 应用添加文档搜索，希望同时按语义相似度和关键词查找内容时，可以用它。 | 向量检索、混合检索、全文搜索、Chroma Cloud、AI | AI与智能体 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |

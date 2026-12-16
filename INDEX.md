@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-15T20:25:41+00:00。当前 Star：261。
+最后成功同步：2026-12-16T12:32:39+00:00。当前 Star：263。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -8,9 +8,10 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. |  | AI与智能体 |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Context Mode 是面向 11 种编码代理的本地插件，将工具输出放入沙箱和 SQLite 索引，减少上下文占用。<br>使用场景：当 Claude Code 读取大文件或运行高输出命令时，可用它索引结果并仅检索所需片段。 | 上下文压缩、代码执行沙箱、SQLite FTS5、MCP、Claude Code | AI与智能体 / 开发工具 |
 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测 CPU、内存、GPU 与显存，评估量化大模型的适配性并推荐能在本机运行的模型。<br>使用场景：当你准备在多 GPU 或 Kubernetes 集群部署模型时，可用集群模式规划副本、显存占用和并发会话。 | 本地大模型选型、硬件适配评估、集群部署、GGUF、vLLM | 本地大模型 / AI与智能体 |
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 用于检测设备硬件、选择适配的本地模型，并通过 Ollama 安装和调优离线 AI。<br>使用场景：当你想在本机运行长上下文模型时，可用它按可用内存配置 8K 至 64K 上下文。 | 本地AI、离线运行、Ollama、CLI、模型适配 | 本地大模型 / AI与智能体 / 开发工具 |
 | [chroma-core/chroma](https://github.com/chroma-core/chroma) | Chroma 是面向 AI 应用的搜索数据基础设施，其托管服务支持无服务器向量检索、混合检索和全文搜索。<br>使用场景：当你为 AI 应用添加文档搜索，希望同时按语义相似度和关键词查找内容时，可以用它。 | 向量检索、混合检索、全文搜索、Chroma Cloud、AI | AI与智能体 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | T3 Code 将 Claude Code、Codex 等本机编码代理集中到同一界面，可在桌面、网页和手机上管理会话、切换模型和审查代码改动。<br>使用场景：当你在电脑上启动了编码代理任务，离开工位后需要用手机批准代理的下一步操作时，可以用它。 | 编码代理编排、手机远程审批、Git worktree、Claude Code、Codex | AI与智能体 |
@@ -221,7 +222,7 @@
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Context Mode 是面向 11 种编码代理的本地插件，将工具输出放入沙箱和 SQLite 索引，减少上下文占用。<br>使用场景：当 Claude Code 读取大文件或运行高输出命令时，可用它索引结果并仅检索所需片段。 | 上下文压缩、代码执行沙箱、SQLite FTS5、MCP、Claude Code | AI与智能体 / 开发工具 |
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 用于检测设备硬件、选择适配的本地模型，并通过 Ollama 安装和调优离线 AI。<br>使用场景：当你想在本机运行长上下文模型时，可用它按可用内存配置 8K 至 64K 上下文。 | 本地AI、离线运行、Ollama、CLI、模型适配 | 本地大模型 / AI与智能体 / 开发工具 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Sculta 是面向 AI 代理的无界面三维多面体建模引擎，支持网格布尔运算、无 GPU 预览和 CAD 格式导出。<br>使用场景：需要用命令行把两个零件导出到同一个 GLB 文件并保留各自名称时，可以使用 Sculta。 | 三维网格建模、布尔运算、Sculta-Pipe、MCP、STEP | AI与智能体 / 开发工具 |
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | EGM 是用于软件规格设计与评审的 AI 助手插件，由 Elephant 管理项目上下文并起草规范，Goldfish 独立审查草案及源码资料。<br>使用场景：当需要为代码库起草软件规范并减少上下文偏见时，可用其让独立审查者发现未声明的假设与盲点。 | 软件规格设计、文档评审、AI agents、Claude Code、multi-agent | AI与智能体 / 开发工具 |
 | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | FFmpeg 提供音视频、字幕和元数据的处理、转换、流式传输及分析库与命令行工具。<br>使用场景：当你需要用命令行转换视频格式、处理音频或检查媒体信息时，可以使用它。 | 音视频处理、格式转换、FFmpeg、ffprobe、libavfilter | 开发工具 |
@@ -251,7 +252,7 @@
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测 CPU、内存、GPU 与显存，评估量化大模型的适配性并推荐能在本机运行的模型。<br>使用场景：当你准备在多 GPU 或 Kubernetes 集群部署模型时，可用集群模式规划副本、显存占用和并发会话。 | 本地大模型选型、硬件适配评估、集群部署、GGUF、vLLM | 本地大模型 / AI与智能体 |
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. |  | 本地大模型 / AI与智能体 / 开发工具 |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 用于检测设备硬件、选择适配的本地模型，并通过 Ollama 安装和调优离线 AI。<br>使用场景：当你想在本机运行长上下文模型时，可用它按可用内存配置 8K 至 64K 上下文。 | 本地AI、离线运行、Ollama、CLI、模型适配 | 本地大模型 / AI与智能体 / 开发工具 |
 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | DeepInfer 是面向 DeepSeek-V4.1-Flash 的高性能离线推理框架，提供并行、调度与结构化输出等能力。<br>使用场景：当你要在 NVIDIA SM100 或 Huawei Ascend 950 上进行离线推理，并需要确定性采样或 JSON Schema 输出时，可使用它。 | 离线推理、并行推理、结构化输出、Deterministic sampling、DeepSeek-V4.1-Flash | 本地大模型 / AI与智能体 |
 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger 是运行在个人电脑上的本地个人智能代理，可调用本地大模型、记忆资料并主动处理任务。<br>使用场景：当你想在 Mac 或 PC 上运行本地模型、检索个人资料并跟进邮件或日历事项时可用。 | 本地大模型、个人代理、PolyStrata、proactive-agent | 本地大模型 / AI与智能体 |
 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Basalt 是面向 NVIDIA Blackwell GPU 的本地大语言模型推理引擎，支持 OpenAI 与 Anthropic API。<br>使用场景：需要在 Linux 或 Windows x64 上用 Blackwell GPU 部署 Qwen3.8 等模型时可使用。 | 本地推理、大语言模型、NVIDIA Blackwell、OpenAI API、Anthropic API | 本地大模型 |
@@ -355,6 +356,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ShareX 是面向 Windows 的截图、录屏、图像标注、文件上传与自动化工作流应用。<br>使用场景：需要截取 bug 区域并打码标注后上传、复制分享链接时可以使用它。 | 截图标注、录屏、文件上传、OCR、hotkeys | 知识与效率 |
 | [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | 为 Claude Code、Codex 等 AI 编程代理提供跨平台持久化语义记忆、检索与技能沉淀。<br>使用场景：当你需要让不同代理共享历史对话、恢复中断工作或检索旧调试决策时，可用其 Markdown 记忆与 Milvus 索引。 | AI编程代理、持久化记忆、语义检索、Milvus、Claude Code | AI与智能体 / 知识与效率 |
 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | MinerU 将 PDF、Office、图片等复杂文档解析为 Markdown、JSON 等结构化结果，支持 OCR、表格、公式、检索与引用定位。<br>使用场景：需要把扫描 PDF 或跨页表格转换为可供智能体读取、检索并稳定引用的内容时使用。 | 文档解析、OCR、PDF、layout analysis、Python SDK | 知识与效率 |
 | [Ileriayo/markdown-badges](https://github.com/Ileriayo/markdown-badges) | 整理按类别归档的 Markdown 徽章，用于装饰开发者主页、个人资料和项目页面。<br>使用场景：当你为 GitHub Profile README 或项目 README 添加 CI、语言等状态徽章时可以使用。 | Markdown 徽章、GitHub Profile README、developer branding、CI、DevOps | 知识与效率 |
