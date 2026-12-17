@@ -1,7 +1,88 @@
 {
   "username": "BreezyMomo",
-  "last_sync": "2026-12-16T12:32:39+00:00",
+  "last_sync": "2026-12-17T07:23:46+00:00",
   "records": [
+    {
+      "id": 1266797999,
+      "full_name": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "pushed_at": "2026-12-14T17:44:57Z",
+      "archived": false,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "starred_at": "2026-12-17T02:14:12Z",
+      "first_seen": "2026-12-17T07:23:46+00:00",
+      "active": true,
+      "suggested_categories": [
+        "AI与智能体",
+        "开发工具"
+      ],
+      "ai_summary": "为 Claude Code 等 AI 代理提供 Ponytail 提示词，指导其精简实现并保留测试、安全与无障碍检查。",
+      "ai_tags": [
+        "AI代码代理",
+        "代码审查",
+        "Claude Code",
+        "YAGNI",
+        "任务到PR"
+      ],
+      "ai_use_when": "当你要让代理处理需求、审查或审计代码并产出经评审的 PR 时可用，例如从工单创建测试与 PR。"
+    },
+    {
+      "id": 146155284,
+      "full_name": "SanderMertens/flecs",
+      "description": "A fast entity component system (ECS) for C & C++",
+      "language": "C",
+      "topics": [
+        "c99",
+        "cpp11",
+        "cpp14",
+        "cpp17",
+        "data-oriented",
+        "data-oriented-design",
+        "ecs",
+        "entity-component-system",
+        "entity-framework",
+        "flecs",
+        "game-development",
+        "game-engine",
+        "game-engine-framework",
+        "gamedev",
+        "modern-cpp",
+        "no-dependencies",
+        "portable",
+        "production-ready"
+      ],
+      "pushed_at": "2026-12-17T01:30:49Z",
+      "archived": false,
+      "url": "https://github.com/SanderMertens/flecs",
+      "starred_at": "2026-12-16T17:48:02Z",
+      "first_seen": "2026-12-17T07:23:46+00:00",
+      "active": true,
+      "suggested_categories": [
+        "游戏开发"
+      ],
+      "ai_summary": "Flecs 是面向 C/C++ 的轻量高性能 Entity Component System，用于构建可处理海量实体的游戏与仿真程序。",
+      "ai_tags": [
+        "ECS",
+        "游戏实体管理",
+        "C99",
+        "C++17",
+        "archetype/SoA"
+      ],
+      "ai_use_when": "当你要用 queries 和 systems 管理数百万游戏实体，并支持层级、关系或多核调度时可以使用它。"
+    },
     {
       "id": 13428264,
       "full_name": "ShareX/ShareX",
@@ -57,17 +138,23 @@
         "ai-agent",
         "claude",
         "computer-use",
+        "desktop-agent",
         "gemini",
+        "linux",
         "llm",
         "macos",
         "mcp",
         "open-source",
         "openai",
+        "screen-agent",
+        "skydive-alternative",
         "swift",
         "swiftui",
-        "voice-assistant"
+        "voice-assistant",
+        "voice-control",
+        "windows"
       ],
-      "pushed_at": "2026-12-16T11:56:53Z",
+      "pushed_at": "2026-12-17T06:28:26Z",
       "archived": false,
       "url": "https://github.com/walidboulanouar/freefall",
       "starred_at": "2026-12-16T02:02:23Z",
@@ -76,7 +163,7 @@
       "suggested_categories": [
         "AI与智能体"
       ],
-      "ai_summary_attempts": 1
+      "ai_summary_attempts": 2
     },
     {
       "id": 1493158862,
@@ -84,7 +171,7 @@
       "description": null,
       "language": "JavaScript",
       "topics": [],
-      "pushed_at": "2026-12-16T10:08:20Z",
+      "pushed_at": "2026-12-16T20:44:58Z",
       "archived": false,
       "url": "https://github.com/SamG-Coder/ProcThreeTree",
       "starred_at": "2026-12-15T11:19:03Z",
@@ -130,7 +217,7 @@
         "skills",
         "zed-extension"
       ],
-      "pushed_at": "2026-12-16T07:06:36Z",
+      "pushed_at": "2026-12-17T07:20:34Z",
       "archived": false,
       "url": "https://github.com/mksglu/context-mode",
       "starred_at": "2026-12-15T07:26:21Z",
@@ -163,7 +250,7 @@
         "skill",
         "unsloth"
       ],
-      "pushed_at": "2026-12-16T07:15:50Z",
+      "pushed_at": "2026-12-17T07:23:26Z",
       "archived": false,
       "url": "https://github.com/AlexsJones/llmfit",
       "starred_at": "2026-12-15T07:25:26Z",
@@ -234,7 +321,7 @@
         "ios",
         "virtual-machine"
       ],
-      "pushed_at": "2026-12-16T09:54:18Z",
+      "pushed_at": "2026-12-17T07:13:17Z",
       "archived": false,
       "url": "https://github.com/tiann/iDroid",
       "starred_at": "2026-12-14T02:09:01Z",
@@ -391,7 +478,7 @@
         "vpn",
         "wireguard"
       ],
-      "pushed_at": "2026-12-16T00:27:24Z",
+      "pushed_at": "2026-12-17T06:53:10Z",
       "archived": false,
       "url": "https://github.com/tailscale/tailscale",
       "starred_at": "2026-12-03T03:23:56Z",
@@ -496,7 +583,7 @@
         "code",
         "vibe-coding"
       ],
-      "pushed_at": "2026-12-16T12:31:19Z",
+      "pushed_at": "2026-12-17T07:23:26Z",
       "archived": false,
       "url": "https://github.com/pingdotgg/t3code",
       "starred_at": "2026-12-02T11:15:19Z",
@@ -567,7 +654,7 @@
         "vibe-coding",
         "wechat-minigame"
       ],
-      "pushed_at": "2026-12-16T12:26:52Z",
+      "pushed_at": "2026-12-17T06:42:41Z",
       "archived": false,
       "url": "https://github.com/nexu-io/opengame",
       "starred_at": "2026-11-29T15:11:48Z",
@@ -824,7 +911,7 @@
         "prompt-engineering",
         "spec-driven-development"
       ],
-      "pushed_at": "2026-12-16T04:43:48Z",
+      "pushed_at": "2026-12-16T14:10:54Z",
       "archived": false,
       "url": "https://github.com/google/elephant-goldfish-model",
       "starred_at": "2026-11-23T11:40:40Z",
@@ -1040,7 +1127,7 @@
         "video",
         "webm"
       ],
-      "pushed_at": "2026-12-16T00:49:20Z",
+      "pushed_at": "2026-12-17T06:22:20Z",
       "archived": false,
       "url": "https://github.com/FFmpeg/FFmpeg",
       "starred_at": "2026-11-22T17:03:07Z",
@@ -1069,7 +1156,7 @@
         "react",
         "video"
       ],
-      "pushed_at": "2026-12-16T12:22:01Z",
+      "pushed_at": "2026-12-17T02:03:26Z",
       "archived": false,
       "url": "https://github.com/remotion-dev/remotion",
       "starred_at": "2026-11-22T17:02:53Z",
@@ -1110,7 +1197,7 @@
         "supercollider",
         "synthesis"
       ],
-      "pushed_at": "2026-12-16T11:24:48Z",
+      "pushed_at": "2026-12-16T20:53:52Z",
       "archived": false,
       "url": "https://github.com/supercollider/supercollider",
       "starred_at": "2026-11-22T17:02:48Z",
@@ -1241,7 +1328,7 @@
         "webgpu",
         "webxr"
       ],
-      "pushed_at": "2026-12-16T09:58:22Z",
+      "pushed_at": "2026-12-17T07:23:40Z",
       "archived": false,
       "url": "https://github.com/mrdoob/three.js",
       "starred_at": "2026-11-22T17:02:09Z",
@@ -1438,7 +1525,7 @@
       "description": "AI RPG maker",
       "language": "Python",
       "topics": [],
-      "pushed_at": "2026-12-16T03:27:38Z",
+      "pushed_at": "2026-12-17T03:48:47Z",
       "archived": false,
       "url": "https://github.com/RachelForster/Shinsekai",
       "starred_at": "2026-11-22T09:54:52Z",
@@ -1460,7 +1547,7 @@
     {
       "id": 1442373084,
       "full_name": "lucas-martinic/polyfork-catalog",
-      "description": "Free low-poly 3D models for three.js and the web: 4,266 GLB models and 41 themed kits, CC BY 4.0. The public index of polyfork.dev.",
+      "description": "Free low-poly 3D models for three.js and the web: 4,286 GLB models and 41 themed kits, CC BY 4.0. The public index of polyfork.dev.",
       "language": null,
       "topics": [
         "3d-assets",
@@ -1474,7 +1561,7 @@
         "threejs",
         "webgl"
       ],
-      "pushed_at": "2026-12-16T05:23:03Z",
+      "pushed_at": "2026-12-17T05:23:04Z",
       "archived": false,
       "url": "https://github.com/lucas-martinic/polyfork-catalog",
       "starred_at": "2026-11-22T09:54:47Z",
@@ -1552,7 +1639,7 @@
         "workflow-automation",
         "workflow-engine"
       ],
-      "pushed_at": "2026-12-16T07:50:47Z",
+      "pushed_at": "2026-12-17T04:45:38Z",
       "archived": false,
       "url": "https://github.com/Tencent/LoopForge",
       "starred_at": "2026-11-22T09:54:37Z",
@@ -1624,7 +1711,7 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "topics": [],
-      "pushed_at": "2026-12-15T19:23:36Z",
+      "pushed_at": "2026-12-16T22:04:54Z",
       "archived": false,
       "url": "https://github.com/google-labs-code/stitch-skills",
       "starred_at": "2026-11-22T09:54:24Z",
@@ -1659,7 +1746,7 @@
         "plan-mode",
         "skills"
       ],
-      "pushed_at": "2026-12-16T12:05:04Z",
+      "pushed_at": "2026-12-17T07:23:02Z",
       "archived": false,
       "url": "https://github.com/backnotprop/plannotator",
       "starred_at": "2026-11-22T09:54:20Z",
@@ -1736,7 +1823,7 @@
         "weightlifting",
         "workout-tracker"
       ],
-      "pushed_at": "2026-12-16T04:07:30Z",
+      "pushed_at": "2026-12-16T17:25:53Z",
       "archived": false,
       "url": "https://github.com/DuarteSantos8/openGym",
       "starred_at": "2026-11-22T09:54:05Z",
@@ -1774,7 +1861,7 @@
         "self-hosted",
         "typescript"
       ],
-      "pushed_at": "2026-12-16T12:25:04Z",
+      "pushed_at": "2026-12-17T04:42:20Z",
       "archived": false,
       "url": "https://github.com/milind-soni/OpenMausBot",
       "starred_at": "2026-11-22T09:54:00Z",
@@ -1820,7 +1907,7 @@
         "workspace",
         "xlsx"
       ],
-      "pushed_at": "2026-12-16T10:22:15Z",
+      "pushed_at": "2026-12-17T07:22:25Z",
       "archived": false,
       "url": "https://github.com/dream-num/univer",
       "starred_at": "2026-11-22T09:53:55Z",
@@ -1845,7 +1932,7 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "topics": [],
-      "pushed_at": "2026-12-16T12:28:44Z",
+      "pushed_at": "2026-12-17T07:21:41Z",
       "archived": false,
       "url": "https://github.com/meta/astryx",
       "starred_at": "2026-11-22T09:53:49Z",
@@ -1905,7 +1992,7 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "topics": [],
-      "pushed_at": "2026-12-16T06:18:03Z",
+      "pushed_at": "2026-12-17T07:07:22Z",
       "archived": false,
       "url": "https://github.com/vercel-labs/agent-browser",
       "starred_at": "2026-11-22T09:53:36Z",
@@ -1994,7 +2081,7 @@
         "artificial-intelligence",
         "large-language-model"
       ],
-      "pushed_at": "2026-12-15T04:12:02Z",
+      "pushed_at": "2026-12-16T13:17:19Z",
       "archived": false,
       "url": "https://github.com/jingyaogong/minimind",
       "starred_at": "2026-11-22T09:53:22Z",
@@ -2040,7 +2127,7 @@
         "twitter",
         "youtube"
       ],
-      "pushed_at": "2026-12-16T06:26:29Z",
+      "pushed_at": "2026-12-17T06:26:58Z",
       "archived": false,
       "url": "https://github.com/mvanhorn/last30days-skill",
       "starred_at": "2026-11-22T09:53:16Z",
@@ -2073,7 +2160,7 @@
         "quantitative-finance",
         "quantitative-trading"
       ],
-      "pushed_at": "2026-12-13T15:44:59Z",
+      "pushed_at": "2026-12-17T00:59:25Z",
       "archived": false,
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "starred_at": "2026-11-22T09:53:10Z",
@@ -2107,7 +2194,7 @@
         "dsh-plugin",
         "dsh-plugin-desktop"
       ],
-      "pushed_at": "2026-12-16T11:46:02Z",
+      "pushed_at": "2026-12-16T16:45:00Z",
       "archived": false,
       "url": "https://github.com/anywhere-labs/dsh-desktop",
       "starred_at": "2026-11-22T03:26:59Z",
@@ -2152,7 +2239,7 @@
         "vibecoding",
         "vibedesign"
       ],
-      "pushed_at": "2026-12-12T08:24:31Z",
+      "pushed_at": "2026-12-17T07:15:46Z",
       "archived": false,
       "url": "https://github.com/ZSeven-W/openpencil",
       "starred_at": "2026-11-21T13:42:56Z",
@@ -2189,7 +2276,7 @@
         "html5-games",
         "threejs"
       ],
-      "pushed_at": "2026-12-11T13:27:34Z",
+      "pushed_at": "2026-12-16T16:48:49Z",
       "archived": false,
       "url": "https://github.com/ZSeven-W/dsh-game-studio",
       "starred_at": "2026-11-21T13:33:01Z",
@@ -2338,7 +2425,7 @@
         "self-hosted",
         "voice-assistant"
       ],
-      "pushed_at": "2026-12-16T12:26:50Z",
+      "pushed_at": "2026-12-17T06:44:46Z",
       "archived": false,
       "url": "https://github.com/simplexai-labs/linger",
       "starred_at": "2026-11-19T11:01:42Z",
@@ -2384,7 +2471,7 @@
         "rust",
         "typescript"
       ],
-      "pushed_at": "2026-12-16T10:53:58Z",
+      "pushed_at": "2026-12-16T21:24:58Z",
       "archived": false,
       "url": "https://github.com/erkamyaman/rust-anything",
       "starred_at": "2026-11-19T01:51:07Z",
@@ -2410,7 +2497,7 @@
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
       "topics": [],
-      "pushed_at": "2026-12-16T11:37:22Z",
+      "pushed_at": "2026-12-17T01:38:45Z",
       "archived": false,
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "starred_at": "2026-11-18T12:35:34Z",
@@ -2457,7 +2544,7 @@
         "video-editing",
         "video-generation"
       ],
-      "pushed_at": "2026-12-16T09:24:45Z",
+      "pushed_at": "2026-12-17T06:22:40Z",
       "archived": false,
       "url": "https://github.com/nexu-io/openmotion",
       "starred_at": "2026-11-18T12:23:17Z",
@@ -2553,7 +2640,7 @@
       "description": "A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .",
       "language": "TypeScript",
       "topics": [],
-      "pushed_at": "2026-12-16T12:26:44Z",
+      "pushed_at": "2026-12-17T04:32:23Z",
       "archived": false,
       "url": "https://github.com/ranxianglei/billion-context",
       "starred_at": "2026-11-18T08:22:11Z",
@@ -2585,7 +2672,7 @@
         "dsh-plugin",
         "dsh-plugins"
       ],
-      "pushed_at": "2026-12-16T08:59:45Z",
+      "pushed_at": "2026-12-17T03:44:29Z",
       "archived": false,
       "url": "https://github.com/bowenliang123/dsh-context",
       "starred_at": "2026-11-18T08:21:58Z",
@@ -2647,7 +2734,7 @@
         "dsh-plugin",
         "marketplace"
       ],
-      "pushed_at": "2026-12-16T09:34:42Z",
+      "pushed_at": "2026-12-17T06:54:36Z",
       "archived": false,
       "url": "https://github.com/dsh-market/dsh-market",
       "starred_at": "2026-11-18T08:21:42Z",
@@ -2919,7 +3006,7 @@
         "historical-map",
         "interactive-map"
       ],
-      "pushed_at": "2026-12-16T09:44:17Z",
+      "pushed_at": "2026-12-17T04:40:54Z",
       "archived": false,
       "url": "https://github.com/DeanChensj/jiangshan-map",
       "starred_at": "2026-11-17T08:15:09Z",
@@ -3018,7 +3105,7 @@
         "flutter",
         "llm"
       ],
-      "pushed_at": "2026-12-15T20:49:56Z",
+      "pushed_at": "2026-12-17T05:43:46Z",
       "archived": false,
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "starred_at": "2026-11-16T03:36:47Z",
@@ -3061,7 +3148,7 @@
         "vibe-coding",
         "xiaomi"
       ],
-      "pushed_at": "2026-12-14T12:04:58Z",
+      "pushed_at": "2026-12-17T04:47:53Z",
       "archived": false,
       "url": "https://github.com/Gathin23/cleanyourtv",
       "starred_at": "2026-11-16T03:35:27Z",
@@ -3086,7 +3173,7 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "topics": [],
-      "pushed_at": "2026-12-16T12:26:12Z",
+      "pushed_at": "2026-12-17T07:23:08Z",
       "archived": false,
       "url": "https://github.com/jesdga95/basalt",
       "starred_at": "2026-11-10T12:53:24Z",
@@ -3136,7 +3223,7 @@
       "description": "Craft Anything: understand how any software works, and craft your own.",
       "language": "Rust",
       "topics": [],
-      "pushed_at": "2026-12-16T12:03:15Z",
+      "pushed_at": "2026-12-17T06:11:23Z",
       "archived": false,
       "url": "https://github.com/storytold/craft-anything",
       "starred_at": "2026-11-07T09:38:01Z",
@@ -3178,7 +3265,7 @@
         "sherlock",
         "tools"
       ],
-      "pushed_at": "2026-12-16T05:12:45Z",
+      "pushed_at": "2026-12-17T05:12:48Z",
       "archived": false,
       "url": "https://github.com/sherlock-project/sherlock",
       "starred_at": "2026-11-07T09:37:59Z",
@@ -3219,7 +3306,7 @@
         "youtube-automation",
         "youtube-shorts"
       ],
-      "pushed_at": "2026-12-16T01:48:46Z",
+      "pushed_at": "2026-12-16T21:11:43Z",
       "archived": false,
       "url": "https://github.com/jub0t/Concat",
       "starred_at": "2026-11-07T09:37:01Z",
@@ -3280,7 +3367,7 @@
         "states",
         "world"
       ],
-      "pushed_at": "2026-12-16T10:19:56Z",
+      "pushed_at": "2026-12-16T20:28:01Z",
       "archived": false,
       "url": "https://github.com/dr5hn/countries-states-cities-database",
       "starred_at": "2026-11-07T09:35:53Z",
@@ -3322,7 +3409,7 @@
         "vocabulary",
         "webgl"
       ],
-      "pushed_at": "2026-12-16T04:21:23Z",
+      "pushed_at": "2026-12-17T02:01:47Z",
       "archived": false,
       "url": "https://github.com/designfuchen/word-atlas",
       "starred_at": "2026-11-07T09:35:49Z",
@@ -3445,7 +3532,7 @@
       "description": "陈硕的 Codex Skills 与 AI 工作流手册：把产品、内容、调研与交付沉淀为可复用的智能工作流。",
       "language": "Python",
       "topics": [],
-      "pushed_at": "2026-12-13T13:55:30Z",
+      "pushed_at": "2026-12-17T02:32:58Z",
       "archived": false,
       "url": "https://github.com/ChenShuo2004/cs-skills",
       "starred_at": "2026-11-07T06:57:30Z",
@@ -3513,7 +3600,7 @@
         "ui",
         "vite"
       ],
-      "pushed_at": "2026-12-15T16:23:49Z",
+      "pushed_at": "2026-12-16T21:06:15Z",
       "archived": false,
       "url": "https://github.com/shadcn-ui/ui",
       "starred_at": "2026-11-05T06:07:40Z",
@@ -3580,7 +3667,7 @@
         "patent",
         "skill"
       ],
-      "pushed_at": "2026-12-16T03:59:13Z",
+      "pushed_at": "2026-12-17T03:59:18Z",
       "archived": false,
       "url": "https://github.com/handsomestWei/patent-disclosure-skill",
       "starred_at": "2026-11-05T02:08:39Z",
@@ -3653,7 +3740,7 @@
         "multi-agent-systems",
         "rag"
       ],
-      "pushed_at": "2026-12-16T11:11:30Z",
+      "pushed_at": "2026-12-17T06:57:42Z",
       "archived": false,
       "url": "https://github.com/HKUDS/DeepTutor",
       "starred_at": "2026-11-04T11:30:28Z",
@@ -3753,7 +3840,7 @@
         "python",
         "xlsx"
       ],
-      "pushed_at": "2026-12-16T12:23:38Z",
+      "pushed_at": "2026-12-17T06:26:39Z",
       "archived": false,
       "url": "https://github.com/opendatalab/MinerU",
       "starred_at": "2026-10-30T02:19:18Z",
@@ -3846,7 +3933,7 @@
         "pytorch",
         "stable-diffusion"
       ],
-      "pushed_at": "2026-12-16T11:38:46Z",
+      "pushed_at": "2026-12-17T07:13:04Z",
       "archived": false,
       "url": "https://github.com/Comfy-Org/ComfyUI",
       "starred_at": "2026-10-29T05:01:28Z",
@@ -3881,7 +3968,7 @@
         "hacktoberfest",
         "prompt-engineering"
       ],
-      "pushed_at": "2026-12-16T03:14:52Z",
+      "pushed_at": "2026-12-17T06:09:53Z",
       "archived": false,
       "url": "https://github.com/github/awesome-copilot",
       "starred_at": "2026-10-29T05:01:17Z",
@@ -4037,7 +4124,7 @@
         "puppeteer",
         "zig"
       ],
-      "pushed_at": "2026-12-16T12:10:49Z",
+      "pushed_at": "2026-12-17T06:31:36Z",
       "archived": false,
       "url": "https://github.com/lightpanda-io/browser",
       "starred_at": "2026-10-29T04:59:08Z",
@@ -4119,7 +4206,7 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "topics": [],
-      "pushed_at": "2026-12-16T04:44:06Z",
+      "pushed_at": "2026-12-17T05:11:03Z",
       "archived": false,
       "url": "https://github.com/vercel-labs/skills",
       "starred_at": "2026-10-29T04:57:11Z",
@@ -4244,7 +4331,7 @@
         "mcp",
         "skills"
       ],
-      "pushed_at": "2026-12-16T07:08:30Z",
+      "pushed_at": "2026-12-16T17:35:16Z",
       "archived": false,
       "url": "https://github.com/anthropics/claude-plugins-official",
       "starred_at": "2026-10-29T04:56:49Z",
@@ -4276,7 +4363,7 @@
         "own-your-data",
         "personal"
       ],
-      "pushed_at": "2026-12-16T12:31:37Z",
+      "pushed_at": "2026-12-17T07:23:41Z",
       "archived": false,
       "url": "https://github.com/openclaw/openclaw",
       "starred_at": "2026-10-29T04:56:42Z",
@@ -4301,7 +4388,7 @@
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "language": "TypeScript",
       "topics": [],
-      "pushed_at": "2026-12-15T23:55:44Z",
+      "pushed_at": "2026-12-17T05:54:42Z",
       "archived": false,
       "url": "https://github.com/anthropics/claude-code",
       "starred_at": "2026-10-29T04:56:41Z",
@@ -4382,7 +4469,7 @@
         "cursor",
         "design-engineering"
       ],
-      "pushed_at": "2026-12-13T12:40:03Z",
+      "pushed_at": "2026-12-16T18:13:35Z",
       "archived": false,
       "url": "https://github.com/emilkowalski/skills",
       "starred_at": "2026-10-29T04:56:12Z",
@@ -4437,7 +4524,7 @@
         "design",
         "slop"
       ],
-      "pushed_at": "2026-12-16T06:15:49Z",
+      "pushed_at": "2026-12-17T06:07:20Z",
       "archived": false,
       "url": "https://github.com/pbakaus/impeccable",
       "starred_at": "2026-10-29T04:56:01Z",
@@ -4655,7 +4742,7 @@
         "unity3d",
         "unreal"
       ],
-      "pushed_at": "2026-12-16T04:28:47Z",
+      "pushed_at": "2026-12-16T14:58:53Z",
       "archived": false,
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "starred_at": "2026-10-29T04:54:18Z",
@@ -4736,7 +4823,7 @@
         "claude-marketplace",
         "claude-skills"
       ],
-      "pushed_at": "2026-12-16T08:34:01Z",
+      "pushed_at": "2026-12-17T03:42:00Z",
       "archived": false,
       "url": "https://github.com/Jeffallan/claude-skills",
       "starred_at": "2026-10-29T04:54:10Z",
@@ -4761,7 +4848,7 @@
       "description": "Generated skill files for Rivet AI integrations",
       "language": "TypeScript",
       "topics": [],
-      "pushed_at": "2026-12-03T22:19:26Z",
+      "pushed_at": "2026-12-16T22:19:55Z",
       "archived": false,
       "url": "https://github.com/rivet-dev/skills",
       "starred_at": "2026-10-29T04:53:41Z",
@@ -4934,7 +5021,7 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "topics": [],
-      "pushed_at": "2026-12-16T00:22:21Z",
+      "pushed_at": "2026-12-16T19:36:08Z",
       "archived": false,
       "url": "https://github.com/Alishahryar1/free-claude-code",
       "starred_at": "2026-10-29T04:52:47Z",
@@ -4980,7 +5067,7 @@
         "skills",
         "tree-sitter"
       ],
-      "pushed_at": "2026-12-13T21:58:48Z",
+      "pushed_at": "2026-12-16T20:09:00Z",
       "archived": false,
       "url": "https://github.com/Graphify-Labs/graphify",
       "starred_at": "2026-10-29T04:51:58Z",
@@ -5058,7 +5145,7 @@
         "video-converter",
         "windows"
       ],
-      "pushed_at": "2026-12-16T09:23:01Z",
+      "pushed_at": "2026-12-17T01:47:33Z",
       "archived": false,
       "url": "https://github.com/KnifeLemon/Filee",
       "starred_at": "2026-10-29T04:51:51Z",
@@ -5295,7 +5382,7 @@
         "voicestudio",
         "workflow"
       ],
-      "pushed_at": "2026-12-14T17:46:50Z",
+      "pushed_at": "2026-12-17T05:12:58Z",
       "archived": false,
       "url": "https://github.com/debpalash/VoiceStudio",
       "starred_at": "2026-10-29T04:50:03Z",
@@ -5401,7 +5488,7 @@
         "text-to-video",
         "textures"
       ],
-      "pushed_at": "2026-12-14T16:30:39Z",
+      "pushed_at": "2026-12-16T21:21:02Z",
       "archived": false,
       "url": "https://github.com/scenario-labs/blender-plugin",
       "starred_at": "2026-10-29T04:47:16Z",
@@ -5507,7 +5594,7 @@
         "vrm",
         "vtuber"
       ],
-      "pushed_at": "2026-12-16T12:27:10Z",
+      "pushed_at": "2026-12-17T07:01:04Z",
       "archived": false,
       "url": "https://github.com/moeru-ai/airi",
       "starred_at": "2026-10-29T04:46:54Z",
@@ -5632,7 +5719,7 @@
         "tauri",
         "vue"
       ],
-      "pushed_at": "2026-12-16T11:02:49Z",
+      "pushed_at": "2026-12-17T06:52:42Z",
       "archived": false,
       "url": "https://github.com/t8y2/dbx",
       "starred_at": "2026-10-29T04:46:11Z",
@@ -5680,7 +5767,7 @@
         "source-generator",
         "zero-allocation"
       ],
-      "pushed_at": "2026-12-16T12:19:13Z",
+      "pushed_at": "2026-12-16T14:37:58Z",
       "archived": false,
       "url": "https://github.com/JasonXuDeveloper/EasyEcs",
       "starred_at": "2026-10-29T04:44:54Z",
@@ -5962,7 +6049,7 @@
         "video-editing",
         "video-generation"
       ],
-      "pushed_at": "2026-12-16T10:10:24Z",
+      "pushed_at": "2026-12-17T07:18:51Z",
       "archived": false,
       "url": "https://github.com/hypit-ai/hypit",
       "starred_at": "2026-10-24T14:10:27Z",
@@ -6225,7 +6312,7 @@
         "rapidocr",
         "tensorrt"
       ],
-      "pushed_at": "2026-12-16T10:37:14Z",
+      "pushed_at": "2026-12-17T03:56:29Z",
       "archived": false,
       "url": "https://github.com/RapidAI/RapidOCR",
       "starred_at": "2026-10-20T08:50:26Z",
@@ -6258,7 +6345,7 @@
         "qwen",
         "transformer"
       ],
-      "pushed_at": "2026-12-16T11:18:05Z",
+      "pushed_at": "2026-12-17T06:46:00Z",
       "archived": false,
       "url": "https://github.com/FlashML-org/FreeToken",
       "starred_at": "2026-10-19T11:18:44Z",
@@ -6290,7 +6377,7 @@
         "tree",
         "tree-like"
       ],
-      "pushed_at": "2026-12-16T09:03:41Z",
+      "pushed_at": "2026-12-17T05:11:37Z",
       "archived": false,
       "url": "https://github.com/dabeng/OrgChart",
       "starred_at": "2026-10-18T16:08:40Z",
@@ -6315,7 +6402,7 @@
       "description": "GitHub Profile README",
       "language": null,
       "topics": [],
-      "pushed_at": "2026-12-16T06:58:03Z",
+      "pushed_at": "2026-12-17T05:45:57Z",
       "archived": false,
       "url": "https://github.com/alchaincyf/alchaincyf",
       "starred_at": "2026-10-14T09:54:38Z",
@@ -6350,7 +6437,7 @@
         "unity3d",
         "upm"
       ],
-      "pushed_at": "2026-12-15T06:10:56Z",
+      "pushed_at": "2026-12-16T23:51:05Z",
       "archived": false,
       "url": "https://github.com/niqibiao/unity-csharpconsole",
       "starred_at": "2026-10-14T08:58:44Z",
@@ -6375,7 +6462,7 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "topics": [],
-      "pushed_at": "2026-12-16T06:44:04Z",
+      "pushed_at": "2026-12-16T13:12:57Z",
       "archived": false,
       "url": "https://github.com/Niko1221/Strata",
       "starred_at": "2026-10-13T06:54:27Z",
@@ -6478,7 +6565,7 @@
         "touhou",
         "typescript"
       ],
-      "pushed_at": "2026-12-16T12:31:49Z",
+      "pushed_at": "2026-12-17T07:18:46Z",
       "archived": false,
       "url": "https://github.com/morluto/rea",
       "starred_at": "2026-10-12T03:44:06Z",
@@ -6602,7 +6689,7 @@
       "topics": [
         "open-source"
       ],
-      "pushed_at": "2026-12-16T11:42:50Z",
+      "pushed_at": "2026-12-17T04:14:34Z",
       "archived": false,
       "url": "https://github.com/EpicGames/lore",
       "starred_at": "2026-09-17T10:06:59Z",
@@ -7099,7 +7186,7 @@
         "visual-studio",
         "windows"
       ],
-      "pushed_at": "2026-12-16T04:03:26Z",
+      "pushed_at": "2026-12-16T22:49:16Z",
       "archived": false,
       "url": "https://github.com/OpenRCT2/OpenRCT2",
       "starred_at": "2026-07-14T13:49:25Z",
@@ -7212,7 +7299,7 @@
         "jinyong",
         "unity"
       ],
-      "pushed_at": "2026-12-16T10:33:40Z",
+      "pushed_at": "2026-12-17T06:40:32Z",
       "archived": false,
       "url": "https://github.com/jynew/jynew",
       "starred_at": "2026-07-14T09:35:54Z",
@@ -7337,7 +7424,7 @@
       "topics": [
         "agent-skills"
       ],
-      "pushed_at": "2026-12-16T08:14:36Z",
+      "pushed_at": "2026-12-16T21:47:45Z",
       "archived": false,
       "url": "https://github.com/dotnet/skills",
       "starred_at": "2026-07-08T02:30:11Z",
@@ -7382,7 +7469,7 @@
         "wifi",
         "wifi-security"
       ],
-      "pushed_at": "2026-12-16T12:14:47Z",
+      "pushed_at": "2026-12-17T06:15:11Z",
       "archived": false,
       "url": "https://github.com/ruvnet/RuView",
       "starred_at": "2026-07-08T02:28:16Z",
@@ -7420,7 +7507,7 @@
         "ui-design",
         "web-design"
       ],
-      "pushed_at": "2026-12-16T12:32:12Z",
+      "pushed_at": "2026-12-17T07:20:51Z",
       "archived": false,
       "url": "https://github.com/Leonxlnx/taste-skill",
       "starred_at": "2026-07-08T02:27:22Z",
@@ -7676,7 +7763,7 @@
         "security",
         "security-automation"
       ],
-      "pushed_at": "2026-12-16T04:55:41Z",
+      "pushed_at": "2026-12-16T16:19:53Z",
       "archived": false,
       "url": "https://github.com/usestrix/strix",
       "starred_at": "2026-07-02T02:04:20Z",
@@ -7712,7 +7799,7 @@
         "nlp",
         "rnn"
       ],
-      "pushed_at": "2026-12-12T18:43:53Z",
+      "pushed_at": "2026-12-16T20:19:02Z",
       "archived": false,
       "url": "https://github.com/microsoft/AI-For-Beginners",
       "starred_at": "2026-07-02T02:03:36Z",
@@ -7844,7 +7931,7 @@
         "tauri",
         "wsl-support"
       ],
-      "pushed_at": "2026-12-15T15:16:29Z",
+      "pushed_at": "2026-12-17T05:27:45Z",
       "archived": false,
       "url": "https://github.com/farion1231/cc-switch",
       "starred_at": "2026-06-08T07:34:16Z",
@@ -8003,7 +8090,7 @@
         "spanner",
         "tidb"
       ],
-      "pushed_at": "2026-12-16T12:19:56Z",
+      "pushed_at": "2026-12-17T01:16:20Z",
       "archived": false,
       "url": "https://github.com/googleapis/mcp-toolbox",
       "starred_at": "2026-04-24T02:39:25Z",
@@ -8035,7 +8122,7 @@
         "mcp",
         "mcp-server"
       ],
-      "pushed_at": "2026-11-12T16:35:15Z",
+      "pushed_at": "2026-12-16T15:06:40Z",
       "archived": false,
       "url": "https://github.com/BrowserMCP/mcp",
       "starred_at": "2026-04-24T02:38:13Z",
@@ -8373,7 +8460,7 @@
         "ui-kit",
         "ui-library"
       ],
-      "pushed_at": "2026-11-24T09:31:02Z",
+      "pushed_at": "2026-12-17T04:22:59Z",
       "archived": false,
       "url": "https://github.com/layui/layui",
       "starred_at": "2023-04-24T11:30:06Z",
