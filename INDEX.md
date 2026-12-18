@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-17T07:23:46+00:00。当前 Star：265。
+最后成功同步：2026-12-18T06:45:04+00:00。当前 Star：266。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -9,7 +9,7 @@
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 为 Claude Code 等 AI 代理提供 Ponytail 提示词，指导其精简实现并保留测试、安全与无障碍检查。<br>使用场景：当你要让代理处理需求、审查或审计代码并产出经评审的 PR 时可用，例如从工单创建测试与 PR。 | AI代码代理、代码审查、Claude Code、YAGNI、任务到PR | AI与智能体 / 开发工具 |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. |  | AI与智能体 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Freefall 是支持多模型的语音与屏幕代理，可在桌面上理解指令并执行操作。<br>使用场景：当你想通过语音让代理观察屏幕并操作桌面时可用，例如边说话边执行点击任务。 | 语音控制、屏幕代理、computer-use、SwiftUI | AI与智能体 |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Context Mode 是面向 11 种编码代理的本地插件，将工具输出放入沙箱和 SQLite 索引，减少上下文占用。<br>使用场景：当 Claude Code 读取大文件或运行高输出命令时，可用它索引结果并仅检索所需片段。 | 上下文压缩、代码执行沙箱、SQLite FTS5、MCP、Claude Code | AI与智能体 / 开发工具 |
 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测 CPU、内存、GPU 与显存，评估量化大模型的适配性并推荐能在本机运行的模型。<br>使用场景：当你准备在多 GPU 或 Kubernetes 集群部署模型时，可用集群模式规划副本、显存占用和并发会话。 | 本地大模型选型、硬件适配评估、集群部署、GGUF、vLLM | 本地大模型 / AI与智能体 |
 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 用于检测设备硬件、选择适配的本地模型，并通过 Ollama 安装和调优离线 AI。<br>使用场景：当你想在本机运行长上下文模型时，可用它按可用内存配置 8K 至 64K 上下文。 | 本地AI、离线运行、Ollama、CLI、模型适配 | 本地大模型 / AI与智能体 / 开发工具 |
@@ -269,6 +269,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [bevyengine/bevy](https://github.com/bevyengine/bevy) | Bevy 是一个用 Rust 构建、采用数据驱动 ECS 架构的 2D 和 3D 游戏引擎。<br>使用场景：需要用 Rust 开发并行运行逻辑的 2D 或 3D 游戏时，可以选择 Bevy。 | 游戏开发、Rust、ECS、2D游戏、3D游戏 | 游戏开发 |
 | [SanderMertens/flecs](https://github.com/SanderMertens/flecs) | Flecs 是面向 C/C++ 的轻量高性能 Entity Component System，用于构建可处理海量实体的游戏与仿真程序。<br>使用场景：当你要用 queries 和 systems 管理数百万游戏实体，并支持层级、关系或多核调度时可以使用它。 | ECS、游戏实体管理、C99、C++17、archetype/SoA | 游戏开发 |
 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | OpenGame 将本地编程代理接入游戏制作流程，支持创建和改编游戏、自动试玩验证、多平台发布及导出试玩广告。<br>使用场景：当你想保留现成竖屏小游戏的玩法、替换角色和美术，并将它发布到微信小游戏时，可以用它。 | AI游戏开发、游戏模板改编、试玩广告、Three.js、MCP | 游戏开发 / AI与智能体 |
 | [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) | 提供可用于 three.js、游戏和网页的 3,529 个免费低多边形 3D 模型及主题套件，支持 GLB 与 ES module。<br>使用场景：需要为 three.js、Unity、Godot 或 Blender 项目查找模型时可用，例如用 CLI 搜索并添加模型。 | 低多边形模型、3D资产、three.js、GLB、游戏场景 | 游戏开发 / 界面与网页 |
