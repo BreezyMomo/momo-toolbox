@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-18T06:45:04+00:00。当前 Star：266。
+最后成功同步：2026-12-19T06:27:28+00:00。当前 Star：267。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -8,6 +8,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | 用于把点子或原著转成 AI 短剧、漫剧的分集剧本、分镜、生成提示词及剪辑成片。<br>使用场景：当你用 Claude Code 或 Codex 规划短剧产线，并需先预览确认后批量生成时可用。 | 短剧创作、漫剧制作、分镜、Claude Code、视频提示词 | AI与智能体 |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 为 Claude Code 等 AI 代理提供 Ponytail 提示词，指导其精简实现并保留测试、安全与无障碍检查。<br>使用场景：当你要让代理处理需求、审查或审计代码并产出经评审的 PR 时可用，例如从工单创建测试与 PR。 | AI代码代理、代码审查、Claude Code、YAGNI、任务到PR | AI与智能体 / 开发工具 |
 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Freefall 是支持多模型的语音与屏幕代理，可在桌面上理解指令并执行操作。<br>使用场景：当你想通过语音让代理观察屏幕并操作桌面时可用，例如边说话边执行点击任务。 | 语音控制、屏幕代理、computer-use、SwiftUI | AI与智能体 |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Context Mode 是面向 11 种编码代理的本地插件，将工具输出放入沙箱和 SQLite 索引，减少上下文占用。<br>使用场景：当 Claude Code 读取大文件或运行高输出命令时，可用它索引结果并仅检索所需片段。 | 上下文压缩、代码执行沙箱、SQLite FTS5、MCP、Claude Code | AI与智能体 / 开发工具 |

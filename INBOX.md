@@ -1,9 +1,10 @@
 # 待整理清单
 
-最后成功同步：2026-12-18T06:45:04+00:00。共 266 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-19T06:27:28+00:00。共 267 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | 用于把点子或原著转成 AI 短剧、漫剧的分集剧本、分镜、生成提示词及剪辑成片。<br>使用场景：当你用 Claude Code 或 Codex 规划短剧产线，并需先预览确认后批量生成时可用。 | 短剧创作、漫剧制作、分镜、Claude Code、视频提示词 | AI与智能体 |
 | [bevyengine/bevy](https://github.com/bevyengine/bevy) | Bevy 是一个用 Rust 构建、采用数据驱动 ECS 架构的 2D 和 3D 游戏引擎。<br>使用场景：需要用 Rust 开发并行运行逻辑的 2D 或 3D 游戏时，可以选择 Bevy。 | 游戏开发、Rust、ECS、2D游戏、3D游戏 | 游戏开发 |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 为 Claude Code 等 AI 代理提供 Ponytail 提示词，指导其精简实现并保留测试、安全与无障碍检查。<br>使用场景：当你要让代理处理需求、审查或审计代码并产出经评审的 PR 时可用，例如从工单创建测试与 PR。 | AI代码代理、代码审查、Claude Code、YAGNI、任务到PR | AI与智能体 / 开发工具 |
 | [SanderMertens/flecs](https://github.com/SanderMertens/flecs) | Flecs 是面向 C/C++ 的轻量高性能 Entity Component System，用于构建可处理海量实体的游戏与仿真程序。<br>使用场景：当你要用 queries 和 systems 管理数百万游戏实体，并支持层级、关系或多核调度时可以使用它。 | ECS、游戏实体管理、C99、C++17、archetype/SoA | 游戏开发 |
