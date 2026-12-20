@@ -1,9 +1,11 @@
 # 待整理清单
 
-最后成功同步：2026-12-19T06:27:28+00:00。共 267 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-20T06:35:04+00:00。共 269 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | Opensky 是一款支持 macOS、Windows 和 Linux 的桌面智能代理，可通过语音或文本打开应用、点击、滚动和输入。<br>使用场景：当你想用自然语言操作电脑时可使用，例如让它打开 Downloads 文件夹或查找商品评论。 | 桌面自动化、语音控制、computer-use、Ollama、Electron | 本地大模型 / AI与智能体 |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | Rattle 是一种 Rust 风格的依赖类型语言及验证编译器，用于端到端证明程序语义并生成 x86 Linux 可执行文件。<br>使用场景：当你研究用 requires/ensures 合约验证低层程序，并检查其生成的 x86 Linux 可执行文件时可参考。 | 形式化验证、依赖类型、Rattle、x86 Linux | 其他 |
 | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | 用于把点子或原著转成 AI 短剧、漫剧的分集剧本、分镜、生成提示词及剪辑成片。<br>使用场景：当你用 Claude Code 或 Codex 规划短剧产线，并需先预览确认后批量生成时可用。 | 短剧创作、漫剧制作、分镜、Claude Code、视频提示词 | AI与智能体 |
 | [bevyengine/bevy](https://github.com/bevyengine/bevy) | Bevy 是一个用 Rust 构建、采用数据驱动 ECS 架构的 2D 和 3D 游戏引擎。<br>使用场景：需要用 Rust 开发并行运行逻辑的 2D 或 3D 游戏时，可以选择 Bevy。 | 游戏开发、Rust、ECS、2D游戏、3D游戏 | 游戏开发 |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 为 Claude Code 等 AI 代理提供 Ponytail 提示词，指导其精简实现并保留测试、安全与无障碍检查。<br>使用场景：当你要让代理处理需求、审查或审计代码并产出经评审的 PR 时可用，例如从工单创建测试与 PR。 | AI代码代理、代码审查、Claude Code、YAGNI、任务到PR | AI与智能体 / 开发工具 |
@@ -70,7 +72,7 @@
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 跨平台检索 Reddit、X、YouTube 等来源，按互动信号评分并由 AI 汇总近30天信息。<br>使用场景：准备销售会议或人物会面，需了解对象近期动态、讨论与公开视频内容时可用。 | 热点调研、Reddit、Polymarket、AI agent | AI与智能体 / 开发工具 |
 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 基于大模型聚合多市场行情、新闻和基本面数据，生成股票决策报告并自动推送。<br>使用场景：需要在工作日定时分析自选股并将报告发送到企业微信、飞书或 Telegram 时使用。 | 股票分析、自动推送、Agent、FastAPI、AkShare | AI与智能体 |
 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 将 DeepSeek Harness 的本地 Web UI、Host 服务和插件系统集成为跨平台桌面应用。<br>使用场景：需要免装 Node.js 在 Windows、macOS 或 Linux 上运行 DSH 并管理插件时可用。 | 桌面客户端、跨平台安装、DeepSeek Harness、插件系统 | AI与智能体 |
-| [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | OpenPencil 是一款将自然语言生成、编辑并导出 UI 设计的 AI 原生矢量设计工具。<br>使用场景：需要从提示词快速生成页面并导出 React、Vue 或 Flutter 代码时可使用，例如制作产品落地页。 | AI界面设计、矢量设计、Design-as-Code、MCP Server、Agent Teams | AI与智能体 / 界面与网页 |
+| [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) | OpenPencil 是一款将自然语言生成、编辑并导出 UI 设计的 AI 原生矢量设计工具。<br>使用场景：需要从提示词快速生成页面并导出 React、Vue 或 Flutter 代码时可使用，例如制作产品落地页。 | AI界面设计、矢量设计、Design-as-Code、MCP Server、Agent Teams | AI与智能体 / 界面与网页 |
 | [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | 用一句话描述小游戏，即可生成可玩的 2D 或 3D 原型，在 DeepSeek Harness 侧栏预览，替换 AI 美术素材并导出为网页或微信小游戏。<br>使用场景：当你想做一款小狐狸收集灯笼、躲避怪物的游戏，并在发布前用自动试玩检查帧率和脚本错误时，可以用它。 | 小游戏生成、自动试玩、微信小游戏导出、DeepSeek Harness、three.js | 游戏开发 / AI与智能体 |
 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | DeepInfer 是面向 DeepSeek-V4.1-Flash 的高性能离线推理框架，提供并行、调度与结构化输出等能力。<br>使用场景：当你要在 NVIDIA SM100 或 Huawei Ascend 950 上进行离线推理，并需要确定性采样或 JSON Schema 输出时，可使用它。 | 离线推理、并行推理、结构化输出、Deterministic sampling、DeepSeek-V4.1-Flash | 本地大模型 / AI与智能体 |
 | [GF007/game-rebuild-kit](https://github.com/GF007/game-rebuild-kit) | 用于借助 AI 分析游戏行为并重建其逻辑、动画、物理与渲染系统。<br>使用场景：当你要追踪角色资源到动画、次级运动和渲染的关系时，可参考其角色动画与渲染案例。 | 游戏分析、游戏重建、反向工程、agent-skills、computer-graphics | 游戏开发 |

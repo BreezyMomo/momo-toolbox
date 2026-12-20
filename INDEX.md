@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-19T06:27:28+00:00。当前 Star：267。
+最后成功同步：2026-12-20T06:35:04+00:00。当前 Star：269。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -8,6 +8,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | Opensky 是一款支持 macOS、Windows 和 Linux 的桌面智能代理，可通过语音或文本打开应用、点击、滚动和输入。<br>使用场景：当你想用自然语言操作电脑时可使用，例如让它打开 Downloads 文件夹或查找商品评论。 | 桌面自动化、语音控制、computer-use、Ollama、Electron | 本地大模型 / AI与智能体 |
 | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | 用于把点子或原著转成 AI 短剧、漫剧的分集剧本、分镜、生成提示词及剪辑成片。<br>使用场景：当你用 Claude Code 或 Codex 规划短剧产线，并需先预览确认后批量生成时可用。 | 短剧创作、漫剧制作、分镜、Claude Code、视频提示词 | AI与智能体 |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 为 Claude Code 等 AI 代理提供 Ponytail 提示词，指导其精简实现并保留测试、安全与无障碍检查。<br>使用场景：当你要让代理处理需求、审查或审计代码并产出经评审的 PR 时可用，例如从工单创建测试与 PR。 | AI代码代理、代码审查、Claude Code、YAGNI、任务到PR | AI与智能体 / 开发工具 |
 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Freefall 是支持多模型的语音与屏幕代理，可在桌面上理解指令并执行操作。<br>使用场景：当你想通过语音让代理观察屏幕并操作桌面时可用，例如边说话边执行点击任务。 | 语音控制、屏幕代理、computer-use、SwiftUI | AI与智能体 |
@@ -36,7 +37,7 @@
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 跨平台检索 Reddit、X、YouTube 等来源，按互动信号评分并由 AI 汇总近30天信息。<br>使用场景：准备销售会议或人物会面，需了解对象近期动态、讨论与公开视频内容时可用。 | 热点调研、Reddit、Polymarket、AI agent | AI与智能体 / 开发工具 |
 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 基于大模型聚合多市场行情、新闻和基本面数据，生成股票决策报告并自动推送。<br>使用场景：需要在工作日定时分析自选股并将报告发送到企业微信、飞书或 Telegram 时使用。 | 股票分析、自动推送、Agent、FastAPI、AkShare | AI与智能体 |
 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 将 DeepSeek Harness 的本地 Web UI、Host 服务和插件系统集成为跨平台桌面应用。<br>使用场景：需要免装 Node.js 在 Windows、macOS 或 Linux 上运行 DSH 并管理插件时可用。 | 桌面客户端、跨平台安装、DeepSeek Harness、插件系统 | AI与智能体 |
-| [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | OpenPencil 是一款将自然语言生成、编辑并导出 UI 设计的 AI 原生矢量设计工具。<br>使用场景：需要从提示词快速生成页面并导出 React、Vue 或 Flutter 代码时可使用，例如制作产品落地页。 | AI界面设计、矢量设计、Design-as-Code、MCP Server、Agent Teams | AI与智能体 / 界面与网页 |
+| [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) | OpenPencil 是一款将自然语言生成、编辑并导出 UI 设计的 AI 原生矢量设计工具。<br>使用场景：需要从提示词快速生成页面并导出 React、Vue 或 Flutter 代码时可使用，例如制作产品落地页。 | AI界面设计、矢量设计、Design-as-Code、MCP Server、Agent Teams | AI与智能体 / 界面与网页 |
 | [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | 用一句话描述小游戏，即可生成可玩的 2D 或 3D 原型，在 DeepSeek Harness 侧栏预览，替换 AI 美术素材并导出为网页或微信小游戏。<br>使用场景：当你想做一款小狐狸收集灯笼、躲避怪物的游戏，并在发布前用自动试玩检查帧率和脚本错误时，可以用它。 | 小游戏生成、自动试玩、微信小游戏导出、DeepSeek Harness、three.js | 游戏开发 / AI与智能体 |
 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | DeepInfer 是面向 DeepSeek-V4.1-Flash 的高性能离线推理框架，提供并行、调度与结构化输出等能力。<br>使用场景：当你要在 NVIDIA SM100 或 Huawei Ascend 950 上进行离线推理，并需要确定性采样或 JSON Schema 输出时，可使用它。 | 离线推理、并行推理、结构化输出、Deterministic sampling、DeepSeek-V4.1-Flash | 本地大模型 / AI与智能体 |
 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger 是运行在个人电脑上的本地个人智能代理，可调用本地大模型、记忆资料并主动处理任务。<br>使用场景：当你想在 Mac 或 PC 上运行本地模型、检索个人资料并跟进邮件或日历事项时可用。 | 本地大模型、个人代理、PolyStrata、proactive-agent | 本地大模型 / AI与智能体 |
@@ -118,6 +119,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [anthropics/rattle](https://github.com/anthropics/rattle) | Rattle 是一种 Rust 风格的依赖类型语言及验证编译器，用于端到端证明程序语义并生成 x86 Linux 可执行文件。<br>使用场景：当你研究用 requires/ensures 合约验证低层程序，并检查其生成的 x86 Linux 可执行文件时可参考。 | 形式化验证、依赖类型、Rattle、x86 Linux | 其他 |
 | [SamG-Coder/ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) | TreeGen Studio在浏览器本地生成树木网格、LOD、材质与风数据，并导出到多种引擎。<br>使用场景：需要把可编辑树木资产导入Unity并配置LOD Group与Wind Zone时可使用它。 | 树木建模、LOD、风效、Shader graph、Unity | 其他 |
 | [tiann/iDroid](https://github.com/tiann/iDroid) | iDroid在普通安卓应用内用ikernel替代XNU内核，原生运行未修改的iOS及未加密IPA应用，无需刷机或Root。<br>使用场景：当你想在不刷机、不Root的安卓手机上启动iOS并安装未加密IPA时可用。 | 安卓运行iOS、安装IPA、arm64、ikernel、Vulkan | 其他 |
 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | Tailcat 是基于 Tailscale 数据平面的 netcat 式 CLI 和 Go 库，通过 WireGuard 加密连接两台机器。<br>使用场景：需要在无 Tailscale 账号和管理员权限时传输文件或文本，可让一端监听并分享地址供另一端连接。 | 点对点传输、WireGuard、DERP、NAT 穿透、Go | 其他 |
@@ -254,6 +256,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | Opensky 是一款支持 macOS、Windows 和 Linux 的桌面智能代理，可通过语音或文本打开应用、点击、滚动和输入。<br>使用场景：当你想用自然语言操作电脑时可使用，例如让它打开 Downloads 文件夹或查找商品评论。 | 桌面自动化、语音控制、computer-use、Ollama、Electron | 本地大模型 / AI与智能体 |
 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测 CPU、内存、GPU 与显存，评估量化大模型的适配性并推荐能在本机运行的模型。<br>使用场景：当你准备在多 GPU 或 Kubernetes 集群部署模型时，可用集群模式规划副本、显存占用和并发会话。 | 本地大模型选型、硬件适配评估、集群部署、GGUF、vLLM | 本地大模型 / AI与智能体 |
 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 用于检测设备硬件、选择适配的本地模型，并通过 Ollama 安装和调优离线 AI。<br>使用场景：当你想在本机运行长上下文模型时，可用它按可用内存配置 8K 至 64K 上下文。 | 本地AI、离线运行、Ollama、CLI、模型适配 | 本地大模型 / AI与智能体 / 开发工具 |
 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | DeepInfer 是面向 DeepSeek-V4.1-Flash 的高性能离线推理框架，提供并行、调度与结构化输出等能力。<br>使用场景：当你要在 NVIDIA SM100 或 Huawei Ascend 950 上进行离线推理，并需要确定性采样或 JSON Schema 输出时，可使用它。 | 离线推理、并行推理、结构化输出、Deterministic sampling、DeepSeek-V4.1-Flash | 本地大模型 / AI与智能体 |
@@ -328,7 +331,7 @@
 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | AG-UI 通过双向事件流规范 AI agent 与前端应用的交互，支持流式输出、工具调用和共享状态更新。<br>使用场景：当你要让同一个 AI agent 接入 Web、移动端、终端或 Slack 并统一渲染交互时，可使用它。 | AI Agent 前端接入、双向事件流、AG-UI、JSON Schema、agent-frontend | 界面与网页 |
 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | openGym 是可自托管的健身训练平台，用于制定计划、记录训练、追踪进步并同步移动设备数据。<br>使用场景：当你想从 Strong、Hevy 或 FitNotes 导入历史训练并在自有服务器继续记录时可用它。 | 健身训练记录、训练计划、自托管、Apple Watch、passkeys | AI与智能体 / 界面与网页 |
 | [meta/astryx](https://github.com/meta/astryx) | Astryx 是一套基于 React 19+ 和 StyleX 的设计系统，提供 150 多个无障碍组件、可定制主题、深色模式和页面模板。<br>使用场景：当你想让现有 React 应用的组件匹配品牌风格，又不想修改组件源码时，可以用它通过 CSS 自定义属性覆盖默认主题。 | React、StyleX、无障碍组件、品牌主题定制、深色模式 | AI与智能体 / 界面与网页 |
-| [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | OpenPencil 是一款将自然语言生成、编辑并导出 UI 设计的 AI 原生矢量设计工具。<br>使用场景：需要从提示词快速生成页面并导出 React、Vue 或 Flutter 代码时可使用，例如制作产品落地页。 | AI界面设计、矢量设计、Design-as-Code、MCP Server、Agent Teams | AI与智能体 / 界面与网页 |
+| [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) | OpenPencil 是一款将自然语言生成、编辑并导出 UI 设计的 AI 原生矢量设计工具。<br>使用场景：需要从提示词快速生成页面并导出 React、Vue 或 Flutter 代码时可使用，例如制作产品落地页。 | AI界面设计、矢量设计、Design-as-Code、MCP Server、Agent Teams | AI与智能体 / 界面与网页 |
 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 这是 Modern Web Guidance 的源仓库，用于编写、校准和评估向编码代理提供 Web 最佳实践与浏览器兼容性数据的技能。<br>使用场景：当你想新增一条现代 Web 开发建议，并评估它能否引导编码代理避免过时写法时，可以使用这个仓库。 | Modern Web Guidance、编码代理、浏览器兼容性、Web 最佳实践、技能评估 | AI与智能体 / 界面与网页 |
 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 这是一个面向 Claude Code 和 Codex 的视频制作技能，用 Remotion 将真实产品页面截图和文案制成带节拍同步与音效的可编辑宣传片。<br>使用场景：当你要把现有产品页面做成宣传片，并希望在 JianYing 中继续调整镜头、字幕和音轨时，可以用它。 | 产品宣传片、节拍同步、Remotion、Codex、JianYing | AI与智能体 / 界面与网页 |
 | [tsinghua-fib-lab/AgentSociety](https://github.com/tsinghua-fib-lab/AgentSociety) | AgentSociety提供面向社会科学研究的LLM智能体仿真框架，将问题、假设和干预转化为可执行实验。<br>使用场景：当研究者需要模拟Silicon Participants并执行假设验证、实验设计或数据分析时可使用。 | 社会仿真、社会科学研究、LLM Agents、Ray、MCP | AI与智能体 / 界面与网页 |
