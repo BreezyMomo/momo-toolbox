@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-21T07:22:16+00:00。当前 Star：270。
+最后成功同步：2026-12-22T07:37:51+00:00。当前 Star：271。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -120,6 +120,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 是面向 Windows 的现代任务管理器，可监控硬件、管理进程、服务、启动项与网络连接。<br>使用场景：需要查找占用文件或文件夹的进程时，可将目标拖入窗口查看占用者。 | Windows任务管理器、进程管理、系统监控、Rust、GPUI Kit | 其他 |
 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rattle 是一种 Rust 风格的依赖类型语言及验证编译器，用于端到端证明程序语义并生成 x86 Linux 可执行文件。<br>使用场景：当你研究用 requires/ensures 合约验证低层程序，并检查其生成的 x86 Linux 可执行文件时可参考。 | 形式化验证、依赖类型、Rattle、x86 Linux | 其他 |
 | [SamG-Coder/ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) | TreeGen Studio在浏览器本地生成树木网格、LOD、材质与风数据，并导出到多种引擎。<br>使用场景：需要把可编辑树木资产导入Unity并配置LOD Group与Wind Zone时可使用它。 | 树木建模、LOD、风效、Shader graph、Unity | 其他 |
 | [tiann/iDroid](https://github.com/tiann/iDroid) | iDroid在普通安卓应用内用ikernel替代XNU内核，原生运行未修改的iOS及未加密IPA应用，无需刷机或Root。<br>使用场景：当你想在不刷机、不Root的安卓手机上启动iOS并安装未加密IPA时可用。 | 安卓运行iOS、安装IPA、arm64、ikernel、Vulkan | 其他 |
