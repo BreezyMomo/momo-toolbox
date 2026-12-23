@@ -1,9 +1,10 @@
 # 待整理清单
 
-最后成功同步：2026-12-22T07:37:51+00:00。共 271 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-23T07:22:16+00:00。共 272 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [21ar/open-ui](https://github.com/21ar/open-ui) | Open UI 收录了 500 多款应用中的 2400 多种真实界面交互，并提供 DESIGN.md 指南，帮助设计师和 AI 智能体将交互模式用到自己的项目中。<br>使用场景：当你要设计滑动切换选项的界面时，可以参考 Bevel 如何在每次滑动后同步更新头像和说明，并与其他轮播案例对比。 | 界面交互、交互动效、滑动轮播、DESIGN.md、Open UI | 界面与网页 |
 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 是面向 Windows 的现代任务管理器，可监控硬件、管理进程、服务、启动项与网络连接。<br>使用场景：需要查找占用文件或文件夹的进程时，可将目标拖入窗口查看占用者。 | Windows任务管理器、进程管理、系统监控、Rust、GPUI Kit | 其他 |
 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Bob 是面向 AI agents 的 3D 建模、灯光与渲染引擎，可通过脚本生成模型、图片和视频。<br>使用场景：当代理需要生成可打印的管件支架并检查实体闭合、孔洞和尺寸时可使用。 | AI agents、3D建模、MCP、path tracing、STL导出 | AI与智能体 |
 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | Opensky 是一款支持 macOS、Windows 和 Linux 的桌面智能代理，可通过语音或文本打开应用、点击、滚动和输入。<br>使用场景：当你想用自然语言操作电脑时可使用，例如让它打开 Downloads 文件夹或查找商品评论。 | 桌面自动化、语音控制、computer-use、Ollama、Electron | 本地大模型 / AI与智能体 |

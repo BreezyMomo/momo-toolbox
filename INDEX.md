@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-22T07:37:51+00:00。当前 Star：271。
+最后成功同步：2026-12-23T07:22:16+00:00。当前 Star：272。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -319,6 +319,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [21ar/open-ui](https://github.com/21ar/open-ui) | Open UI 收录了 500 多款应用中的 2400 多种真实界面交互，并提供 DESIGN.md 指南，帮助设计师和 AI 智能体将交互模式用到自己的项目中。<br>使用场景：当你要设计滑动切换选项的界面时，可以参考 Bevel 如何在每次滑动后同步更新头像和说明，并与其他轮播案例对比。 | 界面交互、交互动效、滑动轮播、DESIGN.md、Open UI | 界面与网页 |
 | [Eddycrack864/UVR5-UI](https://github.com/Eddycrack864/UVR5-UI) | 基于 Gradio 的 UVR5 界面，可用多种模型将音频或视频分离为人声、伴奏等音轨。<br>使用场景：需要批量处理歌曲并提取人声或伴奏，或从 yt_dlp 支持的网站分离音频时可用。 | 人声分离、伴奏提取、Demucs v4、MDX-NET、yt_dlp | 界面与网页 |
 | [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | 收录可直接打开的 Claude Fable 5.2 游戏、3D 世界、网页作品及视频演示。<br>使用场景：当你想浏览或寻找由 Claude Fable 5.2 制作的可玩作品时，可查看其中的像素银河恶魔城和竞技场射击游戏。 | 浏览器游戏、3D 场景、Claude Fable 5.2、WebGL、创意编程 | 界面与网页 |
 | [heydamir/unslop](https://github.com/heydamir/unslop) | unslop 是面向 Claude Code、Codex 和 Google Antigravity 的技能，用于识别 AI 生成界面的常见设计问题，并按产品定位分轮改进。<br>使用场景：当上线的落地页有突兀的发光效果和不一致的间距，而你手头只有网址时，可以用它审查页面并找出改进点。 | AI 界面改版、UI 设计审查、Claude Code、Codex、Google Antigravity | 界面与网页 |
