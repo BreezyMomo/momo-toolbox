@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-24T07:30:14+00:00。当前 Star：272。
+最后成功同步：2026-12-25T07:44:27+00:00。当前 Star：273。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -8,6 +8,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [yetone/alma](https://github.com/yetone/alma) | 跨平台 AI agent 管理与聊天客户端，聚合 Claude Code、Codex 和 pi，并支持自有智能体。<br>使用场景：当你要在电脑或手机查看多个代理并回复其请求时，可用它通过 relay 连接桌面端。 | AI代理管理、Claude Code、Codex、herdr、relay | AI与智能体 |
 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Bob 是面向 AI agents 的 3D 建模、灯光与渲染引擎，可通过脚本生成模型、图片和视频。<br>使用场景：当代理需要生成可打印的管件支架并检查实体闭合、孔洞和尺寸时可使用。 | AI agents、3D建模、MCP、path tracing、STL导出 | AI与智能体 |
 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | Opensky 是一款支持 macOS、Windows 和 Linux 的桌面智能代理，可通过语音或文本打开应用、点击、滚动和输入。<br>使用场景：当你想用自然语言操作电脑时可使用，例如让它打开 Downloads 文件夹或查找商品评论。 | 桌面自动化、语音控制、computer-use、Ollama、Electron | 本地大模型 / AI与智能体 |
 | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | 用于把点子或原著转成 AI 短剧、漫剧的分集剧本、分镜、生成提示词及剪辑成片。<br>使用场景：当你用 Claude Code 或 Codex 规划短剧产线，并需先预览确认后批量生成时可用。 | 短剧创作、漫剧制作、分镜、Claude Code、视频提示词 | AI与智能体 |
