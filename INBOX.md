@@ -1,9 +1,10 @@
 # 待整理清单
 
-最后成功同步：2026-12-27T07:23:42+00:00。共 273 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-28T08:19:22+00:00。共 274 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [hasyaapp/tinta](https://github.com/hasyaapp/tinta) | Tinta 是一款无需账号、可离线使用的网页绘画与手账应用，用于绘图、整理页面并导出作品。<br>使用场景：当你想在浏览器中用触控笔绘画并把手写内容离线转成文字时，可以使用它。 | 在线绘画、数字手账、离线优先PWA、WebGL2 ink engine、Tesseract OCR | 界面与网页 |
 | [yetone/alma](https://github.com/yetone/alma) | 跨平台 AI agent 管理与聊天客户端，聚合 Claude Code、Codex 和 pi，并支持自有智能体。<br>使用场景：当你要在电脑或手机查看多个代理并回复其请求时，可用它通过 relay 连接桌面端。 | AI代理管理、Claude Code、Codex、herdr、relay | AI与智能体 |
 | [21ar/open-ui](https://github.com/21ar/open-ui) | Open UI 收录了 500 多款应用中的 2400 多种真实界面交互，并提供 DESIGN.md 指南，帮助设计师和 AI 智能体将交互模式用到自己的项目中。<br>使用场景：当你要设计滑动切换选项的界面时，可以参考 Bevel 如何在每次滑动后同步更新头像和说明，并与其他轮播案例对比。 | 界面交互、交互动效、滑动轮播、DESIGN.md、Open UI | 界面与网页 |
 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 是面向 Windows 的现代任务管理器，可监控硬件、管理进程、服务、启动项与网络连接。<br>使用场景：需要查找占用文件或文件夹的进程时，可将目标拖入窗口查看占用者。 | Windows任务管理器、进程管理、系统监控、Rust、GPUI Kit | 其他 |

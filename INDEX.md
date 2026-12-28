@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-27T07:23:42+00:00。当前 Star：273。
+最后成功同步：2026-12-28T08:19:22+00:00。当前 Star：274。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -320,6 +320,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [hasyaapp/tinta](https://github.com/hasyaapp/tinta) | Tinta 是一款无需账号、可离线使用的网页绘画与手账应用，用于绘图、整理页面并导出作品。<br>使用场景：当你想在浏览器中用触控笔绘画并把手写内容离线转成文字时，可以使用它。 | 在线绘画、数字手账、离线优先PWA、WebGL2 ink engine、Tesseract OCR | 界面与网页 |
 | [21ar/open-ui](https://github.com/21ar/open-ui) | Open UI 收录了 500 多款应用中的 2400 多种真实界面交互，并提供 DESIGN.md 指南，帮助设计师和 AI 智能体将交互模式用到自己的项目中。<br>使用场景：当你要设计滑动切换选项的界面时，可以参考 Bevel 如何在每次滑动后同步更新头像和说明，并与其他轮播案例对比。 | 界面交互、交互动效、滑动轮播、DESIGN.md、Open UI | 界面与网页 |
 | [Eddycrack864/UVR5-UI](https://github.com/Eddycrack864/UVR5-UI) | 基于 Gradio 的 UVR5 界面，可用多种模型将音频或视频分离为人声、伴奏等音轨。<br>使用场景：需要批量处理歌曲并提取人声或伴奏，或从 yt_dlp 支持的网站分离音频时可用。 | 人声分离、伴奏提取、Demucs v4、MDX-NET、yt_dlp | 界面与网页 |
 | [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | 收录可直接打开的 Claude Fable 5.2 游戏、3D 世界、网页作品及视频演示。<br>使用场景：当你想浏览或寻找由 Claude Fable 5.2 制作的可玩作品时，可查看其中的像素银河恶魔城和竞技场射击游戏。 | 浏览器游戏、3D 场景、Claude Fable 5.2、WebGL、创意编程 | 界面与网页 |
