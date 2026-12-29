@@ -1,9 +1,10 @@
 # 待整理清单
 
-最后成功同步：2026-12-28T08:19:22+00:00。共 274 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2026-12-29T08:26:30+00:00。共 275 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 为 Codex、Grok 等 AI 智能体提供技能，将文字描述转成 2D 游戏角色、动作动画和地图，也能生成可在浏览器中游玩的完整游戏。<br>使用场景：给横版动作游戏制作素材时，可以用一句描述为水獭伐木工生成待机呼吸和重斧挥砍动画。 | 像素角色生成、精灵动画、游戏地图、Codex、Grok | AI与智能体 |
 | [hasyaapp/tinta](https://github.com/hasyaapp/tinta) | Tinta 是一款无需账号、可离线使用的网页绘画与手账应用，用于绘图、整理页面并导出作品。<br>使用场景：当你想在浏览器中用触控笔绘画并把手写内容离线转成文字时，可以使用它。 | 在线绘画、数字手账、离线优先PWA、WebGL2 ink engine、Tesseract OCR | 界面与网页 |
 | [yetone/alma](https://github.com/yetone/alma) | 跨平台 AI agent 管理与聊天客户端，聚合 Claude Code、Codex 和 pi，并支持自有智能体。<br>使用场景：当你要在电脑或手机查看多个代理并回复其请求时，可用它通过 relay 连接桌面端。 | AI代理管理、Claude Code、Codex、herdr、relay | AI与智能体 |
 | [21ar/open-ui](https://github.com/21ar/open-ui) | Open UI 收录了 500 多款应用中的 2400 多种真实界面交互，并提供 DESIGN.md 指南，帮助设计师和 AI 智能体将交互模式用到自己的项目中。<br>使用场景：当你要设计滑动切换选项的界面时，可以参考 Bevel 如何在每次滑动后同步更新头像和说明，并与其他轮播案例对比。 | 界面交互、交互动效、滑动轮播、DESIGN.md、Open UI | 界面与网页 |
