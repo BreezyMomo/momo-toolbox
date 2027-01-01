@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2026-12-31T08:00:33+00:00。当前 Star：277。
+最后成功同步：2027-01-01T08:32:42+00:00。当前 Star：278。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -8,7 +8,8 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
-| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. |  | 游戏开发 / AI与智能体 |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 通过 MCP 为大语言模型提供基于 Playwright 的浏览器自动化能力，并用结构化无障碍快照与网页交互。<br>使用场景：当需要让支持 MCP 的智能体探索网页、执行持续浏览器操作或编写自愈测试时可使用它。 | 浏览器自动化、网页探索、MCP、Playwright | AI与智能体 |
+| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Wet Pixels 是面向任意游戏引擎的像素艺术 AI skill 与 Python 工具包，支持绘制、动画、精灵表导出及 Godot 实时光照和天气。<br>使用场景：当你要将 Aseprite 素材导入并导出精灵表，或在 Godot 场景中调试灯光、降雪与降雨时可以使用它。 | 像素画游戏、精灵动画、动态光照、Godot、Pillow | 游戏开发 / AI与智能体 |
 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 为 Codex、Grok 等 AI 智能体提供技能，将文字描述转成 2D 游戏角色、动作动画和地图，也能生成可在浏览器中游玩的完整游戏。<br>使用场景：给横版动作游戏制作素材时，可以用一句描述为水獭伐木工生成待机呼吸和重斧挥砍动画。 | 像素角色生成、精灵动画、游戏地图、Codex、Grok | AI与智能体 |
 | [yetone/alma](https://github.com/yetone/alma) | 跨平台 AI agent 管理与聊天客户端，聚合 Claude Code、Codex 和 pi，并支持自有智能体。<br>使用场景：当你要在电脑或手机查看多个代理并回复其请求时，可用它通过 relay 连接桌面端。 | AI代理管理、Claude Code、Codex、herdr、relay | AI与智能体 |
 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Bob 是面向 AI agents 的 3D 建模、灯光与渲染引擎，可通过脚本生成模型、图片和视频。<br>使用场景：当代理需要生成可打印的管件支架并检查实体闭合、孔洞和尺寸时可使用。 | AI agents、3D建模、MCP、path tracing、STL导出 | AI与智能体 |
@@ -123,7 +124,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
-| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code |  | 其他 |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 帮助 Claude Code、Codex 等编程代理完成应用，并运行检查展示代码变更。<br>使用场景：当代理声称修复已完成、你需要核验结果并查看改动时可用，例如验证预约理发应用的修复。 | 完成应用、代码验证、Claude Code、Codex、property-based-testing | 其他 |
 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 是面向 Windows 的现代任务管理器，可监控硬件、管理进程、服务、启动项与网络连接。<br>使用场景：需要查找占用文件或文件夹的进程时，可将目标拖入窗口查看占用者。 | Windows任务管理器、进程管理、系统监控、Rust、GPUI Kit | 其他 |
 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rattle 是一种 Rust 风格的依赖类型语言及验证编译器，用于端到端证明程序语义并生成 x86 Linux 可执行文件。<br>使用场景：当你研究用 requires/ensures 合约验证低层程序，并检查其生成的 x86 Linux 可执行文件时可参考。 | 形式化验证、依赖类型、Rattle、x86 Linux | 其他 |
 | [SamG-Coder/ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) | TreeGen Studio在浏览器本地生成树木网格、LOD、材质与风数据，并导出到多种引擎。<br>使用场景：需要把可编辑树木资产导入Unity并配置LOD Group与Wind Zone时可使用它。 | 树木建模、LOD、风效、Shader graph、Unity | 其他 |
@@ -279,7 +280,7 @@
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
-| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. |  | 游戏开发 / AI与智能体 |
+| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Wet Pixels 是面向任意游戏引擎的像素艺术 AI skill 与 Python 工具包，支持绘制、动画、精灵表导出及 Godot 实时光照和天气。<br>使用场景：当你要将 Aseprite 素材导入并导出精灵表，或在 Godot 场景中调试灯光、降雪与降雨时可以使用它。 | 像素画游戏、精灵动画、动态光照、Godot、Pillow | 游戏开发 / AI与智能体 |
 | [bevyengine/bevy](https://github.com/bevyengine/bevy) | Bevy 是一个用 Rust 构建、采用数据驱动 ECS 架构的 2D 和 3D 游戏引擎。<br>使用场景：需要用 Rust 开发并行运行逻辑的 2D 或 3D 游戏时，可以选择 Bevy。 | 游戏开发、Rust、ECS、2D游戏、3D游戏 | 游戏开发 |
 | [SanderMertens/flecs](https://github.com/SanderMertens/flecs) | Flecs 是面向 C/C++ 的轻量高性能 Entity Component System，用于构建可处理海量实体的游戏与仿真程序。<br>使用场景：当你要用 queries 和 systems 管理数百万游戏实体，并支持层级、关系或多核调度时可以使用它。 | ECS、游戏实体管理、C99、C++17、archetype/SoA | 游戏开发 |
 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | OpenGame 将本地编程代理接入游戏制作流程，支持创建和改编游戏、自动试玩验证、多平台发布及导出试玩广告。<br>使用场景：当你想保留现成竖屏小游戏的玩法、替换角色和美术，并将它发布到微信小游戏时，可以用它。 | AI游戏开发、游戏模板改编、试玩广告、Three.js、MCP | 游戏开发 / AI与智能体 |

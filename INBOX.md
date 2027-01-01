@@ -1,11 +1,12 @@
 # 待整理清单
 
-最后成功同步：2026-12-31T08:00:33+00:00。共 277 项。分类为关键词建议，不是 AI 结论。
+最后成功同步：2027-01-01T08:32:42+00:00。共 278 项。分类为关键词建议，不是 AI 结论。
 
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
-| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code |  | 其他 |
-| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. |  | 游戏开发 / AI与智能体 |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 通过 MCP 为大语言模型提供基于 Playwright 的浏览器自动化能力，并用结构化无障碍快照与网页交互。<br>使用场景：当需要让支持 MCP 的智能体探索网页、执行持续浏览器操作或编写自愈测试时可使用它。 | 浏览器自动化、网页探索、MCP、Playwright | AI与智能体 |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 帮助 Claude Code、Codex 等编程代理完成应用，并运行检查展示代码变更。<br>使用场景：当代理声称修复已完成、你需要核验结果并查看改动时可用，例如验证预约理发应用的修复。 | 完成应用、代码验证、Claude Code、Codex、property-based-testing | 其他 |
+| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Wet Pixels 是面向任意游戏引擎的像素艺术 AI skill 与 Python 工具包，支持绘制、动画、精灵表导出及 Godot 实时光照和天气。<br>使用场景：当你要将 Aseprite 素材导入并导出精灵表，或在 Godot 场景中调试灯光、降雪与降雨时可以使用它。 | 像素画游戏、精灵动画、动态光照、Godot、Pillow | 游戏开发 / AI与智能体 |
 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 为 Codex、Grok 等 AI 智能体提供技能，将文字描述转成 2D 游戏角色、动作动画和地图，也能生成可在浏览器中游玩的完整游戏。<br>使用场景：给横版动作游戏制作素材时，可以用一句描述为水獭伐木工生成待机呼吸和重斧挥砍动画。 | 像素角色生成、精灵动画、游戏地图、Codex、Grok | AI与智能体 |
 | [hasyaapp/tinta](https://github.com/hasyaapp/tinta) | Tinta 是一款无需账号、可离线使用的网页绘画与手账应用，用于绘图、整理页面并导出作品。<br>使用场景：当你想在浏览器中用触控笔绘画并把手写内容离线转成文字时，可以使用它。 | 在线绘画、数字手账、离线优先PWA、WebGL2 ink engine、Tesseract OCR | 界面与网页 |
 | [yetone/alma](https://github.com/yetone/alma) | 跨平台 AI agent 管理与聊天客户端，聚合 Claude Code、Codex 和 pi，并支持自有智能体。<br>使用场景：当你要在电脑或手机查看多个代理并回复其请求时，可用它通过 relay 连接桌面端。 | AI代理管理、Claude Code、Codex、herdr、relay | AI与智能体 |
