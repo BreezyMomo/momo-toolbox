@@ -1,6 +1,6 @@
 # 分类索引
 
-最后成功同步：2027-01-01T08:32:42+00:00。当前 Star：278。
+最后成功同步：2027-01-02T07:50:30+00:00。当前 Star：278。
 
 [待整理](INBOX.md) · [使用说明](README.md) · [个人笔记](notes.json)
 
@@ -10,7 +10,7 @@
 |---|---|---|---|
 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 通过 MCP 为大语言模型提供基于 Playwright 的浏览器自动化能力，并用结构化无障碍快照与网页交互。<br>使用场景：当需要让支持 MCP 的智能体探索网页、执行持续浏览器操作或编写自愈测试时可使用它。 | 浏览器自动化、网页探索、MCP、Playwright | AI与智能体 |
 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Wet Pixels 是面向任意游戏引擎的像素艺术 AI skill 与 Python 工具包，支持绘制、动画、精灵表导出及 Godot 实时光照和天气。<br>使用场景：当你要将 Aseprite 素材导入并导出精灵表，或在 Godot 场景中调试灯光、降雪与降雨时可以使用它。 | 像素画游戏、精灵动画、动态光照、Godot、Pillow | 游戏开发 / AI与智能体 |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 为 Codex、Grok 等 AI 智能体提供技能，将文字描述转成 2D 游戏角色、动作动画和地图，也能生成可在浏览器中游玩的完整游戏。<br>使用场景：给横版动作游戏制作素材时，可以用一句描述为水獭伐木工生成待机呼吸和重斧挥砍动画。 | 像素角色生成、精灵动画、游戏地图、Codex、Grok | AI与智能体 |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 为 Codex、Grok 等 AI 智能体提供技能，将文字描述转成 2D 游戏角色、动作动画和地图，也能生成可在浏览器中游玩的完整游戏。<br>使用场景：给横版动作游戏制作素材时，可以用一句描述为水獭伐木工生成待机呼吸和重斧挥砍动画。 | 像素角色生成、精灵动画、游戏地图、Codex、Grok | 游戏开发 / AI与智能体 |
 | [yetone/alma](https://github.com/yetone/alma) | 跨平台 AI agent 管理与聊天客户端，聚合 Claude Code、Codex 和 pi，并支持自有智能体。<br>使用场景：当你要在电脑或手机查看多个代理并回复其请求时，可用它通过 relay 连接桌面端。 | AI代理管理、Claude Code、Codex、herdr、relay | AI与智能体 |
 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Bob 是面向 AI agents 的 3D 建模、灯光与渲染引擎，可通过脚本生成模型、图片和视频。<br>使用场景：当代理需要生成可打印的管件支架并检查实体闭合、孔洞和尺寸时可使用。 | AI agents、3D建模、MCP、path tracing、STL导出 | AI与智能体 |
 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | Opensky 是一款支持 macOS、Windows 和 Linux 的桌面智能代理，可通过语音或文本打开应用、点击、滚动和输入。<br>使用场景：当你想用自然语言操作电脑时可使用，例如让它打开 Downloads 文件夹或查找商品评论。 | 桌面自动化、语音控制、computer-use、Ollama、Electron | 本地大模型 / AI与智能体 |
@@ -281,6 +281,7 @@
 | 项目 | 简介 / 使用场景 | 关键词 | 分类 |
 |---|---|---|---|
 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Wet Pixels 是面向任意游戏引擎的像素艺术 AI skill 与 Python 工具包，支持绘制、动画、精灵表导出及 Godot 实时光照和天气。<br>使用场景：当你要将 Aseprite 素材导入并导出精灵表，或在 Godot 场景中调试灯光、降雪与降雨时可以使用它。 | 像素画游戏、精灵动画、动态光照、Godot、Pillow | 游戏开发 / AI与智能体 |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 为 Codex、Grok 等 AI 智能体提供技能，将文字描述转成 2D 游戏角色、动作动画和地图，也能生成可在浏览器中游玩的完整游戏。<br>使用场景：给横版动作游戏制作素材时，可以用一句描述为水獭伐木工生成待机呼吸和重斧挥砍动画。 | 像素角色生成、精灵动画、游戏地图、Codex、Grok | 游戏开发 / AI与智能体 |
 | [bevyengine/bevy](https://github.com/bevyengine/bevy) | Bevy 是一个用 Rust 构建、采用数据驱动 ECS 架构的 2D 和 3D 游戏引擎。<br>使用场景：需要用 Rust 开发并行运行逻辑的 2D 或 3D 游戏时，可以选择 Bevy。 | 游戏开发、Rust、ECS、2D游戏、3D游戏 | 游戏开发 |
 | [SanderMertens/flecs](https://github.com/SanderMertens/flecs) | Flecs 是面向 C/C++ 的轻量高性能 Entity Component System，用于构建可处理海量实体的游戏与仿真程序。<br>使用场景：当你要用 queries 和 systems 管理数百万游戏实体，并支持层级、关系或多核调度时可以使用它。 | ECS、游戏实体管理、C99、C++17、archetype/SoA | 游戏开发 |
 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | OpenGame 将本地编程代理接入游戏制作流程，支持创建和改编游戏、自动试玩验证、多平台发布及导出试玩广告。<br>使用场景：当你想保留现成竖屏小游戏的玩法、替换角色和美术，并将它发布到微信小游戏时，可以用它。 | AI游戏开发、游戏模板改编、试玩广告、Three.js、MCP | 游戏开发 / AI与智能体 |
